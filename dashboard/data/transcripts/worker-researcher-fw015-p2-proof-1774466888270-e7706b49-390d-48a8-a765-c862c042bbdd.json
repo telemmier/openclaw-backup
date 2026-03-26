@@ -1,0 +1,10 @@
+{
+  "taskId": "fw015-p2-proof-1774466888270",
+  "workerRunId": "e7706b49-390d-48a8-a765-c862c042bbdd",
+  "startedAt": "2026-03-25T19:28:09.978Z",
+  "completedAt": "2026-03-25T19:28:51.879Z",
+  "command": "fw015-researcher-fw015-p2-proof-1774466888270",
+  "error": "Unexpected token 'o', \"[tools] tool\"... is not valid JSON",
+  "isTimeout": false,
+  "outcome": "failed"
+}

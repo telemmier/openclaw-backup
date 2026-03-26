@@ -1,0 +1,55 @@
+{
+  "role": "reviewer",
+  "taskId": "coord-1774478728926",
+  "workerRunId": "2c6de00f-82e5-4c8c-aba9-0ea1de6518e0",
+  "workerSessionId": "agent:main:subagent:reviewer:2c6de00f",
+  "sessionKey": "reviewer/coord-1774478728926/2c6de00f-82e5-4c8c-aba9-0ea1de6518e0",
+  "startedAt": "2026-03-25T22:47:33.405Z",
+  "completedAt": "2026-03-25T22:49:26.071Z",
+  "command": "rw-2c6de00f",
+  "payload": {
+    "taskId": "coord-1774478728926",
+    "objective": "FW-015 Phase 3 verification: test all specialist roles produce spawned-worker truth fields",
+    "stepText": "Run validation, summarize changes, and define next step",
+    "role": "reviewer",
+    "allowedTools": [
+      "read"
+    ],
+    "model": "opus"
+  },
+  "rawStdout": "{\n  \"result\": {\n    \"status\": \"fail\",\n    \"issues\": [\n      \"reviewer role has 17 runs in agent_runs.json but 0 with truthLevel=spawned-worker (smoke test in fw015_smoke_test.json is separate, not integrated into agent_runs)\",\n      \"writer role has 28 runs but 0 with truthLevel=spawned-worker\",\n      \"systems-auditor role has 0 runs total — never dispatched as a real spawned worker\",\n      \"Only researcher (32) and builder (1) have spawned-worker truth fields\"\n    ],\n    \"severity\": \"high\",\n    \"recommended_fixes\": [\n      \"Wire reviewer dispatch through sessions_spawn with truth field recording into agent_runs.json\",\n      \"Wire writer dispatch through sessions_spawn with truth field recording\",\n      \"Implement systems-auditor role spawn for infrastructure workflows\",\n      \"Ensure fw015_smoke_test.json reviewer result is backfilled into agent_runs.json for consistency\"\n    ]\n  },\n  \"confidence\": 0.92,\n  \"assumptions\": [\n    \"agent_runs.json is the canonical truth store for role execution metadata\",\n    \"fw015_smoke_test.json contains an earlier reviewer proof-of-concept not yet integrated into the main run log\",\n    \"Phase 3 success requires all 5 specialist roles (researcher, builder, reviewer, writer, systems-auditor) to produce spawned-worker truth fields\"\n  ],\n  \"issues\": [\n    \"3 of 5 roles (reviewer, writer, systems-auditor) lack spawned-worker truthLevel in the canonical run store\",\n    \"systems-auditor has never been dispatched at all\"\n  ],\n  \"recommended_next_step\": \"Implement spawned-worker dispatch for reviewer and writer roles first (they have existing simulated runs to pattern from), then tackle systems-auditor as the final role to complete Phase 3.\"\n}",
+  "parsedOutput": {
+    "result": {
+      "status": "fail",
+      "issues": [
+        "reviewer role has 17 runs in agent_runs.json but 0 with truthLevel=spawned-worker (smoke test in fw015_smoke_test.json is separate, not integrated into agent_runs)",
+        "writer role has 28 runs but 0 with truthLevel=spawned-worker",
+        "systems-auditor role has 0 runs total — never dispatched as a real spawned worker",
+        "Only researcher (32) and builder (1) have spawned-worker truth fields"
+      ],
+      "severity": "high",
+      "recommended_fixes": [
+        "Wire reviewer dispatch through sessions_spawn with truth field recording into agent_runs.json",
+        "Wire writer dispatch through sessions_spawn with truth field recording",
+        "Implement systems-auditor role spawn for infrastructure workflows",
+        "Ensure fw015_smoke_test.json reviewer result is backfilled into agent_runs.json for consistency"
+      ]
+    },
+    "confidence": 0.92,
+    "assumptions": [
+      "agent_runs.json is the canonical truth store for role execution metadata",
+      "fw015_smoke_test.json contains an earlier reviewer proof-of-concept not yet integrated into the main run log",
+      "Phase 3 success requires all 5 specialist roles (researcher, builder, reviewer, writer, systems-auditor) to produce spawned-worker truth fields"
+    ],
+    "issues": [
+      "3 of 5 roles (reviewer, writer, systems-auditor) lack spawned-worker truthLevel in the canonical run store",
+      "systems-auditor has never been dispatched at all"
+    ],
+    "recommended_next_step": "Implement spawned-worker dispatch for reviewer and writer roles first (they have existing simulated runs to pattern from), then tackle systems-auditor as the final role to complete Phase 3."
+  },
+  "outputReconstruction": false,
+  "validation": {
+    "isValidJson": true,
+    "hasRequiredFields": true
+  }
+}

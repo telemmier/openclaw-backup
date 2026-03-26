@@ -1,0 +1,10 @@
+{
+  "taskId": "coord-1774466422205",
+  "workerRunId": "42155f86-37e1-4e34-b05a-d22fab915dbe",
+  "startedAt": "2026-03-25T19:21:58.243Z",
+  "completedAt": "2026-03-25T19:22:41.325Z",
+  "command": "fw015-researcher-coord-1774466422205",
+  "error": "Unexpected end of JSON input",
+  "isTimeout": false,
+  "outcome": "failed"
+}

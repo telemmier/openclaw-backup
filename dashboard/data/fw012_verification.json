@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-03-24 07:40 PM CDT",
+  "checks": [
+    {
+      "check": "tasks_have_liveness",
+      "pass": true
+    },
+    {
+      "check": "runs_have_truth_fields",
+      "pass": true
+    },
+    {
+      "check": "streams_exist_for_active_tasks",
+      "pass": true
+    },
+    {
+      "check": "no_manual_run_button_required",
+      "pass": true
+    }
+  ],
+  "failed": []
+}

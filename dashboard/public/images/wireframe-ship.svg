@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" fill="none">
+  <defs>
+    <linearGradient id="hull" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#93e5ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.25" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .wf { stroke: url(#hull); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none; filter: url(#softGlow); }
+      .thin { stroke-width: 1.2; opacity: .8; }
+      .faint { opacity: .45; }
+      .animate-main { stroke-dasharray: 620; stroke-dashoffset: 620; animation: drawMain 4.2s ease-in-out infinite; }
+      .animate-sub { stroke-dasharray: 340; stroke-dashoffset: 340; animation: drawSub 4.2s ease-in-out infinite .2s; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes drawMain {
+        0% { stroke-dashoffset: 620; opacity: .25; }
+        35% { opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: .9; }
+      }
+      @keyframes drawSub {
+        0% { stroke-dashoffset: 340; opacity: .1; }
+        45% { opacity: .75; }
+        100% { stroke-dashoffset: 0; opacity: .65; }
+      }
+      @keyframes pulse {
+        0%,100% { opacity: .82; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- A-wing-inspired interceptor silhouette in pseudo-3D wireframe -->
+  <g transform="translate(22 16)" class="pulse">
+    <!-- outer hull profile -->
+    <path class="wf animate-main" d="M22 102 L132 58 L276 58 L374 102 L276 146 L132 146 Z"/>
+
+    <!-- top canopy / spine -->
+    <path class="wf animate-sub" d="M132 58 L170 30 L236 30 L276 58"/>
+    <path class="wf animate-sub" d="M170 30 L170 58 M236 30 L236 58"/>
+
+    <!-- bottom keel -->
+    <path class="wf animate-sub" d="M132 146 L170 172 L236 172 L276 146"/>
+
+    <!-- cockpit nose and centerline -->
+    <path class="wf" d="M188 58 L210 46 L232 58"/>
+    <path class="wf thin" d="M210 46 L210 146"/>
+
+    <!-- wing struts (3D depth cues) -->
+    <path class="wf thin" d="M58 88 L132 58 M58 116 L132 146"/>
+    <path class="wf thin" d="M338 88 L276 58 M338 116 L276 146"/>
+
+    <!-- side pods / engine-like rings -->
+    <ellipse class="wf" cx="76" cy="102" rx="18" ry="10"/>
+    <ellipse class="wf" cx="326" cy="102" rx="18" ry="10"/>
+    <ellipse class="wf thin faint" cx="76" cy="102" rx="10" ry="5"/>
+    <ellipse class="wf thin faint" cx="326" cy="102" rx="10" ry="5"/>
+
+    <!-- perspective rails -->
+    <path class="wf thin faint" d="M132 58 L132 146 M276 58 L276 146"/>
+    <path class="wf thin faint" d="M22 102 L374 102"/>
+
+    <!-- rear stabilizer hint -->
+    <path class="wf" d="M374 102 L390 88 M374 102 L390 116"/>
+  </g>
+</svg>

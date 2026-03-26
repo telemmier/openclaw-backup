@@ -1,0 +1,10 @@
+{
+  "taskId": "coord-1774466977509",
+  "workerRunId": "bb68ee78-5f0e-4691-b2c8-4bc6f0de1942",
+  "startedAt": "2026-03-25T19:29:43.429Z",
+  "completedAt": "2026-03-25T19:30:25.808Z",
+  "command": "fw015-researcher-coord-1774466977509",
+  "error": "Unexpected token 'o', \"[tools] tool\"... is not valid JSON",
+  "isTimeout": false,
+  "outcome": "failed"
+}

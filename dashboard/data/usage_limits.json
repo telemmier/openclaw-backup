@@ -1,0 +1,10 @@
+{
+  "openai": {
+    "fiveHourLimit": 500000,
+    "weeklyLimit": 5000000
+  },
+  "anthropic": {
+    "fiveHourLimit": 500000,
+    "weeklyLimit": 5000000
+  }
+}

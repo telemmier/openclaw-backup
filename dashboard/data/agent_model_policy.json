@@ -1,0 +1,28 @@
+{
+  "roles": {
+    "planner": {
+      "model": "codexmini",
+      "thinking": "low"
+    },
+    "coding": {
+      "model": "codexmini",
+      "thinking": "low"
+    },
+    "qc": {
+      "model": "haiku",
+      "thinking": "low"
+    },
+    "escalation": {
+      "model": "sonnet",
+      "thinking": "medium"
+    }
+  },
+  "premiumModels": [
+    "opus",
+    "codex54"
+  ],
+  "rules": {
+    "maxQcRejectsBeforeEscalation": 2,
+    "allowPremiumOnlyOnEscalation": true
+  }
+}

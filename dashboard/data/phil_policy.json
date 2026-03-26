@@ -1,0 +1,6 @@
+{
+  "requireDualWorkLogWrite": true,
+  "requireFutureTemplateGuide": true,
+  "requireDispatchForSubagentRuns": true,
+  "requiredFutureStatuses": ["not-started", "in-progress", "complete"]
+}

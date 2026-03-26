@@ -1,0 +1,10 @@
+{
+  "taskId": "fw015-p2-live-1774466422858",
+  "workerRunId": "72b8d09a-1728-4bde-80a9-d96866a594e9",
+  "startedAt": "2026-03-25T19:20:40.040Z",
+  "completedAt": "2026-03-25T19:21:24.190Z",
+  "command": "fw015-researcher-fw015-p2-live-1774466422858",
+  "error": "Unexpected end of JSON input",
+  "isTimeout": false,
+  "outcome": "failed"
+}

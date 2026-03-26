@@ -1,0 +1,50 @@
+{
+  "role": "reviewer",
+  "taskId": "coord-1774493345271",
+  "workerRunId": "9332503a-8014-4418-9891-59e47985fce1",
+  "workerSessionId": "agent:main:subagent:reviewer:9332503a",
+  "sessionKey": "reviewer/coord-1774493345271/9332503a-8014-4418-9891-59e47985fce1",
+  "startedAt": "2026-03-26T02:53:21.211Z",
+  "completedAt": "2026-03-26T02:53:46.989Z",
+  "command": "rw-9332503a",
+  "payload": {
+    "taskId": "coord-1774493345271",
+    "objective": "FW-015 Phase 3B reviewer native session verification",
+    "stepText": "Review outcomes, risks, and next execution step",
+    "role": "reviewer",
+    "allowedTools": [
+      "read"
+    ],
+    "model": "opus"
+  },
+  "rawStdout": "{\"result\":{\"status\":\"fail\",\"issues\":[\"Acceptance criteria not met: no validated implementation slice is evidenced.\",\"Native session verification for reviewer flow remains unproven.\"],\"severity\":\"medium\",\"recommended_fixes\":[\"Implement and validate a minimal reviewer-first slice using the unified native child-session spawner.\",\"Capture concrete native-session verification evidence and re-run review.\"]},\"confidence\":0.91,\"assumptions\":[\"Only the stated step context is available.\",\"No additional unseen evidence changes implementation status.\"],\"issues\":[\"Acceptance criteria not met: no validated implementation slice is evidenced.\",\"Native session verification for reviewer flow remains unproven.\"],\"recommended_next_step\":\"Build and verify a minimal reviewer-first native session slice, then resubmit review with evidence.\"}",
+  "parsedOutput": {
+    "result": {
+      "status": "fail",
+      "issues": [
+        "Acceptance criteria not met: no validated implementation slice is evidenced.",
+        "Native session verification for reviewer flow remains unproven."
+      ],
+      "severity": "medium",
+      "recommended_fixes": [
+        "Implement and validate a minimal reviewer-first slice using the unified native child-session spawner.",
+        "Capture concrete native-session verification evidence and re-run review."
+      ]
+    },
+    "confidence": 0.91,
+    "assumptions": [
+      "Only the stated step context is available.",
+      "No additional unseen evidence changes implementation status."
+    ],
+    "issues": [
+      "Acceptance criteria not met: no validated implementation slice is evidenced.",
+      "Native session verification for reviewer flow remains unproven."
+    ],
+    "recommended_next_step": "Build and verify a minimal reviewer-first native session slice, then resubmit review with evidence."
+  },
+  "outputReconstruction": false,
+  "validation": {
+    "isValidJson": true,
+    "hasRequiredFields": true
+  }
+}

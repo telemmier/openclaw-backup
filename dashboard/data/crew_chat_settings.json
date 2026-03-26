@@ -1,0 +1,15 @@
+{
+  "autopilotEnabled": true,
+  "paused": true,
+  "intensity": 48,
+  "minIntervalSec": 90,
+  "maxTurnsPerBurst": 4,
+  "cooldownSec": 120,
+  "socialMessagesPerHourLimit": 24,
+  "randomInitiationChance": 0.45,
+  "stopRequested": false,
+  "lastAutoRunAt": "2026-03-25T01:26:50.151Z",
+  "lastMessageAt": "2026-03-25T01:26:50.151Z",
+  "localOnly": true,
+  "channelPurpose": "internal multi-agent banter/chat"
+}

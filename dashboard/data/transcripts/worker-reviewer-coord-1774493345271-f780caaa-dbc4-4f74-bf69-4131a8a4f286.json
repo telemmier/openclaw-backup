@@ -1,0 +1,47 @@
+{
+  "role": "reviewer",
+  "taskId": "coord-1774493345271",
+  "workerRunId": "f780caaa-dbc4-4f74-bf69-4131a8a4f286",
+  "workerSessionId": "agent:main:subagent:reviewer:f780caaa",
+  "sessionKey": "reviewer/coord-1774493345271/f780caaa-dbc4-4f74-bf69-4131a8a4f286",
+  "startedAt": "2026-03-26T02:51:06.916Z",
+  "completedAt": "2026-03-26T02:51:27.497Z",
+  "command": "rw-f780caaa",
+  "payload": {
+    "taskId": "coord-1774493345271",
+    "objective": "FW-015 Phase 3B reviewer native session verification",
+    "stepText": "Review outcomes, risks, and next execution step",
+    "role": "reviewer",
+    "allowedTools": [
+      "read"
+    ],
+    "model": "opus"
+  },
+  "rawStdout": "{\"result\":{\"status\":\"fail\",\"issues\":[\"Acceptance criteria not met: no validated implementation slice is evidenced for this step.\"],\"severity\":\"medium\",\"recommended_fixes\":[\"Deliver and verify at least one concrete implementation slice before re-review.\"]},\"confidence\":0.87,\"assumptions\":[\"Only the stated objective and step are available for review.\",\"No additional artifacts or validation evidence were provided in this message.\"],\"issues\":[\"Missing validated implementation evidence is a blocker to passing review.\"],\"recommended_next_step\":\"Have the builder produce one verified implementation slice and return with supporting evidence for review.\"}",
+  "parsedOutput": {
+    "result": {
+      "status": "fail",
+      "issues": [
+        "Acceptance criteria not met: no validated implementation slice is evidenced for this step."
+      ],
+      "severity": "medium",
+      "recommended_fixes": [
+        "Deliver and verify at least one concrete implementation slice before re-review."
+      ]
+    },
+    "confidence": 0.87,
+    "assumptions": [
+      "Only the stated objective and step are available for review.",
+      "No additional artifacts or validation evidence were provided in this message."
+    ],
+    "issues": [
+      "Missing validated implementation evidence is a blocker to passing review."
+    ],
+    "recommended_next_step": "Have the builder produce one verified implementation slice and return with supporting evidence for review."
+  },
+  "outputReconstruction": false,
+  "validation": {
+    "isValidJson": true,
+    "hasRequiredFields": true
+  }
+}

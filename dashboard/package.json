@@ -1,0 +1,18 @@
+{
+  "name": "idris-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/app.jsx --bundle --outfile=public/app.js --format=iife --platform=browser --target=es2020 --jsx=automatic --jsx-import-source=react --loader:.jsx=jsx",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.6.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0"
+  }
+}

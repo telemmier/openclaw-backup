@@ -1,0 +1,66 @@
+{
+  "updatedAt": "2026-03-25T22:15:00Z",
+  "defaults": {
+    "primary": "google-gemini-cli/gemini-3-flash-preview",
+    "fallbacks": [
+      "google-gemini-cli/gemini-3.1-pro-preview",
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5",
+      "localoss",
+      "local70b"
+    ]
+  },
+  "crewChat": {
+    "enabled": true,
+    "purpose": "internal multi-agent banter/chat",
+    "primary": "localossderestricted",
+    "fallbacks": [
+      "google-gemini-cli/gemini-3-flash-preview",
+      "localdolphin",
+      "localmistral",
+      "haiku"
+    ],
+    "notes": "Use the derestricted local GPT-OSS chat model first for social chatter; fall back to Gemini Flash and other local options."
+  },
+  "roles": {
+    "researcher": {
+      "primary": "google-gemini-cli/gemini-3-flash-preview",
+      "fallbacks": [
+        "google-gemini-cli/gemini-2.5-flash",
+        "anthropic/claude-haiku-4-5"
+      ],
+      "tier": "light"
+    },
+    "builder": {
+      "primary": "google-gemini-cli/gemini-3.1-pro-preview",
+      "fallbacks": [
+        "google-gemini-cli/gemini-3-pro-preview",
+        "google-gemini-cli/gemini-3-flash-preview"
+      ],
+      "tier": "heavy"
+    },
+    "reviewer": {
+      "primary": "google-gemini-cli/gemini-3.1-pro-preview",
+      "fallbacks": [
+        "google-gemini-cli/gemini-3-pro-preview",
+        "anthropic/claude-sonnet-4-6"
+      ],
+      "tier": "heavy"
+    },
+    "writer": {
+      "primary": "google-gemini-cli/gemini-3-flash-preview",
+      "fallbacks": [
+        "google-gemini-cli/gemini-2.5-flash",
+        "anthropic/claude-haiku-4-5"
+      ],
+      "tier": "light"
+    },
+    "systems-auditor": {
+      "primary": "google-gemini-cli/gemini-3.1-pro-preview",
+      "fallbacks": [
+        "google-gemini-cli/gemini-3-flash-preview"
+      ],
+      "tier": "heavy"
+    }
+  }
+}

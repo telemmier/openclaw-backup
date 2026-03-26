@@ -1,0 +1,13 @@
+{
+  "role": "builder",
+  "taskId": "coord-1774478728926",
+  "workerRunId": "55b61cd4-0ca3-4951-8481-f16e66d2b87c",
+  "workerSessionId": "agent:main:subagent:builder:55b61cd4",
+  "sessionKey": "builder/coord-1774478728926/55b61cd4-0ca3-4951-8481-f16e66d2b87c",
+  "startedAt": "2026-03-25T23:18:40.536Z",
+  "completedAt": "2026-03-25T23:20:58.926Z",
+  "command": "rw-55b61cd4",
+  "error": "builder worker spawn timed out after 130s",
+  "isTimeout": true,
+  "outcome": "timeout"
+}

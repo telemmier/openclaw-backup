@@ -1,0 +1,4 @@
+# Crew chat history and room-local chat data
+/dashboard/data/crew_chat_messages.json
+/dashboard/data/crew_chat_personality.json
+/dashboard/data/crew_chat_rooms.json

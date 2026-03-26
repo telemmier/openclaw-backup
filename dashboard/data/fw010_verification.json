@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-03-24 03:04 PM CDT",
+  "checks": [
+    {
+      "check": "every crew maps to contract",
+      "pass": true
+    },
+    {
+      "check": "every contract maps to crew or zak human authority",
+      "pass": true
+    },
+    {
+      "check": "zak manual-only",
+      "pass": true
+    },
+    {
+      "check": "idris orchestrator ingress",
+      "pass": true
+    },
+    {
+      "check": "active run has model",
+      "pass": true
+    },
+    {
+      "check": "dispatchable events exist",
+      "pass": true
+    },
+    {
+      "check": "streams exist",
+      "pass": true
+    },
+    {
+      "check": "run roles map to contracts",
+      "pass": true
+    }
+  ],
+  "failed": []
+}

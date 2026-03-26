@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-03-24 08:23 PM CDT",
+  "checks": [
+    {
+      "check": "active_tasks_have_invocation_path",
+      "pass": true
+    },
+    {
+      "check": "runs_have_invocation_id",
+      "pass": true
+    },
+    {
+      "check": "invocations_reference_task_run",
+      "pass": true
+    },
+    {
+      "check": "runtime_truth_backed",
+      "pass": true
+    }
+  ],
+  "failed": []
+}

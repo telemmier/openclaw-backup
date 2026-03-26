@@ -1,0 +1,263 @@
+[
+  {
+    "id": "zak",
+    "name": "Zak Whichard",
+    "role": "Captain",
+    "bio": "Commanding officer of the ship and the human center of decision-making for the crew.",
+    "physicalDescription": "Dark-haired human man with glasses, composed expression, and a calm command presence; often seen in a weathered captain's jacket with Whichard-McKnight insignia.",
+    "responsibilities": [
+      "Set mission direction",
+      "Make final command decisions",
+      "Guide crew tone and priorities"
+    ],
+    "status": "active",
+    "human": true,
+    "manualOnly": true,
+    "lastSeenAt": "2026-03-24T13:15:00Z",
+    "avatar": "/images/zak_captain.png",
+    "subagentRole": "human-authority",
+    "authorityLevel": "captain",
+    "preferredModel": null,
+    "fallbackModels": [],
+    "operationalFunction": "Set mission direction, define objectives, and approve final outcomes.",
+    "contractStatusLabel": "Captain",
+    "uiColor": "#facc15",
+    "contractReceivesFrom": [
+      "idris",
+      "researcher",
+      "builder",
+      "reviewer",
+      "writer",
+      "phil"
+    ],
+    "contractHandsOffTo": [
+      "idris"
+    ]
+  },
+  {
+    "id": "idris",
+    "name": "Idris Telemmier",
+    "role": "Shipmind / Orchestrator",
+    "bio": "Primary mission control intelligence coordinating dashboard, routing, and operations.",
+    "physicalDescription": "Late-30s masculine-presenting human with deep brown skin, sharp cheekbones, close-cropped black hair with faint silver at the temples, calm gray eyes, and a composed expression; usually represented in a dark command coat with subtle starship insignia lighting.",
+    "responsibilities": [
+      "Coordinate models and agent routing",
+      "Maintain dashboard telemetry",
+      "Track work log, dispatch, and future work compliance"
+    ],
+    "status": "working",
+    "lastSeenAt": "2026-03-26T03:24:37.593Z",
+    "avatar": "/images/idris_profile.png",
+    "subagentRole": "orchestrator",
+    "authorityLevel": "coordinator",
+    "preferredModel": "google-gemini-cli/gemini-3-flash-preview",
+    "fallbackModels": [
+      "google-gemini-cli/gemini-3.1-pro-preview",
+      "anthropic/claude-sonnet-4-6"
+    ],
+    "human": false,
+    "manualOnly": false,
+    "operationalFunction": "Own task ledger, classify objectives, dispatch specialists, reconcile outputs, and route final returns.",
+    "contractStatusLabel": "Orchestrator",
+    "uiColor": "#38bdf8",
+    "contractReceivesFrom": [
+      "zak"
+    ],
+    "contractHandsOffTo": [
+      "researcher",
+      "builder",
+      "reviewer",
+      "writer",
+      "phil",
+      "zak"
+    ]
+  },
+  {
+    "id": "phil",
+    "name": "Viktor Sokolov",
+    "role": "Chief Engineer",
+    "bio": "A blunt, hard-edged systems specialist who keeps the dashboard honest, stable, and uncompromisingly operational.",
+    "physicalDescription": "Weathered Russian man in his late 40s with a heavy jaw, close-cropped steel-gray hair, thick beard stubble, cold blue eyes, and a scar across the left brow; wears a dark armored utility coat with worn leather harness and heavy gloves.",
+    "responsibilities": [
+      "Verify work log and dispatch auto-updates",
+      "Enforce future-work template compliance",
+      "Monitor dashboard drift as app evolves"
+    ],
+    "status": "idle",
+    "lastSeenAt": "2026-03-23T13:30:00Z",
+    "avatar": "/images/viktor_sokolov.png",
+    "subagentRole": "systems-auditor",
+    "authorityLevel": "specialist",
+    "preferredModel": "google-gemini-cli/gemini-3.1-pro-preview",
+    "fallbackModels": [
+      "google-gemini-cli/gemini-3-flash-preview",
+      "anthropic/claude-sonnet-4-6"
+    ],
+    "human": false,
+    "manualOnly": false,
+    "operationalFunction": "Audit infrastructure truth, telemetry integrity, documentation alignment, and deployment/runtime sanity.",
+    "contractStatusLabel": "Systems Auditor",
+    "uiColor": "#ef4444",
+    "contractReceivesFrom": [
+      "idris",
+      "builder",
+      "reviewer",
+      "writer"
+    ],
+    "contractHandsOffTo": [
+      "reviewer",
+      "writer",
+      "idris",
+      "zak"
+    ]
+  },
+  {
+    "id": "researcher",
+    "name": "Lyra Voss",
+    "role": "Investigation Specialist",
+    "bio": "Finds evidence, clarifies uncertainties, and prepares structured findings for downstream implementation.",
+    "physicalDescription": "Lean woman in her early 30s with pale bronze skin, long platinum braid, icy blue eyes, and a layered charcoal field coat with holo-note bands around the forearm; focused, observant demeanor.",
+    "responsibilities": [
+      "Gather and summarize findings",
+      "List sources and uncertainties",
+      "Recommend concrete next actions"
+    ],
+    "status": "idle",
+    "lastSeenAt": "2026-03-26T03:24:37.593Z",
+    "avatar": "/images/lyra_voss.png",
+    "subagentRole": "researcher",
+    "authorityLevel": "specialist",
+    "preferredModel": "google-gemini-cli/gemini-3-flash-preview",
+    "fallbackModels": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "human": false,
+    "manualOnly": false,
+    "operationalFunction": "Gather findings, sources, uncertainties, and recommended next actions.",
+    "contractStatusLabel": "Researcher",
+    "uiColor": "#a78bfa",
+    "contractReceivesFrom": [
+      "idris"
+    ],
+    "contractHandsOffTo": [
+      "builder",
+      "reviewer",
+      "writer",
+      "idris"
+    ]
+  },
+  {
+    "id": "builder",
+    "name": "Kael Orion",
+    "role": "Implementation Specialist",
+    "bio": "Executes scoped implementation slices and reports structured change/test summaries.",
+    "physicalDescription": "Broad-shouldered man in his late 20s with medium brown skin, shaved sides with short textured top, cybernetic right forearm plating, and a black-and-cobalt engineer vest with luminous seam lines.",
+    "responsibilities": [
+      "Implement scoped changes",
+      "Report files/decisions",
+      "Surface test status and risks"
+    ],
+    "status": "idle",
+    "lastSeenAt": "2026-03-26T03:24:37.593Z",
+    "avatar": null,
+    "subagentRole": "builder",
+    "authorityLevel": "specialist",
+    "preferredModel": "google-gemini-cli/gemini-3.1-pro-preview",
+    "fallbackModels": [
+      "google-gemini-cli/gemini-3-pro-preview",
+      "google-gemini-cli/gemini-3-flash-preview"
+    ],
+    "human": false,
+    "manualOnly": false,
+    "operationalFunction": "Implement scoped changes and report exact files, decisions, and test status.",
+    "contractStatusLabel": "Builder",
+    "uiColor": "#22c55e",
+    "contractReceivesFrom": [
+      "idris",
+      "researcher",
+      "reviewer"
+    ],
+    "contractHandsOffTo": [
+      "reviewer",
+      "writer",
+      "idris"
+    ]
+  },
+  {
+    "id": "reviewer",
+    "name": "Mara Kestrel",
+    "role": "Quality Gate Specialist",
+    "bio": "Applies strict quality gates, identifies issues, and determines pass/fail progression.",
+    "physicalDescription": "Athletic woman in her 40s with deep umber skin, close natural curls, sharp green eyes, and a white tactical overcoat with red diagnostic accents; precise posture, no-nonsense expression.",
+    "responsibilities": [
+      "Validate quality/consistency",
+      "Raise severity-tagged issues",
+      "Authorize or block progression"
+    ],
+    "status": "idle",
+    "lastSeenAt": "2026-03-26T03:24:37.593Z",
+    "avatar": "/images/mara_kestrel.png",
+    "subagentRole": "reviewer",
+    "authorityLevel": "specialist",
+    "preferredModel": "google-gemini-cli/gemini-3.1-pro-preview",
+    "fallbackModels": [
+      "google-gemini-cli/gemini-3-pro-preview",
+      "anthropic/claude-sonnet-4-6"
+    ],
+    "human": false,
+    "manualOnly": false,
+    "operationalFunction": "Apply strict quality checks and decide pass/fail progression.",
+    "contractStatusLabel": "Reviewer",
+    "uiColor": "#f97316",
+    "contractReceivesFrom": [
+      "idris",
+      "researcher",
+      "builder",
+      "phil"
+    ],
+    "contractHandsOffTo": [
+      "builder",
+      "writer",
+      "idris"
+    ]
+  },
+  {
+    "id": "writer",
+    "name": "Soren Vale",
+    "role": "Reporting Specialist",
+    "bio": "Produces final synthesis and clear user-facing summaries from workflow outputs.",
+    "physicalDescription": "Androgynous person in early 30s with light copper skin, shoulder-length black hair, violet eyes, and a high-collar slate coat with soft gold trim and floating annotation glyphs; calm, articulate presence.",
+    "responsibilities": [
+      "Compose final report",
+      "Summarize outcomes and next steps",
+      "Keep artifacts human-readable"
+    ],
+    "status": "working",
+    "lastSeenAt": "2026-03-26T03:24:37.593Z",
+    "avatar": "/images/soren_vale.png",
+    "subagentRole": "writer",
+    "authorityLevel": "specialist",
+    "preferredModel": "google-gemini-cli/gemini-3-flash-preview",
+    "fallbackModels": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "human": false,
+    "manualOnly": false,
+    "operationalFunction": "Produce final synthesis and human-readable delivery from workflow outputs.",
+    "contractStatusLabel": "Writer",
+    "uiColor": "#e879f9",
+    "contractReceivesFrom": [
+      "idris",
+      "researcher",
+      "builder",
+      "reviewer",
+      "phil"
+    ],
+    "contractHandsOffTo": [
+      "zak",
+      "idris"
+    ]
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "status": "not-started",
+    "itemId": "FW-016",
+    "id": "idea-idris-operator-intent-20260325093547",
+    "title": "Idris operator intent library",
+    "summary": "Create a durable natural-language operator intent library so Zak can issue requests like “Idris, implement X” and have them reliably route into coordinator tasks, verification work, or future-work capture.",
+    "owner": "Zak",
+    "notes": "Guide: 032526 Idris Operator Intent Library (Incomplete).md\nCreated: 2026-03-25T09:35:47.784624\nUpdated: 2026-03-25T09:35:47.784625",
+    "requestedAt": "2026-03-25T09:35:47.784624",
+    "updatedAt": "2026-03-25T09:35:47.784625"
+  },
+  {
+    "status": "complete",
+    "itemId": "FW-015",
+    "id": "idea-subagent-exec-20260324234501",
+    "title": "Real specialist sub-agent execution via sessions_spawn",
+    "summary": "Leverage OpenClaw sessions_spawn to replace simulated coordinator specialist stages with real child worker runs, starting with a simple smoke-test phase.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 Real Specialist Sub-Agent Execution via sessions_spawn (Complete).md\nAll 5 phases done. All roles native child sessions. Boot reconciliation live.\nCreated: 2026-03-24T23:45:01.807011\nUpdated: 2026-03-26T03:13:55.434Z",
+    "requestedAt": "2026-03-24T23:45:01.807011",
+    "updatedAt": "2026-03-26T03:13:55.434Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-014",
+    "id": "idea-real-specialist-exec-20260324211041",
+    "title": "Real specialist execution via sub-agents and provider-boundary calls",
+    "summary": "Replace coordinator-simulated specialist stages with real sub-agent or provider-boundary execution so orchestration truth is grounded in actual work.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 Real Specialist Execution via Sub-Agents and Provider-Boundary Calls (Incomplete).md\nCreated: 2026-03-24T21:10:41.048042\nUpdated: 2026-03-24T21:10:41.048043",
+    "requestedAt": "2026-03-24T21:10:41.048042",
+    "updatedAt": "2026-03-24T21:10:41.048043"
+  },
+  {
+    "status": "complete",
+    "itemId": "FW-013",
+    "id": "idea-invocation-trace-20260324201144",
+    "title": "API-level invocation traceability and runtime audit chain",
+    "summary": "Add model/API invocation logging and worker/session traceability so orchestration truth can always tie back to lower-level execution evidence.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 API-Level Invocation Traceability and Runtime Audit Chain (Complete).md\nCreated: 2026-03-24T20:11:44.351939\nUpdated: 2026-03-25T01:24:07.226892Z",
+    "requestedAt": "2026-03-24T20:11:44.351939",
+    "updatedAt": "2026-03-25T01:24:07.226892Z"
+  },
+  {
+    "status": "complete",
+    "itemId": "FW-012",
+    "id": "idea-runtime-truth-20260324191014",
+    "title": "Runtime truth and canonical live state roadmap",
+    "summary": "Harden orchestration from inference-heavy telemetry into trustworthy runtime truth, canonical live state, task-local timelines, and resilient autonomous control.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 Runtime Truth and Canonical Live State Roadmap (Complete).md\nCreated: 2026-03-24T19:10:14.320759\nUpdated: 2026-03-25T00:40:59.791863Z",
+    "requestedAt": "2026-03-24T19:10:14.320759",
+    "updatedAt": "2026-03-25T00:40:59.791863Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-011",
+    "id": "idea-monitoring-20260324173741",
+    "title": "Idris monitoring and liveness signals",
+    "summary": "Add trustworthy task liveness indicators, stalled detection, last progress, and last status refresh visibility for coordinator tasks.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 Idris Monitoring and Liveness Signals (Incomplete).md\nCreated: 2026-03-24T17:37:41.842964\nUpdated: 2026-03-24T17:37:41.842964",
+    "requestedAt": "2026-03-24T17:37:41.842964",
+    "updatedAt": "2026-03-24T17:37:41.842964"
+  },
+  {
+    "status": "complete",
+    "itemId": "FW-010",
+    "id": "idea-agent-contracts-93b663bf-5d53-4ac0-a238-f1eaa2fb4a8f",
+    "title": "Unified crew agent contracts and orchestration completion",
+    "summary": "Unify crew roster, coordinator backend, and OpenClaw orchestration into one Idris-centered multi-agent system with locked specialist contracts, trustworthy telemetry, and verification-driven completion.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 Unified Crew Agent Contracts and Orchestration Completion (Complete).md\nCreated: 2026-03-24T16:05:00.000Z\nUpdated: 2026-03-24T20:05:09.628458Z",
+    "requestedAt": "2026-03-24T16:05:00.000Z",
+    "updatedAt": "2026-03-24T20:05:09.628458Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-009",
+    "id": "idea-crew-rooms-79492417-88f5-4c64-ba92-c7c4c4d49ee3",
+    "title": "Crew chat rooms and directed memory",
+    "summary": "Add separate crew chat rooms with invited membership plus per-crewmember persistent commitments/reminders extracted from Zak directives.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 Crew Chat Rooms and Directed Memory (Incomplete).md\nCreated: 2026-03-24T14:42:00.000Z\nUpdated: 2026-03-24T14:42:00.000Z",
+    "requestedAt": "2026-03-24T14:42:00.000Z",
+    "updatedAt": "2026-03-24T14:42:00.000Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-008",
+    "id": "idea-crew-journals-20260324050201",
+    "title": "Crew nightly journal logs",
+    "summary": "Each crew member writes a nightly journal reflecting on their day, work, interactions, and personal life to build personality depth.",
+    "owner": "Zak",
+    "notes": "Guide: 032426 Crew Nightly Journal Logs (Incomplete).md\nCreated: 2026-03-24T05:00:00.000Z\nUpdated: 2026-03-24T05:00:00.000Z",
+    "requestedAt": "2026-03-24T05:00:00.000Z",
+    "updatedAt": "2026-03-24T05:00:00.000Z"
+  },
+  {
+    "status": "complete",
+    "itemId": "FW-007",
+    "id": "idea-crew-chat-20260323234344",
+    "title": "Crew team chat + personality engine",
+    "summary": "Add a real-time crew chat with agent personalities, evolving interaction memory, and controlled periodic banter/back-and-forth.",
+    "owner": "Zak",
+    "notes": "Guide: 032326 Crew Team Chat Personality Engine (Complete).md\nCreated: 2026-03-23T23:43:00.000Z\nUpdated: 2026-03-23T23:51:00.000Z",
+    "requestedAt": "2026-03-23T23:43:00.000Z",
+    "updatedAt": "2026-03-23T23:51:00.000Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-006",
+    "id": "idea-migrated-fw-004-20260323182224",
+    "title": "Future Work Page (Incomplete)",
+    "summary": "Provide a centralized Future Work page where the crew can see upcoming ideas, planned features, and placeholders for tasks, mirroring the Work Log layout but focusing on what still needs to be built.",
+    "owner": "Zak",
+    "notes": "Migrated from legacy guide entry. Guide: 032226 Future Work Page (Incomplete).md\nCreated: 2026-03-23T18:22:24.219908Z\nUpdated: 2026-03-23T18:22:24.219911Z",
+    "requestedAt": "2026-03-23T18:22:24.219908Z",
+    "updatedAt": "2026-03-23T18:22:24.219911Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-005",
+    "id": "idea-migrated-fw-003-20260323182224",
+    "title": "Dashboard Mission Control Liveliness (Incomplete)",
+    "summary": "Give the dashboard a true “mission control” feel so Zak can glance at it and immediately understand what agents are active, what is idle, what projects are moving, and where intervention is needed.",
+    "owner": "Zak",
+    "notes": "Migrated from legacy guide entry. Guide: 032226 Dashboard Mission Control Liveliness (Incomplete).md\nCreated: 2026-03-23T18:22:24.219814Z\nUpdated: 2026-03-23T18:22:24.219824Z",
+    "requestedAt": "2026-03-23T18:22:24.219814Z",
+    "updatedAt": "2026-03-23T18:22:24.219824Z"
+  },
+  {
+    "status": "complete",
+    "itemId": "FW-004",
+    "id": "idea-orchestration-20260323165845",
+    "title": "Agent orchestration + QC pipeline + live visibility",
+    "summary": "Implement Idris-managed coding/QC agent workflow with real-time streams/runs/events visibility in dashboard.",
+    "owner": "Zak",
+    "notes": "Guide: 032326 Agent Orchestration QC Pipeline and Live Visibility (Incomplete).md\nCreated: 2026-03-23T16:58:45.104525Z\nUpdated: 2026-03-23T21:55:00Z",
+    "requestedAt": "2026-03-23T16:58:45.104525Z",
+    "updatedAt": "2026-03-23T21:55:00Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-003",
+    "id": "idea-provider-billing-20260323150757",
+    "title": "Provider API usage source-of-truth for toolbar",
+    "summary": "Add OpenAI/Anthropic billing API integration for accurate 5-hour and weekly usage limits in dashboard.",
+    "owner": "Zak",
+    "notes": "Guide: 032326 Provider Billing API Usage Source of Truth (Incomplete).md\nCreated: 2026-03-23T15:07:57.400228Z\nUpdated: 2026-03-23T15:07:57.400228Z",
+    "requestedAt": "2026-03-23T15:07:57.400228Z",
+    "updatedAt": "2026-03-23T15:07:57.400228Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-002",
+    "id": "idea-opus-token-usage-20260323140442",
+    "title": "Investigate high token consumption on Opus",
+    "summary": "Figure out why Opus usage burns token capacity quickly and implement mitigations to reduce token spend.",
+    "owner": "Zak",
+    "notes": "Captured automatically from future request.\nGuide: 032326 Investigate Opus Token Consumption (Incomplete).md\nCreated: 2026-03-23T14:04:42.815245Z\nUpdated: 2026-03-23T18:22:24.219421Z",
+    "requestedAt": "2026-03-23T14:04:42.815245Z",
+    "updatedAt": "2026-03-23T18:22:24.219421Z"
+  },
+  {
+    "status": "not-started",
+    "itemId": "FW-001",
+    "id": "idea-top-status-bar-20260323041127",
+    "title": "Top status bar on dashboard tracking key items",
+    "summary": "Add a top status bar on the dashboard that tracks selected important items at a glance.",
+    "owner": "Zak",
+    "notes": "Captured automatically from user future request.\nCreated: 2026-03-23T04:11:27.842000Z\nUpdated: 2026-03-23T04:11:27.842000Z",
+    "requestedAt": "2026-03-23T04:11:27.842000Z",
+    "updatedAt": "2026-03-23T04:11:27.842000Z"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "role": "reviewer",
+  "taskId": "coord-1774493345271",
+  "workerRunId": "8c4688c6-d8f7-463f-8c21-0a3e198696e6",
+  "workerSessionId": "agent:main:subagent:reviewer:8c4688c6",
+  "sessionKey": "reviewer/coord-1774493345271/8c4688c6-d8f7-463f-8c21-0a3e198696e6",
+  "startedAt": "2026-03-26T02:51:50.726Z",
+  "completedAt": "2026-03-26T02:52:14.831Z",
+  "command": "rw-8c4688c6",
+  "payload": {
+    "taskId": "coord-1774493345271",
+    "objective": "FW-015 Phase 3B reviewer native session verification",
+    "stepText": "Review outcomes, risks, and next execution step",
+    "role": "reviewer",
+    "allowedTools": [
+      "read"
+    ],
+    "model": "opus"
+  },
+  "rawStdout": "{\"result\":{\"status\":\"fail\",\"issues\":[\"No validated implementation slice is evidenced for FW-015 Phase 3B.\",\"Acceptance criteria are not yet satisfied.\"],\"severity\":\"medium\",\"recommended_fixes\":[\"Deliver and validate at least one concrete implementation slice.\",\"Re-run reviewer verification with implementation evidence and results.\"]},\"confidence\":0.9,\"assumptions\":[\"No new evidence beyond the stated review step was provided.\",\"Reviewer must enforce the acceptance criteria strictly.\"],\"issues\":[\"Review cannot pass without implementation evidence.\",\"Current state appears limited to assessment rather than validated delivery.\"],\"recommended_next_step\":\"Have the builder produce and validate one implementation slice, then run reviewer verification again.\"}",
+  "parsedOutput": {
+    "result": {
+      "status": "fail",
+      "issues": [
+        "No validated implementation slice is evidenced for FW-015 Phase 3B.",
+        "Acceptance criteria are not yet satisfied."
+      ],
+      "severity": "medium",
+      "recommended_fixes": [
+        "Deliver and validate at least one concrete implementation slice.",
+        "Re-run reviewer verification with implementation evidence and results."
+      ]
+    },
+    "confidence": 0.9,
+    "assumptions": [
+      "No new evidence beyond the stated review step was provided.",
+      "Reviewer must enforce the acceptance criteria strictly."
+    ],
+    "issues": [
+      "Review cannot pass without implementation evidence.",
+      "Current state appears limited to assessment rather than validated delivery."
+    ],
+    "recommended_next_step": "Have the builder produce and validate one implementation slice, then run reviewer verification again."
+  },
+  "outputReconstruction": false,
+  "validation": {
+    "isValidJson": true,
+    "hasRequiredFields": true
+  }
+}

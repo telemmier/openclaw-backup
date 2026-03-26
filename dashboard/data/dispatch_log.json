@@ -1,0 +1,6778 @@
+[
+  {
+    "id": "68374511-f6d6-4433-96bf-56e9a0fe3693",
+    "timestamp": "2026-03-26T03:24:14.702Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "627e6dcd-f03c-49de-856b-0f0d9ea55b22",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:693e1f09",
+    "workerRunId": "693e1f09-124b-4b6a-a2e2-ffea5acb348f",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "106d0010-f7dd-4fdb-b604-20276ffa529f",
+    "timestamp": "2026-03-26T03:23:14.435Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "55be1f89-eed2-4e57-b14f-c6ce07fd6289",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:2693702d",
+    "workerRunId": "2693702d-10ef-4578-a95a-41e1c42d8f3a",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "5bb55330-859f-4d38-921e-2a056089460c",
+    "timestamp": "2026-03-26T03:23:22.439Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b2fe9cc8-470b-49fd-9c3e-9197eb026339",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:41c0ebd7",
+    "workerRunId": "41c0ebd7-5c04-4542-a02b-4de19b4e486d",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "f20bc72d-a7bd-427e-888f-3c5541312a4e",
+    "timestamp": "2026-03-26T03:22:50.437Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "c9eaf4b6-a33c-4fcb-84e3-492d7442825d",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:088b72c0",
+    "workerRunId": "088b72c0-3fe4-4009-8ebc-8eda41cba3b1",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "1a7ee09d-008d-4596-acc3-1f39ed74fec0",
+    "timestamp": "2026-03-26T03:22:34.413Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "8ab2a499-5b0f-4ffe-be17-9166b55c7322",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:5527c857",
+    "workerRunId": "5527c857-fde3-489c-97ca-e4f6c202c8e9",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "386ec408-acff-4f37-8d37-e8794a9a18d3",
+    "timestamp": "2026-03-26T03:22:10.414Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "2e7baa01-b7b3-45b7-b36e-81590e47bec6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:21273417",
+    "workerRunId": "21273417-16f8-45d1-b2e8-5bbbbeb55d7b",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "6e1abf94-43b9-4fd1-9fab-a8fc3fd3a6be",
+    "timestamp": "2026-03-26T03:21:54.430Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "a7b2d717-6125-4588-80fe-8af1e3bf151a",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:99bf770d",
+    "workerRunId": "99bf770d-7043-4f41-a4c9-8f0e2676d916",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "0b369247-2190-45e7-a132-bff59f182e91",
+    "timestamp": "2026-03-26T03:21:30.381Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "f084f5a7-faf4-4f8f-b805-e68430de4e54",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:65168235",
+    "workerRunId": "65168235-9a76-4c8a-ae94-23909965e255",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "a9868431-8412-452d-9009-7c8a6a6a2203",
+    "timestamp": "2026-03-26T03:21:22.363Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "9e3125ed-35a0-4c3b-9a0b-da0d31bca2a6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:de52a815",
+    "workerRunId": "de52a815-5b42-427b-bc50-50d4fbb12d4a",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "12bda21f-df77-4985-aa41-225b3368cbbb",
+    "timestamp": "2026-03-26T03:20:58.358Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "e241645b-68cc-45e7-bc93-89eeaa77b902",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:8a6da25a",
+    "workerRunId": "8a6da25a-f1ca-479e-a845-5c4c4cd689a7",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "3b8e9680-8f8f-44fd-93eb-7838b1eaec50",
+    "timestamp": "2026-03-26T03:20:42.364Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "50784e20-bf65-4ab6-921f-26d33e56882e",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:452066d8",
+    "workerRunId": "452066d8-8d94-4ac0-8157-6529d6e4c5e2",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "125040ef-3034-40fc-a00f-b4805ff7b34f",
+    "timestamp": "2026-03-26T03:20:18.358Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "c0f13729-8697-4df1-9d21-594d8a700f3c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:7102f414",
+    "workerRunId": "7102f414-53a5-4350-a915-dc20efb5979f",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "f0b25d4e-9ea0-4700-9bf0-d6d2461ea3ce",
+    "timestamp": "2026-03-26T03:20:10.339Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "77d6fe4e-e82a-4906-94c4-1b1358e27048",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:973d4d58",
+    "workerRunId": "973d4d58-ea36-4fd1-ba8b-825ddbd4b336",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "6e792a88-256b-4943-a8b2-bb76a6b5b20e",
+    "timestamp": "2026-03-26T03:19:46.341Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ed79e27d-6bf8-41c0-866b-2a612c0750f6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:d346d7cd",
+    "workerRunId": "d346d7cd-3634-4b23-800d-df183be0a31a",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "fbbdb8ea-c489-414c-aeea-164fe7cb20a7",
+    "timestamp": "2026-03-26T03:19:38.302Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "2f52ef4f-4cdf-4d37-a9c7-be490d9c73c1",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:d59391f3",
+    "workerRunId": "d59391f3-9576-43d5-8a4e-bc6cbead8bc0",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "18908769-c82e-4ca7-aa9c-29ef28056f31",
+    "timestamp": "2026-03-26T03:19:06.345Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b86dc498-02ab-4ca1-9087-8d66532dbe3a",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:859a594b",
+    "workerRunId": "859a594b-76af-45d5-9930-94ba46524696",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "fa74af56-8c41-4e4a-b90c-ca444204ffe4",
+    "timestamp": "2026-03-26T03:18:58.254Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "3c7d0083-c15d-43c4-8abe-c9f19f09480f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:905d990f",
+    "workerRunId": "905d990f-9ae2-44da-b32a-b1d13d4d24bf",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "c19a97cc-cf90-41ab-b5a9-f2e6a1deb37d",
+    "timestamp": "2026-03-26T03:18:26.275Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "d7af8039-24e3-4405-a77d-be80b8c990f8",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:a2e91efe",
+    "workerRunId": "a2e91efe-8ddd-409c-832b-6614bb466210",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "efa1d9f8-ea30-4f99-b247-c0256cf3bd79",
+    "timestamp": "2026-03-26T03:18:18.230Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "dc026be1-4676-4d9c-b77b-fcaa78f6ef01",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:9e0dd30a",
+    "workerRunId": "9e0dd30a-969f-4335-834e-499591a82843",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "3137ee2d-552f-4ec9-828a-6b744f571dff",
+    "timestamp": "2026-03-26T03:17:54.242Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "1b9d3201-c00f-43db-b32c-2abfc1e1d67d",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:bc6c82ff",
+    "workerRunId": "bc6c82ff-c86f-478e-a8ff-af55eced795e",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "f30b6139-1106-41c6-9e46-51a85ec503ed",
+    "timestamp": "2026-03-26T03:16:56.212Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "cd4e6869-1dea-4797-aa41-177161d070ab",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:07aa2e23",
+    "workerRunId": "07aa2e23-54ae-494b-a07e-38839c2e0d14",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "e4541c59-7cb5-40c2-842c-b67b87ff2844",
+    "timestamp": "2026-03-26T03:16:48.184Z",
+    "model": "google-gemini-cli/gemini-3-flash-preview",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "google-gemini-cli/gemini-2.5-flash",
+      "anthropic/claude-haiku-4-5"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ceb9d21d-d35e-4d64-9f92-e2b51d748d94",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:36ce9127",
+    "workerRunId": "36ce9127-bd05-445d-a1af-077e33582918",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "991eebde-d04e-45b3-ab00-4c5de14ef6de",
+    "timestamp": "2026-03-26T03:16:16.145Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "03003645-e794-45fa-a39f-889b1c5d6fac",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:e1da963f",
+    "workerRunId": "e1da963f-2f96-426a-b2ac-0e9fc2513bb5",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "de26ace5-dfe1-4371-b3c8-5de9fb861893",
+    "timestamp": "2026-03-26T03:16:08.139Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "9be97b41-1c33-4c5e-ae6e-934764e1d95d",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:20d8646a",
+    "workerRunId": "20d8646a-1f43-4117-b507-706ee119e850",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "fc970a8e-fa46-4c51-9d0b-c368d2c835d5",
+    "timestamp": "2026-03-26T03:15:44.122Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "4fb3a102-de38-4d04-8023-66f913852942",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:2eb399b3",
+    "workerRunId": "2eb399b3-8efb-4682-aeb5-9b9ceee72f95",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "a6ebf867-c1de-4e84-a80d-3d74a09ba72d",
+    "timestamp": "2026-03-26T03:15:36.160Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "13b51809-75fe-4f09-894e-b7a6ca70568a",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:3a5b44aa",
+    "workerRunId": "3a5b44aa-898e-4c67-af92-7de81709babc",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "06aab2f3-864f-4faa-b211-eb8a9512c2f7",
+    "timestamp": "2026-03-26T03:15:04.095Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "6aab0777-2259-4630-9476-6c238969733f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:9c7d5838",
+    "workerRunId": "9c7d5838-e5e9-4023-87ac-b2f79930979e",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "bfabb654-702e-4572-a10a-8c7897694a9c",
+    "timestamp": "2026-03-26T03:14:56.092Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "6dad4c6a-7bae-4968-9d89-60590f50c125",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:345538c1",
+    "workerRunId": "345538c1-4e42-4b35-baf4-cafa3f781709",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "a5e818dd-2a68-4c76-8d17-3b43703c2b52",
+    "timestamp": "2026-03-26T03:14:24.052Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ffc4ff57-cb79-401f-9171-11134aaebcf2",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:b5046724",
+    "workerRunId": "b5046724-05db-476a-9d17-07955007bbab",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "c858ac2b-81db-487c-a135-92bea1111fd7",
+    "timestamp": "2026-03-26T03:14:16.083Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "e8ebdd20-cbe1-4569-af83-b00e816f9181",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:0d0c1ee2",
+    "workerRunId": "0d0c1ee2-6b0f-47f1-9012-1452246e38f2",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "05c30509-9928-4a7d-8f9b-e794c082ccc6",
+    "timestamp": "2026-03-26T03:13:52.039Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "eb307896-5419-437c-8bca-1fb0b51252b9",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:cbb3bf29",
+    "workerRunId": "cbb3bf29-5d44-466f-96c1-a3c26864dac9",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "0063fee5-068a-4100-8b49-49c01683067a",
+    "timestamp": "2026-03-26T03:13:43.984Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "d88fb333-f98b-442d-bdc3-7c86d0992d8e",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:427d610f",
+    "workerRunId": "427d610f-8619-4080-8151-3a4f98be5002",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "38b62917-a647-4c3e-92c0-c5ad8f38205a",
+    "timestamp": "2026-03-26T03:13:12.001Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "47f58a81-f4d7-4252-81eb-a1691dace84e",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:e4184d9d",
+    "workerRunId": "e4184d9d-e039-44da-83b1-bff26ac00b9d",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "5ca4bdc6-325d-4c2f-9a61-ee121c217844",
+    "timestamp": "2026-03-26T03:12:23.975Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ac409d6a-1569-46a3-9bb3-8e27ad2714e2",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:9f22ea08",
+    "workerRunId": "9f22ea08-d913-4143-ba64-336f4f228a4a",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "566df3e9-d663-49dd-93f5-e12cdb5cdcda",
+    "timestamp": "2026-03-26T03:12:15.994Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "3fcd094d-93af-420d-84c8-66f7208b0eee",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:e5a1a1ee",
+    "workerRunId": "e5a1a1ee-e2a9-4750-a98a-0f811deaaf0c",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "df94449e-ced5-4c27-b120-49c659adb78f",
+    "timestamp": "2026-03-26T03:11:43.952Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "e3bb8ac3-9d89-4a19-9270-bfc115599b13",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:b7d94f41",
+    "workerRunId": "b7d94f41-a3df-4ccd-bbd9-f13b1285b2ec",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "16194f61-4b7c-4a57-94fa-9ddd7799f1b5",
+    "timestamp": "2026-03-26T03:11:35.938Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "3fad45ab-e2ea-455d-8c3b-049c3c6f4511",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:12c079f4",
+    "workerRunId": "12c079f4-792d-43fa-8015-e024da4d388d",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "cc002523-ca2f-42a5-a335-640d41a33e38",
+    "timestamp": "2026-03-26T03:11:11.920Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ff30d496-6b97-4c18-87b9-e6fe1c5b87e8",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:cbce4733",
+    "workerRunId": "cbce4733-0f51-4e4b-ab55-f82f340efb67",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "84ed1755-06c3-4e1d-9ad0-c5df27301047",
+    "timestamp": "2026-03-26T03:11:03.915Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "71631e5f-d4da-4ab9-8326-a68507050609",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:67542732",
+    "workerRunId": "67542732-5183-4181-9a07-e134bae78156",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "3ba8d31c-547d-46d7-871e-2bc088e0a9d7",
+    "timestamp": "2026-03-26T03:10:39.888Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "0f694534-aed8-47d1-ac2f-b35785273652",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:681bef5f",
+    "workerRunId": "681bef5f-995e-4f07-a507-e2e7499b5a90",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "cf026c9f-0947-4870-b759-9e8ff38f9329",
+    "timestamp": "2026-03-26T03:10:31.899Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "1dbff801-500c-430c-ab70-9d18018b6114",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:f62beea7",
+    "workerRunId": "f62beea7-c81c-439f-aa92-78aa986c7a3e",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "ac3e8734-35f7-4e95-a68c-5de0a68c954d",
+    "timestamp": "2026-03-26T03:10:07.871Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "df6d7784-ecf2-4e58-b53e-ddf56a5ba607",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:e8715887",
+    "workerRunId": "e8715887-6fee-4b95-b064-8cb76c178b55",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "0edff1f0-e42f-492e-a3d2-cf8fdbd1d34c",
+    "timestamp": "2026-03-26T03:09:59.853Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "e5f44459-1b67-455e-bf77-036f3e4e032c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:36e0d0b1",
+    "workerRunId": "36e0d0b1-f951-4fbe-a3b5-a6b1032ca6f6",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "8ea5c5bd-72c6-44ae-8a60-bec855ee7742",
+    "timestamp": "2026-03-26T03:09:35.846Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b9c13b4c-6785-4e4b-b954-7c73c75e90c1",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:cdf83d17",
+    "workerRunId": "cdf83d17-a5f9-46aa-aafe-6049ba3dcaf7",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "42760769-5957-4070-9193-4e0ae8300c6f",
+    "timestamp": "2026-03-26T03:09:27.838Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "74db7922-bc97-4645-bcd8-7137ee3d55dd",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:de687fe5",
+    "workerRunId": "de687fe5-1bb6-43d6-b0ef-1eb611454f3c",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "e3254a21-95cc-4d57-8859-194ca12190db",
+    "timestamp": "2026-03-26T03:08:55.790Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "647bae57-093f-4219-aa1e-624dbbdf9e35",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:fa38be4b",
+    "workerRunId": "fa38be4b-e71e-412b-be0e-ea3b79eb50f9",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "b60729f4-e4ec-485b-b368-2f4486499283",
+    "timestamp": "2026-03-26T03:08:23.766Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b4c376a6-f7fe-4a0a-a2db-bee4c52cab02",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:4dec4fdf",
+    "workerRunId": "4dec4fdf-ed58-4186-831b-5753ed751066",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "14fec762-bfe6-410f-998c-f52f072fd25c",
+    "timestamp": "2026-03-26T03:07:59.734Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "289f471c-e9d0-4859-ab2e-6fe606258e98",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:reviewer:e839ab3c",
+    "workerRunId": "e839ab3c-97f1-485b-8d28-bdfd73db5dd0",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "c7dff9ce-471a-48a5-9784-ffa1888d8bab",
+    "timestamp": "2026-03-26T03:07:27.641Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "996f0d66-9dd5-4b5c-84d2-2915a8c7f069",
+    "tier": "specialist",
+    "taskSummary": "coord-1774494445605 builder stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:builder:9b83eb2d",
+    "workerRunId": "9b83eb2d-5b1c-4fcf-9126-ce8443042878",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "0f46bc94-aba6-49b3-92a1-a6d40af26ced",
+    "timestamp": "2026-03-26T03:07:19.643Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "7ca984d4-6f49-4191-9124-4df573c90e75",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:4dd1f6aa",
+    "workerRunId": "4dd1f6aa-6dc3-4f51-81f1-2460d21328a3",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "e5307c35-8855-43cc-89a1-d47ed6b5b682",
+    "timestamp": "2026-03-26T03:06:39.653Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "6e933878-a2f7-4a0c-924f-8e691aa7bbd5",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 5",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:ef03e186",
+    "workerRunId": "ef03e186-f325-4f22-9caf-94974d506b78",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "6685f34e-6437-439a-9490-9a4330b122db",
+    "timestamp": "2026-03-26T03:05:59.635Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "62c9f4cf-3217-4edd-b394-3d98d75ee988",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-success-unverified",
+    "workerSessionId": "agent:main:subagent:writer:1b20fa23",
+    "workerRunId": "1b20fa23-09bb-4c2a-9480-aed8e42709c5",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "3560c0e2-b019-48c9-9193-fdbdf607f439",
+    "timestamp": "2026-03-26T03:04:32.919Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "1b652687-e968-4fda-be33-90bb22ba0e92",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "native-child-session-unverified",
+    "workerSessionId": "agent:main:subagent:reviewer:2b83ffec",
+    "workerRunId": "2b83ffec-0f5a-4f16-9731-8a54d3d6f6dc",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "7dd57561-2838-44fb-96d7-1f1082b16f61",
+    "timestamp": "2026-03-26T03:02:56.604Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "637a865e-e0e3-4462-beac-fee66bc358a2",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:builder:0fa67fb9",
+    "workerRunId": "0fa67fb9-e58f-434d-9baa-6de0da4436d0",
+    "announceStatus": "received"
+  },
+  {
+    "id": "a2749d2d-5750-4a01-8cee-7b8179ef115f",
+    "timestamp": "2026-03-26T03:02:24.517Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "5332553a-7fa0-4e9d-a947-3a329ee5d5bb",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "native-child-session-unverified",
+    "workerSessionId": "agent:main:subagent:reviewer:91adb848",
+    "workerRunId": "91adb848-4847-4785-b352-9e06be6c1c59",
+    "announceStatus": "child-session-unverified"
+  },
+  {
+    "id": "56ec9e91-dc17-45fe-ad42-515e66c9be61",
+    "timestamp": "2026-03-26T03:00:07.788Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "611773b5-1924-4eef-b34a-4b2124098a58",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:00c7dcf6",
+    "workerRunId": "00c7dcf6-67f0-4225-b16f-bab973bc90c6",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "44d8f73a-23ec-4ab6-a503-12792c091442",
+    "timestamp": "2026-03-26T02:56:12.203Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "0485495a-78c3-4ef3-95e9-a384cb002c48",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:0b32a342",
+    "workerRunId": "0b32a342-e9b9-4f34-9df0-3e753e508f14",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "17f43f7b-5cc5-4662-993f-04770250f501",
+    "timestamp": "2026-03-26T02:54:09.747Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "de49d572-90de-484b-bb9b-2168b682fd77",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:builder:b65d9c35",
+    "workerRunId": "b65d9c35-0a47-41bc-b9bf-fa6d8f3b6301",
+    "announceStatus": "received"
+  },
+  {
+    "id": "df9c8b82-ae16-4cb3-848a-a35689d40daf",
+    "timestamp": "2026-03-26T02:53:20.408Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "7b96b0af-3e59-496b-b7a8-690c26387840",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:reviewer:9332503a",
+    "workerRunId": "9332503a-8014-4418-9891-59e47985fce1",
+    "announceStatus": "received"
+  },
+  {
+    "id": "6963c335-31f6-4316-a7ba-b39fe19f8797",
+    "timestamp": "2026-03-26T02:52:23.578Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "284a7c5c-cabe-446a-b127-0db753f3a88b",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:builder:5a4ed800",
+    "workerRunId": "5a4ed800-2617-49ca-9f9f-c88dd8fe4914",
+    "announceStatus": "received"
+  },
+  {
+    "id": "d79cb7c0-0330-41ba-828b-276917f50f5a",
+    "timestamp": "2026-03-26T02:51:50.694Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "80882c15-e194-4045-a6a3-a7226d082799",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:reviewer:8c4688c6",
+    "workerRunId": "8c4688c6-d8f7-463f-8c21-0a3e198696e6",
+    "announceStatus": "received"
+  },
+  {
+    "id": "4f64a823-2837-4af3-a1cd-31700a3c1ef8",
+    "timestamp": "2026-03-26T02:51:32.944Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "21b805d8-0861-458c-9785-627674e515d6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:builder:985efaa5",
+    "workerRunId": "985efaa5-f84a-4de8-8c64-e6bcbd830583",
+    "announceStatus": "received"
+  },
+  {
+    "id": "0eb6fd80-da5b-4872-80d5-6eaf1ecadafa",
+    "timestamp": "2026-03-26T02:51:06.859Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "73c01325-03d6-419b-9f2f-506af9a9dacd",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:reviewer:f780caaa",
+    "workerRunId": "f780caaa-dbc4-4f74-bf69-4131a8a4f286",
+    "announceStatus": "received"
+  },
+  {
+    "id": "5ad0bcf6-5720-4339-8f36-47ed2336df1e",
+    "timestamp": "2026-03-26T02:50:40.569Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "751450bf-d98b-4bd4-93ca-33b03e5c86f0",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:builder:c703b94d",
+    "workerRunId": "c703b94d-b5a5-47fa-81e2-d6c73edd8f03",
+    "announceStatus": "received"
+  },
+  {
+    "id": "c1234fd7-6b65-4b76-8f84-e5c26a81bc28",
+    "timestamp": "2026-03-26T02:49:05.379Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "9f5b15fe-8a95-4505-91f2-8e9add1b09de",
+    "tier": "specialist",
+    "taskSummary": "coord-1774493345271 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:cf5103bc",
+    "workerRunId": "cf5103bc-7937-45db-8459-8cf46035d59f",
+    "announceStatus": "received"
+  },
+  {
+    "id": "794f7d6a-574f-4645-bf0b-5f8f61648195",
+    "timestamp": "2026-03-26T02:50:13.877Z",
+    "model": "localmistral",
+    "tier": "local-deep",
+    "taskSummary": "Crew reactive reply [deep] writer via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "36bff39b-8e19-41fb-bfc6-525a301c4109",
+    "timestamp": "2026-03-26T02:50:12.553Z",
+    "model": "localmistral",
+    "tier": "local-deep",
+    "taskSummary": "Crew reactive reply [deep] researcher via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "c3acec32-0c7e-4509-ba91-378d17523c6b",
+    "timestamp": "2026-03-26T02:50:03.273Z",
+    "model": "localmistral",
+    "tier": "local-deep",
+    "taskSummary": "Crew reactive reply [deep] writer via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "78bb5610-70e5-41ca-9504-2f07aff1ea96",
+    "timestamp": "2026-03-26T02:49:55.809Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] researcher via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "c8f2286a-8f51-405c-8dbc-1fa4b0eb760d",
+    "timestamp": "2026-03-26T02:49:30.888Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "2b5091ab-2513-433c-b541-ac04dae6a354",
+    "timestamp": "2026-03-26T02:49:29.150Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] researcher via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "31f9b344-62d2-454f-9965-e2ee32a8eb2d",
+    "timestamp": "2026-03-26T02:49:23.808Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "0785d8e8-299c-46af-940a-4356d19eb0b8",
+    "timestamp": "2026-03-26T02:36:29.439Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] researcher via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "e9fb28db-7fff-4409-9af7-9d105a22a485",
+    "timestamp": "2026-03-26T02:36:27.810Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "eb87b196-4de5-4bb9-8c8c-a4cceb9e86a7",
+    "timestamp": "2026-03-26T02:34:56.924Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] researcher via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "9af9f6ec-1504-436c-b46e-c908561448df",
+    "timestamp": "2026-03-26T02:34:55.196Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "1d32a6bf-fc3c-4dcf-af7c-2efaeda9ee5d",
+    "timestamp": "2026-03-26T02:34:08.886Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "d522825d-1b1a-4dfc-a80e-1ed05b2b2704",
+    "timestamp": "2026-03-26T02:33:44.231Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "e55078e3-5b32-4adf-ac46-fbc8cbf20674",
+    "timestamp": "2026-03-26T02:33:23.052Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "4612aeeb-c03b-444e-856a-a27ab3b5fa0a",
+    "timestamp": "2026-03-26T02:32:53.330Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "7b552ac5-90d8-4595-b79a-50b3b7d91754",
+    "timestamp": "2026-03-26T02:32:28.350Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "07436644-61d0-4bae-a7ed-24a897319c19",
+    "timestamp": "2026-03-26T02:32:12.603Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "1f2d3c0e-5fd2-4739-947a-677ef7364f6f",
+    "timestamp": "2026-03-26T02:31:27.521Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "8c6b585f-1af6-4148-8ed5-76db47065b24",
+    "timestamp": "2026-03-26T02:20:21.677Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "033d6e21-5136-4012-a6df-330f969f1703",
+    "timestamp": "2026-03-26T02:20:09.625Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "tier": "specialist",
+    "taskSummary": "fw015-p3a-native-1774491535365 researcher stage 1",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "f156c982-683b-4937-87d4-1c87fdf9f073",
+    "timestamp": "2026-03-26T02:20:08.397Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "362c9fbd-2a3e-40ae-952c-a15fc2f79312",
+    "timestamp": "2026-03-26T02:19:51.878Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "79bf84c3-75db-4960-bd32-1b185b82fa3c",
+    "timestamp": "2026-03-26T02:19:37.691Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "a970c21b-4243-4d43-b582-b2981f724bc1",
+    "timestamp": "2026-03-26T02:19:12.377Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "46c360b3-89f2-411d-a25f-c37a8237d2ba",
+    "timestamp": "2026-03-26T02:14:22.451Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "bbbb627c-d397-4076-a12c-462ac36471c2",
+    "timestamp": "2026-03-26T02:13:07.968Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "1352c882-bb68-4720-ba2f-4967647a5c4e",
+    "timestamp": "2026-03-26T02:10:55.657Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "317c928c-3477-4eaa-958f-e1066e551464",
+    "timestamp": "2026-03-26T02:10:38.508Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "a0cd513d-484d-46ba-b294-47888ad7b513",
+    "timestamp": "2026-03-26T02:06:36.485Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "049237d7-7c1f-442b-bd78-b267b6607221",
+    "timestamp": "2026-03-26T02:05:05.862Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "599f5e8c-9a8f-4d12-810c-0a0fac5cca0d",
+    "timestamp": "2026-03-26T02:04:33.281Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "2b04c2fb-a4c2-447c-9f36-9de0a1ab46d0",
+    "timestamp": "2026-03-26T02:04:10.939Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "94d161e0-13f6-4cc5-beac-8f04485165e1",
+    "timestamp": "2026-03-26T00:50:50.323Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "a4314941-bc13-48d3-84bc-893566c80324",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 writer stage 4",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:writer:7af163d2",
+    "workerRunId": "7af163d2-a460-40cd-8b7b-7c322dfd3ed2",
+    "announceStatus": "received"
+  },
+  {
+    "id": "8fffd6e4-f356-4be6-baeb-fd719ba5084f",
+    "timestamp": "2026-03-26T00:50:32.080Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "4b6d00f0-2a7c-46c4-a367-ae90c49650c7",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:reviewer:c11f64d5",
+    "workerRunId": "c11f64d5-529f-4f6d-9d2a-e1ff41f81159",
+    "announceStatus": "received"
+  },
+  {
+    "id": "4f780185-9019-433c-bbe7-ec06e21e93b5",
+    "timestamp": "2026-03-26T00:46:07.258Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "e3b72772-ed14-454f-a4cd-3947454d31db",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:c5040f55",
+    "workerRunId": "c5040f55-b419-4bd1-881c-fad9f8f36417",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "d9cfd961-2a9c-40fe-b29b-8886b70e5646",
+    "timestamp": "2026-03-26T00:43:40.256Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "e14cf7b4-f352-4357-871e-34d2f9d553ad",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:0d5fb809",
+    "workerRunId": "0d5fb809-28ab-4d39-93bb-a6c5d748590f",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "8399be14-4d6b-44f9-87b7-c921eb5ade40",
+    "timestamp": "2026-03-26T00:41:15.490Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "e2f6ae72-2798-46c2-bfd7-0c270716c64f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:98ebab4e",
+    "workerRunId": "98ebab4e-b475-440e-b0a3-4a15469ac775",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "d13a19f3-61c8-49e9-8206-a2606cf6546d",
+    "timestamp": "2026-03-26T00:38:48.499Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "dbfb6726-b3e8-4aeb-81a7-16e2b9a74ce2",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:c3e81341",
+    "workerRunId": "c3e81341-a6dd-45e9-8f60-55486b5ed71b",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "f76f5797-1335-4b94-be8a-27e1cccfd37a",
+    "timestamp": "2026-03-26T00:36:23.710Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "4b3ffc82-a7b2-42e4-8d7d-9a0e1f0f6e7a",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:b9006e97",
+    "workerRunId": "b9006e97-471a-4f6f-aa0c-a966a3a4dd5b",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "802d36b0-6529-4cba-9dbb-85bd6c2173bd",
+    "timestamp": "2026-03-26T00:33:56.700Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "3d199a37-f373-46ad-8d8d-50aae2133790",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:800d04ba",
+    "workerRunId": "800d04ba-0394-4f71-89e7-c66a2680b64e",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "3a3fe998-f266-4ad1-b36f-bd72b678ed41",
+    "timestamp": "2026-03-26T00:31:31.967Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "124133cc-05b5-44ed-979c-4deb904b69ad",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:6be93e0a",
+    "workerRunId": "6be93e0a-dd40-44e7-9b88-a0cb1a3100d6",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "4f4f1087-7194-40e9-9035-8d47ef577a77",
+    "timestamp": "2026-03-26T00:29:05.071Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "cf1e5297-6dd0-4d88-9094-fc7941a35b8c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:29b71bcf",
+    "workerRunId": "29b71bcf-f2e0-4e21-b4b1-a3165beae5d0",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "ee1bcaee-9fed-452e-ae9c-673119ab03fa",
+    "timestamp": "2026-03-26T00:26:40.443Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "65da5251-f4d4-4c52-a220-a60d327a375f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:f784693b",
+    "workerRunId": "f784693b-288f-4dcb-8a80-79fb9c926d4f",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "580a64cf-cb30-412f-b64a-af6bcac7d598",
+    "timestamp": "2026-03-26T00:24:13.606Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "a84b485e-70af-4ec8-98a4-c41495b7d4f6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:9c778df1",
+    "workerRunId": "9c778df1-1681-4b47-a867-4fdeb8d2946f",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "64548029-c22c-4843-88fa-a034d6696464",
+    "timestamp": "2026-03-26T00:21:48.911Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "e944ac4a-890f-44a4-91bd-a14a08ba0786",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:8e2c057a",
+    "workerRunId": "8e2c057a-cf57-40cf-b014-52ece4e26e05",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "efba43e4-a635-415a-8e30-16d00ec9525c",
+    "timestamp": "2026-03-26T00:19:22.135Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "f10bf427-d8f1-4290-8cd5-bedf3f593022",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:3f2af2aa",
+    "workerRunId": "3f2af2aa-77bf-4d72-ba91-69e55c8d81b4",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "77720516-205c-4c7c-bc64-407afd75c51e",
+    "timestamp": "2026-03-26T00:16:55.310Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "c5ee5a38-2a91-4dbc-a095-64cb2a8f02e6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:61892e39",
+    "workerRunId": "61892e39-ff6e-4e13-a617-f50c8f712569",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "123b058f-0303-4f36-992b-aa42e2dca77d",
+    "timestamp": "2026-03-26T00:14:30.615Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "708a0f6c-96d8-4448-bae3-87c20f067481",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:8d626e0b",
+    "workerRunId": "8d626e0b-ff92-4ac7-896c-a9832a6ece2e",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "ce18a0b5-cd52-4ea9-b9cf-4cafdcb983ea",
+    "timestamp": "2026-03-26T00:12:03.847Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "1699cc8c-8bd6-408e-af44-d6cdeb1b2f70",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:e99eb407",
+    "workerRunId": "e99eb407-d867-4701-8a7b-b903bc82fe9a",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "47a97c43-05e5-422e-a4cb-f4880de86066",
+    "timestamp": "2026-03-26T00:09:39.176Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "a5b21810-7bbd-4151-8c28-58db3e2698d7",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:bda88382",
+    "workerRunId": "bda88382-a366-4451-830b-e4604b1130f5",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "207881c9-b0db-47ea-b37c-29768fe23565",
+    "timestamp": "2026-03-26T00:07:12.397Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "d00dc5c8-0e28-4363-bdf9-dfe0b0cb6fbc",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:b70b444b",
+    "workerRunId": "b70b444b-0eea-4c66-919a-d373b19136e4",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "d05d0ea2-6a64-474a-a380-8c7f0b5eb6ca",
+    "timestamp": "2026-03-26T00:07:56.508Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] builder via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "609e2186-6d8d-4842-91ef-435a694a7032",
+    "timestamp": "2026-03-26T00:07:54.712Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] idris via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "62749311-0653-4331-bfbb-15f6109161d9",
+    "timestamp": "2026-03-26T00:07:53.310Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] reviewer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "837c0ce9-24f3-4d69-b160-ffe766a8cc6a",
+    "timestamp": "2026-03-26T00:04:47.822Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "df666846-575d-45a6-a57d-e734f6cf2396",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:8d5c9137",
+    "workerRunId": "8d5c9137-5894-4996-aef8-0add25b23bf8",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "bee6afb7-69cb-4b56-bd89-369766c219ee",
+    "timestamp": "2026-03-26T00:05:59.439Z",
+    "model": "localmistral",
+    "tier": "local-technical",
+    "taskSummary": "Crew reactive reply [technical] idris via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "1e94fcae-9812-4b49-ba82-3d7bdde4f5a9",
+    "timestamp": "2026-03-26T00:05:58.601Z",
+    "model": "localmistral",
+    "tier": "local-technical",
+    "taskSummary": "Crew reactive reply [technical] researcher via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "978d613c-2379-41e4-a93d-88e229a6040a",
+    "timestamp": "2026-03-26T00:05:56.845Z",
+    "model": "localmistral",
+    "tier": "local-technical",
+    "taskSummary": "Crew reactive reply [technical] reviewer via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "9e067b24-155d-449d-ad92-1b8709169e5d",
+    "timestamp": "2026-03-26T00:02:21.022Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "46ce41ba-4f9c-4756-8bfe-f6adbe310bea",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:b366992b",
+    "workerRunId": "b366992b-cfe8-4ce3-8928-28cdedd93b84",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "9df0a9f3-4061-40cb-83e6-cecb0f33bf8e",
+    "timestamp": "2026-03-25T23:59:56.402Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "1d15a885-d10b-4d9d-839e-23113c1f441b",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:60bb0b0a",
+    "workerRunId": "60bb0b0a-e5a7-4dd9-9966-f2545c70cea4",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "68c73155-aeb3-4178-83cb-8f76df1c0044",
+    "timestamp": "2026-03-25T23:57:29.583Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "987e38ae-024b-44b0-b44c-6dca37825f90",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:02becd0f",
+    "workerRunId": "02becd0f-17c0-4d61-82df-1775b2b7a497",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "2e8ff0bd-b151-4c63-ba1c-fb9b7bf998ec",
+    "timestamp": "2026-03-25T23:55:05.025Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "5ec07469-c13d-4d68-ae13-6c110ac2aef9",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:9dfad03d",
+    "workerRunId": "9dfad03d-e912-42f2-b05b-46fb22cc94d3",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "e654bf59-3ea1-4e75-a8cf-5084994cf0da",
+    "timestamp": "2026-03-25T23:52:38.342Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "eb839fce-a38c-4084-a421-e375a6d90469",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:b4676f4a",
+    "workerRunId": "b4676f4a-0f08-4e16-b3a4-a2dcb28e0bf9",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "99a64f58-7feb-4141-ae54-82220d2f8624",
+    "timestamp": "2026-03-25T23:50:13.840Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "f868130b-f38c-402a-b6b2-96c71f8e9b0f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:b0972457",
+    "workerRunId": "b0972457-3817-40d1-b8d2-022e038e2d9d",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "4dfc66d3-24ed-43d9-9134-79e90ccc53f3",
+    "timestamp": "2026-03-25T23:47:47.223Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "897209ba-d518-433f-9e71-12fa6aa7a30e",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:332decae",
+    "workerRunId": "332decae-7c20-40f0-a86b-34e94e651d8b",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "b8899f90-3cd0-4bb6-a25e-430f4867237f",
+    "timestamp": "2026-03-25T23:45:22.714Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ac128d12-6784-41c1-9ff7-020b8d612e60",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:62685cf8",
+    "workerRunId": "62685cf8-b467-4808-addc-0d3af703469a",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "20a66918-fda6-4065-85bd-f6b53b9281cd",
+    "timestamp": "2026-03-25T23:42:56.095Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "02172024-e67c-4849-9f84-14510c012489",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:895bf3d8",
+    "workerRunId": "895bf3d8-e16f-4766-84b6-f122681fc329",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "5cb20b07-3cfc-4543-b12f-d5c12fbfa3a3",
+    "timestamp": "2026-03-25T23:40:29.420Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ae620765-2beb-454f-b82a-593f959f6ae5",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:130d8b0d",
+    "workerRunId": "130d8b0d-ee46-4ff7-bb9e-a3add9bdac94",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "bc48c880-8710-4dd3-8ac5-2b4d9083e4e3",
+    "timestamp": "2026-03-25T23:38:04.920Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "50d84c6f-217e-453f-9394-4a7208e81eec",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:277859c8",
+    "workerRunId": "277859c8-7257-4d24-95d3-b2b0b433687c",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "b3928d89-eef9-4f55-9ace-3346e27a55d2",
+    "timestamp": "2026-03-25T23:35:38.210Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "1873b79e-c632-4a1b-b6e5-4bd11e7d09bd",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:ce984a64",
+    "workerRunId": "ce984a64-b6fd-40d8-8b5c-3e20e3d7ebed",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "573f761e-6fa7-400a-8dcd-3ee34623acb2",
+    "timestamp": "2026-03-25T23:33:13.682Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "f4ea3f4a-5fed-49e5-9125-d9b75452492e",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:a6a2b4bd",
+    "workerRunId": "a6a2b4bd-1f85-41e9-8773-156f0fa09622",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "5bc7d064-cc2e-4dcc-bea6-0c00a589b0fc",
+    "timestamp": "2026-03-25T23:30:47.033Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "14bece43-187e-41be-b9bb-152db55c2301",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:e9e95def",
+    "workerRunId": "e9e95def-fa30-46cb-8ec9-e67fc95dca11",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "c2bbffaa-b86b-45cb-8c8a-8fa3ec021f4f",
+    "timestamp": "2026-03-25T23:28:22.479Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "fddc6ee5-fbd1-4317-93a4-30ae1083dcb9",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:d6271155",
+    "workerRunId": "d6271155-3890-4605-be3b-0c16c1e1bc7f",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "ba94e99f-170a-4f62-9fa7-33ac73758cf0",
+    "timestamp": "2026-03-25T23:25:55.912Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "9adf2158-cc23-4056-94ca-daec0e877578",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:2024edd8",
+    "workerRunId": "2024edd8-bc91-48aa-af3a-cbdcc125104c",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "294fafd2-08de-4bbc-8210-f9319a8dc667",
+    "timestamp": "2026-03-25T23:23:31.426Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "b5d44733-8ad8-4fed-b3d1-21acef548528",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:3d64f11c",
+    "workerRunId": "3d64f11c-bbf8-4dad-885e-41cb4377c6b1",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "ef3791a2-2f3c-4b95-a309-5d1d93c14575",
+    "timestamp": "2026-03-25T23:21:04.909Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "8afcd570-befe-4a84-8d61-48abc56447a0",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:ae5a13aa",
+    "workerRunId": "ae5a13aa-3e0f-490e-8a84-e9405347bbe5",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "9513e0af-5981-4bdc-8c43-8c173ebcbad2",
+    "timestamp": "2026-03-25T23:18:40.491Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "d7f08635-0dba-4c34-b4cf-8a36dde98f20",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:55b61cd4",
+    "workerRunId": "55b61cd4-0ca3-4951-8481-f16e66d2b87c",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "e7bc3330-8a00-44fd-bcaa-aa5522f94e8d",
+    "timestamp": "2026-03-25T23:16:14.045Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "aa965053-a8e3-4fa8-8500-57071c087515",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:7d6ddc2d",
+    "workerRunId": "7d6ddc2d-f2b6-4840-bda5-8327658b763a",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "98c03a71-77e7-4597-a669-e01588308787",
+    "timestamp": "2026-03-25T23:13:49.665Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "627fd699-0153-4cba-ae14-2ec69c7bbae5",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:a627fb69",
+    "workerRunId": "a627fb69-4f0b-4d67-a0bf-401aa313e679",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "78450a55-3444-4844-a8d8-cf83c054107f",
+    "timestamp": "2026-03-25T23:11:23.228Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "6f4ceffb-92bf-41c8-87d2-6e4bab775414",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:08056c86",
+    "workerRunId": "08056c86-70d9-4e08-ab65-46d858cea87b",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "58246a5c-575b-47ec-ac4a-469294f4bbcf",
+    "timestamp": "2026-03-25T23:08:56.799Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "746cd0f4-1761-4569-9bdc-99d6b5f9e170",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:f8862827",
+    "workerRunId": "f8862827-599c-4c17-bda8-2803344b181a",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "19f7445c-5d8b-4e73-b599-2f16950f6d68",
+    "timestamp": "2026-03-25T23:06:32.489Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "121545b9-a378-459d-96d2-bc3fd7d54b80",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:8dc3e6fe",
+    "workerRunId": "8dc3e6fe-1c02-479d-917c-8fa0fb1e95e5",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "d8e591bc-2d57-43bb-979f-66e1cf267376",
+    "timestamp": "2026-03-25T23:04:06.057Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "a7ec1cff-e80d-4529-ac3a-8f086cbbde38",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:150ef2ec",
+    "workerRunId": "150ef2ec-a39e-401e-b342-132b977b29b2",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "6703878d-8060-4afe-a6f2-0e5b84425e95",
+    "timestamp": "2026-03-25T23:01:41.706Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "198b4fb5-0ae2-4997-9873-48dd7a646114",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:3a5049f1",
+    "workerRunId": "3a5049f1-1c26-4c55-acd8-5d60276e804f",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "437b9b56-66fb-4607-96a9-d13396206c6c",
+    "timestamp": "2026-03-25T22:59:15.308Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "bacdb7bb-1f21-4ca8-a240-ed109f541721",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:3c210353",
+    "workerRunId": "3c210353-ae55-4fcb-84b3-d38dfc44e753",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "21e60009-cac5-4cb1-ba38-f619b65bc616",
+    "timestamp": "2026-03-25T22:56:50.938Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "bda7f7f2-b292-4858-a95f-f891207244bb",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:84dd8514",
+    "workerRunId": "84dd8514-a697-4a3a-9482-da4187613bc2",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "ae199c4b-299e-4b42-b1cd-c11f471736ca",
+    "timestamp": "2026-03-25T22:54:24.522Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "2b4d1baf-899a-4afb-a336-6619e24a6301",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:689f2c12",
+    "workerRunId": "689f2c12-4ae7-4aed-9229-826733140c05",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "0d18d9af-e04e-4806-af6e-4dcdee5db1f9",
+    "timestamp": "2026-03-25T22:52:00.141Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "13190e35-1a2d-4a42-b988-54ef0f6cf9a6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:reviewer:fc6924d8",
+    "workerRunId": "fc6924d8-c9de-4e7a-9e1f-09148b3e252c",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "2591d0d9-c56b-4f92-8438-f492ef65167a",
+    "timestamp": "2026-03-25T22:49:33.738Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "970406b3-3290-42aa-8a02-23733ed7b09f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:builder:6743ea03",
+    "workerRunId": "6743ea03-ff99-4f6a-b261-ba67148a0e72",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "9e37a3cf-7939-4ae2-91b6-11ded58567bd",
+    "timestamp": "2026-03-25T22:47:33.365Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "8bb12aae-e1f6-4778-b430-ef82d132cd25",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 reviewer stage 3",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:reviewer:2c6de00f",
+    "workerRunId": "2c6de00f-82e5-4c8c-aba9-0ea1de6518e0",
+    "announceStatus": "received"
+  },
+  {
+    "id": "dcf45b29-5f72-4081-bbd5-c2862148e51e",
+    "timestamp": "2026-03-25T22:46:35.295Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "e7191791-7aba-4289-a98e-afda59140d65",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:builder:55891976",
+    "workerRunId": "55891976-aba2-491f-a3ae-7b2b4c26634a",
+    "announceStatus": "received"
+  },
+  {
+    "id": "02db7c5f-6d9f-4eb0-af77-f029cd59a974",
+    "timestamp": "2026-03-25T22:45:35.148Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "fe1c23aa-838c-4e19-8fea-27fcd4be14b6",
+    "tier": "specialist",
+    "taskSummary": "coord-1774478728926 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:9bf1d62f",
+    "workerRunId": "9bf1d62f-7e64-4556-8c19-aafb5367aaf6",
+    "announceStatus": "received"
+  },
+  {
+    "id": "8dc1fd6c-419a-4575-95bc-c05a3edd56f9",
+    "timestamp": "2026-03-25T22:30:26.115Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "16dfc0c4-51ca-429e-a8e5-e6e5cb6d62a0",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466422205 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774477826115",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "8a77dc69-8710-4a54-85b8-0c8ca92a6cde",
+    "timestamp": "2026-03-25T22:30:18.108Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "48529142-361f-4713-a372-f04635581a21",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466422205 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774477818108",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "f3e4fe0b-2a03-400e-8160-45c1b3a9f0ac",
+    "timestamp": "2026-03-25T22:30:10.101Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "1a391ec0-9a60-4884-ab8e-792a1b24bd7c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466667696 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774477810101",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "bcf1601b-b29c-4a55-99a6-6f1975c50c63",
+    "timestamp": "2026-03-25T22:30:02.105Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "81e9e1bd-c537-4475-952a-d3e52f9f07f0",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466667696 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774477802106",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "c1abb414-accb-47bc-97a6-99a12de81870",
+    "timestamp": "2026-03-25T22:29:52.113Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "8f27b937-460c-4ce9-8507-ecc0290fb23e",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477756238 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774477792113",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "25bcc595-17f4-48b9-9954-d2954169b5b6",
+    "timestamp": "2026-03-25T22:29:44.105Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "8ee7201f-14dc-47e4-b964-f16e5d53df83",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477756238 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774477784105",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "1611dcba-f6f6-4c91-a743-39179af224e0",
+    "timestamp": "2026-03-25T22:29:18.077Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "33c4baaa-1786-4d1f-8696-d57f9c2c4f0b",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477756238 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:69267a7e-afd8-4b1f-a4a7-c4cbcddbf56c",
+    "workerRunId": "bb977952-7f80-4456-b7f6-9916c8e50aa3",
+    "announceStatus": "received"
+  },
+  {
+    "id": "d024efd7-5db9-4896-8f2c-ed821f5a3c0d",
+    "timestamp": "2026-03-25T22:28:43.963Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "15611fa8-d5f9-4b46-a585-4889140f3028",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466667696 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:dfdd6e5e-8304-43df-91c5-e71858d89d24",
+    "workerRunId": "e05db607-356b-40e3-a95a-750211f030e2",
+    "announceStatus": "received"
+  },
+  {
+    "id": "0732682c-1aeb-443e-a257-6de951089876",
+    "timestamp": "2026-03-25T22:28:35.950Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "29b899be-2a87-428b-8fe8-907480c5950b",
+    "tier": "specialist",
+    "taskSummary": "coord-1774476444626 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774477715950",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "99b7622c-8cc9-4438-9c1b-66f061e0f4d9",
+    "timestamp": "2026-03-25T22:28:27.957Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "1a4bef7a-9025-4c8c-a60d-2c5a1d4650cc",
+    "tier": "specialist",
+    "taskSummary": "coord-1774476444626 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774477707958",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "2794f8b0-6df2-4e7b-a167-5d989dc434b9",
+    "timestamp": "2026-03-25T22:28:01.900Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "2270758c-c7e6-4825-9568-5602ef7c2508",
+    "tier": "specialist",
+    "taskSummary": "coord-1774476444626 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:f496711c-5773-4abd-ada3-0d1892474195",
+    "workerRunId": "eb3e1826-15fa-43ec-b3f2-e71abf6d199e",
+    "announceStatus": "received"
+  },
+  {
+    "id": "480e956b-b127-4227-a987-893b92d81925",
+    "timestamp": "2026-03-25T22:27:53.879Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "012b0de9-7c9d-4346-89be-4bf64d8e97d0",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477616964 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774477673879",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "8bd38710-bc35-4236-9c08-515b142a1939",
+    "timestamp": "2026-03-25T22:27:43.899Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "36665961-531b-4300-9332-10f0dc92f32c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477616964 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774477663899",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "a7e69585-3a77-4c0b-8d45-06706f196848",
+    "timestamp": "2026-03-25T22:26:59.761Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "22192d7b-f96e-4f52-aa58-220f189f6cad",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477616964 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:d9f8b9f2-3ef7-4588-9b05-abd4c672bde7",
+    "workerRunId": "6ef43cd8-d3ef-4b2d-a75f-badc82cf5b0f",
+    "announceStatus": "received"
+  },
+  {
+    "id": "710b5dbb-6757-45f4-8dd3-e8897fff60b5",
+    "timestamp": "2026-03-25T22:27:13.708Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "tier": "specialist",
+    "taskSummary": "coord-1774477616964 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "50a1cf38-c45e-491e-8c0b-ddaed07cca0e",
+    "timestamp": "2026-03-25T22:26:33.356Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "ff6b27cf-92a5-4c21-a4cc-9785ee0a8cc5",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477558295 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774477593356",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "e21c8f2e-dff1-4910-9d6c-a8ee5d987e65",
+    "timestamp": "2026-03-25T22:26:25.355Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b2852e81-2824-4894-b71c-abc10733c53c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477558295 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774477585356",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "24837396-3a67-40b4-bd33-01dd16a59a80",
+    "timestamp": "2026-03-25T22:25:59.289Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "0ba4d471-ea9d-4fb8-8440-2082705ad911",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477558295 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:2c899408-2449-4efe-96c8-aa47baea609e",
+    "workerRunId": "508b6823-b26c-45bb-ae35-4d0840bc2644",
+    "announceStatus": "received"
+  },
+  {
+    "id": "349fb2dd-35b9-4e76-9079-db1bc0809824",
+    "timestamp": "2026-03-25T22:26:17.727Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "tier": "specialist",
+    "taskSummary": "coord-1774477558295 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "85e55502-8c9e-4fce-a290-2d2e704bed4b",
+    "timestamp": "2026-03-25T22:18:49.253Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b27e35f8-0108-412d-b97a-fa2384d22cb2",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477055810 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774477129253",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "22c1e744-6b1a-49d3-8e0b-4ff0e3b16e1e",
+    "timestamp": "2026-03-25T22:18:39.252Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "3653a4af-b487-4942-9404-3b35a3aea7f4",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477055810 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774477119252",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "817303cd-7ebb-481a-aa98-3aead5d84e00",
+    "timestamp": "2026-03-25T22:18:38.079Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "tier": "specialist",
+    "taskSummary": "coord-1774477055810 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "29c1d868-4594-4bf4-a006-b07fa455c0ec",
+    "timestamp": "2026-03-25T22:17:39.108Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "6b1985ad-98ce-43f2-926d-d9d52a366077",
+    "tier": "specialist",
+    "taskSummary": "coord-1774477055810 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:5438db92-0f54-4a88-995b-da81f44a4de5",
+    "workerRunId": "ddda444a-ff59-4e23-b52c-a1004d6cc072",
+    "announceStatus": "received"
+  },
+  {
+    "id": "4b5f60aa-a3a3-47cd-be53-52cf1870944b",
+    "timestamp": "2026-03-25T22:10:23.579Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "a3f89a99-cce3-4200-9587-88d50248af59",
+    "tier": "specialist",
+    "taskSummary": "coord-1774476541654 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774476623579",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "12403c57-408d-4a6a-b6c9-abdb21227844",
+    "timestamp": "2026-03-25T22:10:15.569Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "127fd66e-89d0-455a-b165-b7d00470e28d",
+    "tier": "specialist",
+    "taskSummary": "coord-1774476541654 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774476615569",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "d07efbd6-e296-4178-b731-02eb4faaa6f6",
+    "timestamp": "2026-03-25T22:10:06.137Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "tier": "specialist",
+    "taskSummary": "coord-1774476541654 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "6016dede-be67-4960-9baa-15b4226c55d3",
+    "timestamp": "2026-03-25T22:10:05.549Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "dfb7b9fc-f23c-4394-9054-b0f34b80eeee",
+    "tier": "specialist",
+    "taskSummary": "coord-1774476541654 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774476605549",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "81c7a1f9-6713-4f3f-8260-b782ddfdcec1",
+    "timestamp": "2026-03-25T22:09:05.493Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "aff0411c-cdb5-41fa-a640-19ef5119ce7d",
+    "tier": "specialist",
+    "taskSummary": "coord-1774476541654 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:0aff0770-86a5-445b-b3b9-a1be7f16c875",
+    "workerRunId": "5e7665aa-1226-4dd8-bfe5-c63e0e3756dd",
+    "announceStatus": "received"
+  },
+  {
+    "id": "1a2ac16f-a0ac-478f-b0a7-4e83cf807d99",
+    "timestamp": "2026-03-25T19:48:59.030Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "9e450274-860f-4ca0-ab88-897a716b0cd0",
+    "tier": "specialist",
+    "taskSummary": "coord-1774468077992 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774468139030",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "0ef4571d-f7e3-4255-8dfa-1f84eaabaa49",
+    "timestamp": "2026-03-25T19:48:51.026Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "6387ac00-16e9-4ecc-b7a6-cb72acf6630d",
+    "tier": "specialist",
+    "taskSummary": "coord-1774468077992 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774468131027",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "3f56d997-25d4-42a0-8e79-edc1d7ed4429",
+    "timestamp": "2026-03-25T19:47:59.284Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "33915c65-0a1f-497d-ab04-e391923b1a46",
+    "tier": "specialist",
+    "taskSummary": "coord-1774468077992 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:32835e12-c024-4c82-b02c-4729c7e50c98",
+    "workerRunId": "2d6dea12-e97e-462f-9ebe-4592fae0d32e",
+    "announceStatus": "received"
+  },
+  {
+    "id": "25ae4ca8-5524-46c7-97c8-8c8b3f318043",
+    "timestamp": "2026-03-25T19:41:19.133Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "8eaa30c9-391f-4d36-9124-efc85f6d8ba4",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467623139 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774467679133",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "a388bb79-b97b-4d78-b88c-7355db6ed63b",
+    "timestamp": "2026-03-25T19:41:11.134Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "7f6a8682-5681-4bd8-9264-3ae3acf20dfb",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467623139 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774467671134",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "7dbf7283-45db-469c-a722-8a38bf0f3642",
+    "timestamp": "2026-03-25T19:40:27.458Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b161b98e-2ac4-4ace-9a9d-681471e5d5c1",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467623139 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:4f0e04fb-ac27-47ec-b430-79313c9b8eb6",
+    "workerRunId": "e0625451-44bc-4924-bd5b-0747def37afb",
+    "announceStatus": "received"
+  },
+  {
+    "id": "224dcbce-73a2-4575-81ed-51b138fb2c33",
+    "timestamp": "2026-03-25T19:36:45.613Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "7494ed7d-2031-49a8-a199-e1d6a31f9a49",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467340300 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774467405613",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "548a79f7-977d-4edf-bcac-6998656e15a8",
+    "timestamp": "2026-03-25T19:36:35.682Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "05b954c8-ff3a-4b16-8c60-05b1bf100f48",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467340300 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774467395683",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "f9d5764f-4b92-4639-868b-eb76ae1ec395",
+    "timestamp": "2026-03-25T19:35:45.067Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "d81f8798-b0ef-4154-a959-7887d4c5007f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467340300 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:bc947b65-cb4f-4d0e-bd71-7570aa565f5c",
+    "workerRunId": "4fdca1a5-7bb8-4db3-a73f-865f8a8f172b",
+    "announceStatus": "received"
+  },
+  {
+    "id": "598cce1b-fe9e-4d31-b236-fc33d63531f3",
+    "timestamp": "2026-03-25T19:34:12.530Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "357f93ae-ba33-43d7-9631-4bdffc5f1405",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467188451 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774467252530",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "75770570-1209-4852-a040-d6cc7afabcb9",
+    "timestamp": "2026-03-25T19:34:04.527Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "418f623d-05c2-4d83-9ac9-fd754c226329",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467188451 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774467244527",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "1c2a2c17-9c0c-41b2-9f6b-751dc3ffd79c",
+    "timestamp": "2026-03-25T19:33:14.711Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "a074f560-4a14-451d-ab02-9e9edd6dc516",
+    "tier": "specialist",
+    "taskSummary": "coord-1774467188451 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:bcdd9bf7-db73-4482-977f-68e02bdad7e0",
+    "workerRunId": "07bf921d-9fba-49c7-9b4a-4a21e802ebf2",
+    "announceStatus": "received"
+  },
+  {
+    "id": "cc6e0c3e-3cf8-4673-b977-31d99e8684e0",
+    "timestamp": "2026-03-25T19:31:12.976Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "26703271-2655-4d6f-a515-e65c3d640271",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-debug-1774467067713 researcher stage 1",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:a2f0a3a8-33c6-4bd6-8f51-c14d8132684b",
+    "workerRunId": "db77ecd2-995e-473b-97fe-803ab9c8d8f1",
+    "announceStatus": "received"
+  },
+  {
+    "id": "c25157dc-78e2-45c3-8520-23f8b86a1555",
+    "timestamp": "2026-03-25T19:30:43.067Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "0aa6c33d-ac47-4e74-a3f8-16ccd9ab585f",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466977509 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774467043067",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "6257aeb7-53b9-4ded-abd8-d03de5ad9ca2",
+    "timestamp": "2026-03-25T19:30:35.060Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "52e7ec18-141d-4146-87ef-be0d0a24945c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466977509 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774467035060",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "2c7d5a2d-97fd-49ef-bfbe-e955c245bcea",
+    "timestamp": "2026-03-25T19:29:43.412Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "d6ce9054-6622-48c2-86f9-8a055a9db653",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466977509 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:8bf3eedb-3770-4def-876f-720fcc0e4f94",
+    "workerRunId": "bb68ee78-5f0e-4691-b2c8-4bc6f0de1942",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "27ddb198-bd08-41bd-b139-c5293e0202ab",
+    "timestamp": "2026-03-25T19:29:01.642Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "23d06ace-c003-42fe-b664-d6ea4d68b42a",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-proof-1774466888270 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466941643",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "7b01ba73-088a-4f0c-afa0-3eb8b1180078",
+    "timestamp": "2026-03-25T19:28:09.963Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "7f57b6b9-ba0c-4faa-b91d-d65b565dc876",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-proof-1774466888270 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:78cc1a12-9a02-40f2-bae1-8510852f76af",
+    "workerRunId": "e7706b49-390d-48a8-a765-c862c042bbdd",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "0ba1e3b8-02af-43b0-b53c-3170dfc98a1e",
+    "timestamp": "2026-03-25T19:26:35.801Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "b7d1d61a-45d7-4bf1-a2ff-54c1aa00cafe",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466741987 writer stage 3",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466795802",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "efd56d2d-0a5e-4721-9b98-96e2c230100b",
+    "timestamp": "2026-03-25T19:26:27.792Z",
+    "model": "opus",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "sonnet",
+      "codex54"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "a0fd8a62-fd41-458f-9a7a-6c6eff467d2c",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466741987 reviewer stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-reviewer-1774466787793",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "b24fae38-3741-47fd-b848-71d5abf4ee5b",
+    "timestamp": "2026-03-25T19:25:44.172Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "db28a19f-fa62-4715-8b03-5ead05736864",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466741987 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:ce783e6f-5088-4d7e-9a8e-3081da6d7a6e",
+    "workerRunId": "e7490cab-a98a-4864-914f-d5669a703360",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "65edeccc-94be-4f0f-a1ce-cb6f7cf6796a",
+    "timestamp": "2026-03-25T19:21:58.220Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "64b762ae-3574-4488-990a-401a7b33664a",
+    "tier": "specialist",
+    "taskSummary": "coord-1774466422205 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:620e251d-8ad3-4aa5-9e3d-82adcd774c63",
+    "workerRunId": "42155f86-37e1-4e34-b05a-d22fab915dbe",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "3fdfd3ef-dcaf-40cb-9357-15d8d0174358",
+    "timestamp": "2026-03-25T19:21:15.898Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "7711847a-7e4f-483b-b7b6-796c214a3553",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:c86526a4-3375-4f49-9c7e-bea2d2d16cef",
+    "workerRunId": "53869358-87f0-4d36-b2da-f28aefa4d780",
+    "announceStatus": "received"
+  },
+  {
+    "id": "7d10c90c-621e-481c-bbd6-249304ce3bd2",
+    "timestamp": "2026-03-25T19:22:23.563Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "38e7be8a-79f1-4022-ad3a-36a17753c3c8",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466543563",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "49219d64-4769-4949-a975-aa987a51c9e6",
+    "timestamp": "2026-03-25T19:21:07.895Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "f302e8eb-f163-45f7-a367-e93f18796267",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:a9f6f329-09eb-45bd-a6fd-b897883c125a",
+    "workerRunId": "4700cdc5-a3e6-4442-8763-713320c54774",
+    "announceStatus": "received"
+  },
+  {
+    "id": "879f6c37-efc0-4e1c-ae21-d1ecba2b14bc",
+    "timestamp": "2026-03-25T19:22:15.555Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "511349f4-f001-4f3e-b9e3-0e5c120de100",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466535555",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "826c6f44-6b9b-4c54-90ab-923c893f8e1f",
+    "timestamp": "2026-03-25T19:20:58.126Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "08bdf529-78e5-4d59-8a77-4818c4e24973",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:1cf3ac4f-04b2-4129-b4a3-b6f430b7c111",
+    "workerRunId": "bfcaad21-682c-47da-8a06-00c2293c1c6d",
+    "announceStatus": "received"
+  },
+  {
+    "id": "b57b0980-8af6-4a93-aba5-358da1b17862",
+    "timestamp": "2026-03-25T19:21:57.714Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "fdf0867f-9177-486e-b00a-4490d54e6bb4",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466517714",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "bb2d5f75-fdba-4010-b95e-228b8b0d6bac",
+    "timestamp": "2026-03-25T19:20:50.123Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "4e6cb862-6d3d-464b-b9bc-1ad03571eb9c",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:76739736-3327-4d99-bdcf-053575a09393",
+    "workerRunId": "7d164c47-bb00-4ef6-8027-bbbda783d765",
+    "announceStatus": "received"
+  },
+  {
+    "id": "0acf45b0-b884-480a-93e9-f3a6d5ce7c40",
+    "timestamp": "2026-03-25T19:21:49.708Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "f21bb7a7-676c-4103-a292-bb99267300a9",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466509708",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "6eb9faa0-7b6d-4325-ba3a-478ba60fb254",
+    "timestamp": "2026-03-25T19:21:05.797Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "bd2b0740-e4b2-483b-a04d-d3eb52c561f2",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:cc28f9af-8ca2-4d2b-aa00-60e06f9f5ab0",
+    "workerRunId": "77a453c0-5255-4041-9da6-310c1ca62074",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "2ebb0fa4-eaf9-45d5-95a3-977d84820380",
+    "timestamp": "2026-03-25T19:21:41.706Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "d227664a-3ab8-4e2a-91b1-6a1197270c96",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466501706",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "f3dcb4f9-a7f8-4e45-9fed-18dc59ff5ed6",
+    "timestamp": "2026-03-25T19:20:56.034Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "07638b22-0ee2-450e-a998-6773cd6dd7b7",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:ee1fe146-017d-417c-bb31-81d7d3e26279",
+    "workerRunId": "6b431191-fa99-4ccc-9583-20018b4d5537",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "cd3bf117-3ace-4a92-b712-33e348cad771",
+    "timestamp": "2026-03-25T19:21:39.608Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "f8238400-2f5d-43cc-bc6f-1e165b225517",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466499608",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "5231947a-0bf5-4c23-872a-0d3e12341987",
+    "timestamp": "2026-03-25T19:20:42.120Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "f2077cba-8aab-464d-8187-60fbabe70a6e",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:7649fe16-abe1-4ffd-bf3f-8a02ffa09b7e",
+    "workerRunId": "98b771a6-488a-48f5-9719-0a6a3a261c92",
+    "announceStatus": "received"
+  },
+  {
+    "id": "778855f6-7f1d-4fb4-acea-1749cf923891",
+    "timestamp": "2026-03-25T19:21:33.702Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "91d2e076-8f9f-41cc-a7c2-7a55fb3927d8",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466493702",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "0f256a3e-a9bb-48fc-b679-c624dc495dcc",
+    "timestamp": "2026-03-25T19:20:34.129Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "fd359faf-f141-4ac9-b75d-4d4b95440980",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:38ee1897-9347-4a65-bcb1-71de69868b8c",
+    "workerRunId": "76f761bf-065d-45f5-8b05-12d54d85e5ff",
+    "announceStatus": "received"
+  },
+  {
+    "id": "ef8949a9-ba9c-48d8-bcb8-11e4243022ef",
+    "timestamp": "2026-03-25T19:20:48.034Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "78de76ca-532a-47b1-8bf1-1c64254d7c1a",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:0adc5a6a-32b5-4557-ab9a-01cb125a5bd7",
+    "workerRunId": "afdd761c-d2d7-4d43-a4e4-533771200d02",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "635ea087-9f31-4f1c-9772-e1f5a6b6a198",
+    "timestamp": "2026-03-25T19:21:29.799Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "920acc39-d141-48f5-9f4a-5b38f35ced0e",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466489799",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "68619c45-bedf-4be8-b596-0fc72fcb9fff",
+    "timestamp": "2026-03-25T19:20:40.039Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "c633ae6c-5130-409c-b63a-7c0bb27c7b90",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:232f95f0-00df-4ec3-b374-50b49b89d9d7",
+    "workerRunId": "72b8d09a-1728-4bde-80a9-d96866a594e9",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "0035b161-c805-4396-a5b3-bceadcba83b8",
+    "timestamp": "2026-03-25T19:21:21.793Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "fc4e7196-cafd-447d-a1cb-4a4e7446f601",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466481793",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "cd30a966-1af0-4aa6-a0c2-2a7e95cac9dc",
+    "timestamp": "2026-03-25T19:20:24.341Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "aa33e71d-f7c2-4046-947f-ff431311f782",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-live-1774466422858 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawned-worker",
+    "workerSessionId": "agent:main:subagent:researcher:8d40c46e-1271-4306-a9f5-3dc43fdf4733",
+    "workerRunId": "d01d2aec-a11b-4966-ad8b-9eae484f3dec",
+    "announceStatus": "received"
+  },
+  {
+    "id": "8b499cc2-59fd-4c51-9081-820d64dd10cd",
+    "timestamp": "2026-03-25T19:17:09.185Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "acec0fd0-e510-42d4-b703-a55cd85820ff",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-spawn-1774466220458 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774466229185",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "24159c32-ee12-4737-a3e3-fb5224f1b9b0",
+    "timestamp": "2026-03-25T19:17:01.176Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "e4ba4cee-65c7-4899-8d86-c3a31cb6994a",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-spawn-1774466220458 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:4b8e8c7d-5365-49c9-9b11-a2ac0d3d6e84",
+    "workerRunId": "9fb34755-2f9d-4ce2-86dd-95f7028f3420",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "ddb18bc9-001f-41ae-99d7-48f87d60a33a",
+    "timestamp": "2026-03-25T19:09:57.574Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "aeaa84f3-2afa-473b-84ab-f849f9407a31",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-verified-1774465783914 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774465797574",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "51154ba1-4027-4432-b8a2-a83e523667f1",
+    "timestamp": "2026-03-25T19:09:47.810Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "38263a14-c234-45ef-b0e1-269f1d65ecb9",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-verified-1774465783914 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:e6d69022-bea9-4465-b993-7eadb93cd432",
+    "workerRunId": "7e6ae780-2802-4c38-b7d9-feab72486d2f",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "d83c007a-8ccc-4e81-950f-977d7180daf3",
+    "timestamp": "2026-03-25T19:03:10.078Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "3ee23a57-6a01-47dc-bb43-6809581485a7",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-final-1774465368308 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774465390078",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "111095f0-7027-4da6-bf24-14de56f751bf",
+    "timestamp": "2026-03-25T19:03:02.069Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "98536e13-dc14-481a-9f2c-094f697e5450",
+    "tier": "specialist",
+    "taskSummary": "fw015-p2-final-1774465368308 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:12a3ec1a-c75a-4eb0-9794-6435719cb778",
+    "workerRunId": "5fa3a697-3e92-4b62-b7f1-66e842af1c16",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "cae77822-66c9-4ead-9ffd-4a11d2440515",
+    "timestamp": "2026-03-25T19:02:46.667Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "be681840-e5f1-4db1-ac42-fa9e3de42cbe",
+    "tier": "specialist",
+    "taskSummary": "fw015-debug-fresh-1774460231215 writer stage 2",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-writer-1774465366668",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "400e9fcc-4717-48ec-bc93-0e38ce1c73b7",
+    "timestamp": "2026-03-25T17:37:13.106Z",
+    "model": "sonnet",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "haiku",
+      "codex53"
+    ],
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "disallowedTools": [
+      "write",
+      "edit",
+      "exec"
+    ],
+    "invocationId": "3928a2d3-2a9f-40bf-9d09-70cb63a22224",
+    "tier": "specialist",
+    "taskSummary": "fw015-debug-fresh-1774460231215 researcher stage 1",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "spawned-worker",
+    "runtimeTruthSource": "spawn-attempt-failed",
+    "workerSessionId": "agent:main:subagent:researcher:9b772ad1-b2e0-4127-a9f0-17360cb1fc3e",
+    "workerRunId": "20ff31c6-b857-4c8e-8478-9e7f6f5f43ad",
+    "announceStatus": "failed"
+  },
+  {
+    "id": "52775bbc-e50c-4ae1-b04b-5b9040b0b6e4",
+    "timestamp": "2026-03-25T14:22:09.912Z",
+    "model": "codex54",
+    "modelSource": "agent_contracts",
+    "fallbacks": [
+      "opus",
+      "localcode"
+    ],
+    "allowedTools": [
+      "read",
+      "write",
+      "edit",
+      "exec"
+    ],
+    "disallowedTools": [
+      "web_search"
+    ],
+    "invocationId": "9263f764-cbfe-4795-bee2-d899f2ac5b11",
+    "tier": "specialist",
+    "taskSummary": "coord-1774384508 builder stage 2",
+    "status": "in-progress",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0,
+    "truthLevel": "coordinator-simulated",
+    "runtimeTruthSource": "coordinator-loop",
+    "workerSessionId": "worker-builder-1774448529912",
+    "workerRunId": null,
+    "announceStatus": "not-applicable"
+  },
+  {
+    "id": "5bc4c59d-0f69-4649-9a8e-99bc793f3992",
+    "timestamp": "2026-03-25T04:22:20.991Z",
+    "model": "localmistral",
+    "tier": "local-technical",
+    "taskSummary": "Crew reactive reply [technical] researcher via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "e6b81642-8b63-45bd-9320-ad5a071f2a96",
+    "timestamp": "2026-03-25T04:22:19.920Z",
+    "model": "localmistral",
+    "tier": "local-technical",
+    "taskSummary": "Crew reactive reply [technical] reviewer via mistral:latest",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "fb472e41-399b-4e3b-ac64-a6135610b968",
+    "timestamp": "2026-03-25T04:22:14.772Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] builder via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "6703ebde-4e80-42e0-b340-a104b2a1f626",
+    "timestamp": "2026-03-25T04:21:47.267Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] builder via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "f261ca5c-16bf-4e0d-8b6f-f7073da63fc8",
+    "timestamp": "2026-03-25T04:21:45.634Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] researcher via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "71b9e560-376a-415f-bc5f-c65720d40735",
+    "timestamp": "2026-03-25T04:21:43.847Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] idris via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "02c9da64-9461-4044-a6a2-eb0322e78440",
+    "timestamp": "2026-03-25T04:21:00.204Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "6047e137-3da6-4f9e-8a25-085718ddbb4d",
+    "timestamp": "2026-03-25T04:20:45.043Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "3345b4cb-f32e-4d30-94e2-53081e99759f",
+    "timestamp": "2026-03-25T04:19:54.853Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "3f50819f-92e0-4a08-bd84-c320dd56f2c1",
+    "timestamp": "2026-03-25T04:19:35.201Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "535d76be-4dfd-4c4d-a1f2-09c1921290e8",
+    "timestamp": "2026-03-25T04:18:40.678Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "b344032e-9f9d-480d-8baa-72daae7c014e",
+    "timestamp": "2026-03-25T04:18:07.479Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "ac66600a-9b22-4a72-903b-5b287c0c9162",
+    "timestamp": "2026-03-25T04:17:50.271Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "f0feee4f-1062-4d8f-b2ca-2e36cf79e988",
+    "timestamp": "2026-03-25T04:17:15.314Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "ec6aab20-7c4d-4376-8916-9c3cd575e67a",
+    "timestamp": "2026-03-25T04:16:48.276Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "a8cb6ccd-c316-4eeb-9075-5057e6f848dd",
+    "timestamp": "2026-03-25T04:16:28.349Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "1864dd5e-3518-4d92-826c-038ff0563232",
+    "timestamp": "2026-03-25T04:15:32.412Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] researcher via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "3b4cbd76-c16e-463e-8fce-836f6c24d404",
+    "timestamp": "2026-03-25T04:15:30.562Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "78cab849-0786-4ee4-a76c-f0909c0c035f",
+    "timestamp": "2026-03-25T04:14:32.118Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "7d903142-5df1-4a59-a5a4-246aa0bb38a3",
+    "timestamp": "2026-03-25T04:14:30.233Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] researcher via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "fe9dbaab-cb37-4c41-bce8-8e126c87a0b8",
+    "timestamp": "2026-03-25T04:13:54.719Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "a8824b95-4beb-4afc-a414-bea8c3c76713",
+    "timestamp": "2026-03-25T04:13:21.005Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "e4a726ab-b73f-4f80-bdcd-efedaec3355d",
+    "timestamp": "2026-03-25T04:12:55.743Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "784b52fe-28f6-4b35-902e-a81f9642d308",
+    "timestamp": "2026-03-25T04:12:00.791Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "d1aa2036-24f3-4cdc-8c42-e808115575d7",
+    "timestamp": "2026-03-25T04:11:34.914Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply failed/requeued [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "failed",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "75763769-9e65-48df-8332-717ef066ae2b",
+    "timestamp": "2026-03-25T04:10:54.919Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "378be328-97ad-4f24-8c43-83d01a185afd",
+    "timestamp": "2026-03-25T04:10:07.660Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "519822c4-2707-47a4-be3d-e7043c0f50b7",
+    "timestamp": "2026-03-25T04:09:43.889Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  },
+  {
+    "id": "4ed1b626-d81c-4313-82ae-6a07a5cc5cbd",
+    "timestamp": "2026-03-25T04:09:27.459Z",
+    "model": "localossderestricted",
+    "tier": "local-social",
+    "taskSummary": "Crew reactive reply [social] writer via gurubot/gpt-oss-derestricted:20b",
+    "status": "complete",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "latencyMs": 0
+  }
+]

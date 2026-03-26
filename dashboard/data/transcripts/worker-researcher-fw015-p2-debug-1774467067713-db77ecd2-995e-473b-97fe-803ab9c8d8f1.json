@@ -1,0 +1,102 @@
+{
+  "taskId": "fw015-p2-debug-1774467067713",
+  "workerRunId": "db77ecd2-995e-473b-97fe-803ab9c8d8f1",
+  "startedAt": "2026-03-25T19:31:12.994Z",
+  "completedAt": "2026-03-25T19:31:55.594Z",
+  "command": "fw015-researcher-fw015-p2-debug-1774467067713",
+  "payload": {
+    "taskId": "fw015-p2-debug-1774467067713",
+    "objective": "Debug: what is 2+2? Answer in JSON.",
+    "stepText": "Compute 2+2.",
+    "handoff": {
+      "task_id": "fw015-p2-debug-1774467067713",
+      "role": "researcher",
+      "objective": "Debug: what is 2+2? Answer in JSON.",
+      "mode": "research",
+      "step_text": "Compute 2+2.",
+      "context": {
+        "latest_decisions": [],
+        "open_questions": [],
+        "artifact_links": [],
+        "prior_artifacts": []
+      },
+      "constraints": [
+        "maxIterations=5",
+        "minConfidence=0.68",
+        "reviewStrictness=standard"
+      ],
+      "acceptance_criteria": [
+        null
+      ],
+      "tool_contract": {
+        "prompt": "Investigate unknowns, gather evidence, and produce concise findings.",
+        "outputSchema": [
+          "findings[]",
+          "sources[]",
+          "uncertainties[]",
+          "next_actions[]"
+        ],
+        "allowedTools": [
+          "read",
+          "web_search",
+          "web_fetch"
+        ],
+        "restrictedTools": [
+          "write",
+          "edit",
+          "exec"
+        ]
+      },
+      "role_specific": {
+        "required_outputs": [
+          "findings",
+          "sources",
+          "uncertainties",
+          "next_actions"
+        ],
+        "research_brief": {
+          "questions_to_answer": [
+            "Compute 2+2.",
+            "What constraints matter most for: Debug: what is 2+2? Answer in JSON.?"
+          ],
+          "evidence_expectation": "Return grounded findings plus explicit uncertainties."
+        }
+      }
+    },
+    "role": "researcher",
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "model": "sonnet"
+  },
+  "rawStdout": "",
+  "parsedOutput": {
+    "result": {
+      "findings": [
+        "Worker returned non-JSON output."
+      ],
+      "sources": [
+        "worker:stdout"
+      ],
+      "uncertainties": [
+        "Worker output was not valid JSON; preserved as plain text evidence."
+      ],
+      "next_actions": [
+        "Review worker output manually before advancing."
+      ]
+    },
+    "confidence": 0.2,
+    "assumptions": [],
+    "issues": [
+      "non-json-worker-output"
+    ],
+    "recommended_next_step": "Review malformed worker output."
+  },
+  "outputReconstruction": true,
+  "validation": {
+    "isValidJson": false,
+    "hasRequiredFields": true
+  }
+}

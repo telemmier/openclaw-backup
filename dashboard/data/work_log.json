@@ -1,0 +1,5152 @@
+[
+  {
+    "id": "51c0cb23-bd68-4e35-8159-83b77449b945",
+    "type": "fix",
+    "title": "Crew chat room purged: #6",
+    "summary": "Removed 22 messages from #6",
+    "models": [
+      "google-gemini-cli/gemini-3-flash-preview"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T03:55:15.962Z",
+    "completedAt": "2026-03-26T03:55:15.962Z"
+  },
+  {
+    "id": "4ab8f5ec-bc4a-4e33-86be-6298dc5f6341",
+    "type": "chore",
+    "title": "Model migration: OpenAI/Anthropic → Gemini across all coordinator roles",
+    "summary": "Routing policy, agent contracts, and server.js defaults switched to Gemini 3 Flash (light roles) and Gemini 3.1 Pro (heavy roles). No OpenAI models remain as primaries. Anthropic/local models kept as fallbacks only.",
+    "models": [
+      "google-gemini-cli/gemini-3-flash-preview"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T03:18:04.236Z",
+    "completedAt": "2026-03-26T03:18:04.236Z"
+  },
+  {
+    "id": "b0d94f6b-0dc3-4fcf-8ff9-67cb7bc97b1e",
+    "type": "feature",
+    "title": "FW-015 complete: all phases done (Phases 1-5)",
+    "summary": "All specialist roles spawn via native child sessions. JSON parsing hardened. UI surfaces truth/session IDs. Boot reconciliation cleans stale runs. runtimeTruthSource accurate.",
+    "models": [
+      "google-gemini-cli/gemini-3-flash-preview"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T03:13:55.454Z",
+    "completedAt": "2026-03-26T03:13:55.454Z"
+  },
+  {
+    "id": "889edb31-422b-4e74-85fe-3f5eac802d6f",
+    "type": "feature",
+    "title": "Future item updated: FW-015 Real specialist sub-agent execution via sessions_spawn",
+    "summary": "Status=complete",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T03:13:55.437Z",
+    "completedAt": "2026-03-26T03:13:55.437Z"
+  },
+  {
+    "id": "b7eb439d-21d8-4825-99bc-083b74ed66c5",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774494445605",
+    "summary": "fast-patch · FW-015 Phase 3 builder smoke test: verify builder role spawns via native child session",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T03:07:25.627Z",
+    "completedAt": "2026-03-26T03:07:25.627Z"
+  },
+  {
+    "id": "b6cc1fc7-a2f3-439c-b9d0-ea771bc85e44",
+    "type": "feature",
+    "title": "Future item updated: FW-015 Real specialist sub-agent execution via sessions_spawn",
+    "summary": "Status=in-progress",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T03:07:00.406Z",
+    "completedAt": "2026-03-26T03:07:00.406Z"
+  },
+  {
+    "id": "3b077a45-6405-493e-ae51-7c953c3900fd",
+    "type": "feature",
+    "title": "FW-015 Phase 3 complete: all roles spawn via native child sessions",
+    "summary": "Researcher, reviewer, builder, writer, systems-auditor all route through spawnNativeChildSessionWorker. JSON parsing hardened. runtimeTruthSource fixed to spawn-success/spawn-attempt-failed.",
+    "models": [
+      "google-gemini-cli/gemini-3-flash-preview"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T03:06:54.916Z",
+    "completedAt": "2026-03-26T03:06:54.916Z"
+  },
+  {
+    "id": "9469fc04-9176-493b-9d40-6a7dd134c920",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:50:08.630Z",
+    "completedAt": "2026-03-26T02:50:08.630Z"
+  },
+  {
+    "id": "b0a94ebc-be32-4ee9-a4ca-10b0c4ad960f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:49:53.985Z",
+    "completedAt": "2026-03-26T02:49:53.985Z"
+  },
+  {
+    "id": "84ccd90b-1ec2-409f-a8bb-eab27b67f66f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:49:26.982Z",
+    "completedAt": "2026-03-26T02:49:26.982Z"
+  },
+  {
+    "id": "1cfa15aa-fb81-4e16-a6dc-fb8369e3708f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:49:09.679Z",
+    "completedAt": "2026-03-26T02:49:09.679Z"
+  },
+  {
+    "id": "63f5f91b-5edb-4f92-bc8d-68c3fcf7712a",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774493345271",
+    "summary": "hybrid · FW-015 Phase 3B reviewer native session verification",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:49:05.284Z",
+    "completedAt": "2026-03-26T02:49:05.284Z"
+  },
+  {
+    "id": "d594c0c6-8c0b-4ed5-b27d-bb3d7a0ab5ec",
+    "type": "fix",
+    "title": "Crew chat refresh cache bypass",
+    "summary": "Crew Chat/dashboard refreshes bypass HTTP caches so channel deletes/creates always show the latest rooms; verified npm run build.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:45:00.000Z",
+    "completedAt": "2026-03-26T02:45:00.000Z"
+  },
+  {
+    "id": "37fde258-41fa-4c76-9ae7-38a736a05753",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:36:25.921Z",
+    "completedAt": "2026-03-26T02:36:25.921Z"
+  },
+  {
+    "id": "f5aa12f8-75ad-453d-add9-189f4e3aca39",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:34:53.407Z",
+    "completedAt": "2026-03-26T02:34:53.407Z"
+  },
+  {
+    "id": "bdfc23f2-865a-4d58-8d83-90e8701c66d8",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:34:06.927Z",
+    "completedAt": "2026-03-26T02:34:06.927Z"
+  },
+  {
+    "id": "15cd38c5-7d34-4cd2-8bc0-a44b66bec801",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:33:42.455Z",
+    "completedAt": "2026-03-26T02:33:42.455Z"
+  },
+  {
+    "id": "d5ece55d-f31a-4e87-a28e-06c14feda2ac",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:33:21.683Z",
+    "completedAt": "2026-03-26T02:33:21.683Z"
+  },
+  {
+    "id": "1b826a23-3540-424e-bb9a-d46cd5ae1436",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:32:51.391Z",
+    "completedAt": "2026-03-26T02:32:51.391Z"
+  },
+  {
+    "id": "d6afeefd-872f-4f9b-9721-26efddc21a92",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:32:26.520Z",
+    "completedAt": "2026-03-26T02:32:26.520Z"
+  },
+  {
+    "id": "63145e81-0e2d-4906-ab90-6cee801c36b7",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:32:10.650Z",
+    "completedAt": "2026-03-26T02:32:10.650Z"
+  },
+  {
+    "id": "b93e81b9-e903-4107-a604-74db96210a05",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:31:16.516Z",
+    "completedAt": "2026-03-26T02:31:16.516Z"
+  },
+  {
+    "id": "4e7066a8-2d72-4e4f-8d7a-f4ed8a2b7b6f",
+    "type": "fix",
+    "title": "Crew chat Zak grounding pass",
+    "summary": "Tightened Crew Chat prompt grounding so replies treat Zak as a known human captain, upweight his recent turns, answer his questions more directly, and avoid off-tone prompt contamination.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:27:00.000Z",
+    "completedAt": "2026-03-26T02:27:00.000Z"
+  },
+  {
+    "id": "a4e348e4-eda2-4aae-8636-0bad14a14efe",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:20:19.737Z",
+    "completedAt": "2026-03-26T02:20:19.737Z"
+  },
+  {
+    "id": "0930a1cb-03ca-4be3-9367-dfd69b512139",
+    "type": "feature",
+    "title": "Coordinator step executed: fw015-p3a-native-1774491535365",
+    "summary": "researcher ran stage 1 (complete)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:20:09.659Z",
+    "completedAt": "2026-03-26T02:20:09.659Z"
+  },
+  {
+    "id": "aeaa586c-be91-4ebb-b773-73361f2ed9d2",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:20:06.512Z",
+    "completedAt": "2026-03-26T02:20:06.512Z"
+  },
+  {
+    "id": "1fca40d2-4c29-454a-b9c3-fa7952562eac",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:19:50.169Z",
+    "completedAt": "2026-03-26T02:19:50.169Z"
+  },
+  {
+    "id": "68653fbd-737e-42cc-ba0c-f7853bb10aba",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:19:35.757Z",
+    "completedAt": "2026-03-26T02:19:35.757Z"
+  },
+  {
+    "id": "630ab1a0-dc98-457e-9fa3-874bfe6c61b1",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:19:10.563Z",
+    "completedAt": "2026-03-26T02:19:10.563Z"
+  },
+  {
+    "id": "05fca8a3-c79c-4770-9b7b-5c44d399fb96",
+    "type": "fix",
+    "title": "Crew chat truncation guardrail",
+    "summary": "Crew Chat now reruns generation when a long reply ends without a sentence terminator, removing mid-sentence fragments from the feed.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:16:47.000Z",
+    "completedAt": "2026-03-26T02:16:47.000Z"
+  },
+  {
+    "id": "4ff5ef05-1c1e-48fd-a64d-5eff3dc20b41",
+    "type": "fix",
+    "title": "Crew chat room purge",
+    "summary": "Added a confirmed room-purge control so each Crew Chat room can clear only its messages while keeping metadata intact and refreshing the feed.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:50:00.000Z",
+    "completedAt": "2026-03-26T02:50:00.000Z"
+  },
+  {
+    "id": "bcae7d71-1f9a-4901-972b-3159c127c220",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:14:20.563Z",
+    "completedAt": "2026-03-26T02:14:20.563Z"
+  },
+  {
+    "id": "9d4f9ef5-fb07-4fa6-b078-848203133f80",
+    "type": "feature",
+    "title": "Crew chat room deletion",
+    "summary": "Added confirmed room-deletion controls and prevented removing the default #bridge channel.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:13:10Z",
+    "completedAt": "2026-03-26T02:13:10Z"
+  },
+  {
+    "id": "5039e44a-42ad-4af5-83de-fdb73ba4170f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:13:06.082Z",
+    "completedAt": "2026-03-26T02:13:06.082Z"
+  },
+  {
+    "id": "f518bbfe-1d9e-423a-9619-db3cc6921be7",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:10:53.590Z",
+    "completedAt": "2026-03-26T02:10:53.590Z"
+  },
+  {
+    "id": "55e6f466-0da4-4ec1-a619-ca11f2fccd45",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:10:36.527Z",
+    "completedAt": "2026-03-26T02:10:36.527Z"
+  },
+  {
+    "id": "6c9cfc6a-7f41-4e3a-b3cb-21bff7ad7d7a",
+    "type": "feature",
+    "title": "Crew chat personality memory toggle",
+    "summary": "Added a toggle to collapse/expand the Crew Chat personality/memory sidebar with responsive mobile handling.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:10:01.000Z",
+    "completedAt": "2026-03-26T02:10:01.000Z"
+  },
+  {
+    "id": "64139638-8a27-4130-b72e-4bab9b9463fa",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:06:34.525Z",
+    "completedAt": "2026-03-26T02:06:34.525Z"
+  },
+  {
+    "id": "f539cb77-0b95-4c84-8757-9d794c7af670",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:05:04.058Z",
+    "completedAt": "2026-03-26T02:05:04.058Z"
+  },
+  {
+    "id": "d47fbf7e-fa95-4fb7-9a58-7b6969b5c142",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:04:31.363Z",
+    "completedAt": "2026-03-26T02:04:31.363Z"
+  },
+  {
+    "id": "fc54bf3a-c585-40e9-8022-f341ad010d47",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T02:04:02.216Z",
+    "completedAt": "2026-03-26T02:04:02.216Z"
+  },
+  {
+    "id": "164f0768-64ae-4860-a133-13b94bac13f2",
+    "type": "fix",
+    "title": "Crew chat mobile room switcher",
+    "summary": "Added a mobile room dropdown and documented how autopilot throttles/#bridge routing cause short pauses so channels stay navigable even when the rail is hidden.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T01:59:50.000Z",
+    "completedAt": "2026-03-26T01:59:50.000Z"
+  },
+  {
+    "id": "156af002-c456-4dc3-9c8f-5936dba11fe2",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:07:36.403Z",
+    "completedAt": "2026-03-26T00:07:36.403Z"
+  },
+  {
+    "id": "ea6cf106-c571-49e9-bba5-3bf4a306cba8",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=48",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:10.053Z",
+    "completedAt": "2026-03-26T00:06:10.053Z"
+  },
+  {
+    "id": "a32eaed5-53ad-476c-8ebf-7b4e7efcd6d5",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=48",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:10.021Z",
+    "completedAt": "2026-03-26T00:06:10.021Z"
+  },
+  {
+    "id": "79a6612c-65de-4d4e-8e11-2e9547e4f1d7",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=46",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:09.990Z",
+    "completedAt": "2026-03-26T00:06:09.990Z"
+  },
+  {
+    "id": "0912564b-d652-4043-ba3c-3a7b2f0d4e50",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=43",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:09.959Z",
+    "completedAt": "2026-03-26T00:06:09.959Z"
+  },
+  {
+    "id": "e2fdf3b0-0a56-436d-94a8-b8f163a9aee6",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=40",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:09.927Z",
+    "completedAt": "2026-03-26T00:06:09.927Z"
+  },
+  {
+    "id": "d550e989-5f63-4bfa-b822-d880cf87296f",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=38",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:09.897Z",
+    "completedAt": "2026-03-26T00:06:09.897Z"
+  },
+  {
+    "id": "30637e47-43ae-44ca-b647-7f9e6f44cda0",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=36",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:09.865Z",
+    "completedAt": "2026-03-26T00:06:09.865Z"
+  },
+  {
+    "id": "8e25a122-91de-40de-bd27-5193c63d916c",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=34",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:09.843Z",
+    "completedAt": "2026-03-26T00:06:09.843Z"
+  },
+  {
+    "id": "ead300fb-b320-4798-a8be-e4146c32079b",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=28",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:09.782Z",
+    "completedAt": "2026-03-26T00:06:09.783Z"
+  },
+  {
+    "id": "3279680e-5e9f-4951-84fc-156010afb096",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=62",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:06:07.676Z",
+    "completedAt": "2026-03-26T00:06:07.676Z"
+  },
+  {
+    "id": "92460258-1e66-41a9-a0c2-9dd74109bb41",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:05:49.374Z",
+    "completedAt": "2026-03-26T00:05:49.374Z"
+  },
+  {
+    "id": "0467c403-05b2-44ec-b2d7-50de66a58b09",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=27",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:05:19.968Z",
+    "completedAt": "2026-03-26T00:05:19.968Z"
+  },
+  {
+    "id": "83384c21-f82d-424a-aca8-dd35fd09b43f",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=27",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:05:19.312Z",
+    "completedAt": "2026-03-26T00:05:19.312Z"
+  },
+  {
+    "id": "ccf7fb63-0d30-4af5-b5c0-eca83147840d",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=true intensity=27",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:05:06.636Z",
+    "completedAt": "2026-03-26T00:05:06.636Z"
+  },
+  {
+    "id": "c8cc9dd3-f399-44a7-862b-e61848886247",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=true intensity=27",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-26T00:05:04.723Z",
+    "completedAt": "2026-03-26T00:05:04.723Z"
+  },
+  {
+    "id": "051fe3c5-2af0-43c4-8c90-7a0ede92b2e0",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774478728926",
+    "summary": "build · FW-015 Phase 3 verification: test all specialist roles produce spawned-worker truth fields",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:45:28.944Z",
+    "completedAt": "2026-03-25T22:45:28.945Z"
+  },
+  {
+    "id": "932d0efd-59c2-4498-a43b-89bea42f02de",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774477756238",
+    "summary": "research · FW-015 fresh verification 17:29: confirm researcher worker spawns cleanly. Return FRESH_WORKER_OK as a finding.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:29:16.249Z",
+    "completedAt": "2026-03-25T22:29:16.249Z"
+  },
+  {
+    "id": "c210b81c-6b44-4542-9a23-377a0fb1cefc",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774477616964",
+    "summary": "researcher ran stage 1 (in-progress)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:27:13.737Z",
+    "completedAt": "2026-03-25T22:27:13.737Z"
+  },
+  {
+    "id": "326a7cfc-7162-4329-9a8b-f3dc8020fcf1",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774477616964",
+    "summary": "research · Return WORKER_OK as a single finding to confirm execution.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:26:56.977Z",
+    "completedAt": "2026-03-25T22:26:56.977Z"
+  },
+  {
+    "id": "8d1e6773-2b54-4a1e-ab21-0bf7ee466a67",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774477558295",
+    "summary": "researcher ran stage 1 (in-progress)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:26:17.747Z",
+    "completedAt": "2026-03-25T22:26:17.747Z"
+  },
+  {
+    "id": "20106406-7e89-4a69-b72d-a4ae87bd6899",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774477558295",
+    "summary": "research · Return the word VERIFY in findings to confirm worker execution.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:25:58.311Z",
+    "completedAt": "2026-03-25T22:25:58.311Z"
+  },
+  {
+    "id": "ec196d5f-609b-4ddb-af9e-bc690664b070",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774477055810",
+    "summary": "researcher ran stage 1 (in-progress)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:18:38.101Z",
+    "completedAt": "2026-03-25T22:18:38.101Z"
+  },
+  {
+    "id": "6944cb20-808e-477b-acbf-f9bac54b4f02",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774477055810",
+    "summary": "research · Return the word VERIFY in findings to confirm execution.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:17:35.833Z",
+    "completedAt": "2026-03-25T22:17:35.833Z"
+  },
+  {
+    "id": "e7a1a544-348f-4392-892f-bfd2abdfbffc",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774476541654",
+    "summary": "researcher ran stage 1 (in-progress)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:10:06.165Z",
+    "completedAt": "2026-03-25T22:10:06.165Z"
+  },
+  {
+    "id": "b25ebfc4-008b-4e7b-b78a-c54398fa02b5",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774476541654",
+    "summary": "research · FW-015 Phase 2 verification: researcher worker must respond with WORKER_OK in findings.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:09:01.667Z",
+    "completedAt": "2026-03-25T22:09:01.667Z"
+  },
+  {
+    "id": "1c430696-9419-4d4d-a520-9a9f6ede7dc5",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774476444626",
+    "summary": "research · FW-015 Phase 2 verification: return the string WORKER_OK as a finding.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T22:07:24.637Z",
+    "completedAt": "2026-03-25T22:07:24.637Z"
+  },
+  {
+    "id": "52a84f48-f960-4a8a-855b-663e0453b94b",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774468077992",
+    "summary": "research · Simple test: return current date.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:47:58.008Z",
+    "completedAt": "2026-03-25T19:47:58.008Z"
+  },
+  {
+    "id": "18dd18b7-6c9d-462d-b05e-f1a5dfb645d7",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774467623139",
+    "summary": "research · Return current date as a finding to prove researcher worker execution.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:40:23.153Z",
+    "completedAt": "2026-03-25T19:40:23.153Z"
+  },
+  {
+    "id": "51c20af5-4a97-4a63-808f-eb84c60ed975",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774467340300",
+    "summary": "research · Return the current date and time as a finding to verify researcher worker execution.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:35:40.320Z",
+    "completedAt": "2026-03-25T19:35:40.320Z"
+  },
+  {
+    "id": "31411257-77eb-4ac2-b8a3-f0651958169d",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774467188451",
+    "summary": "research · FW-015 Phase 2 final: confirm researcher worker with all patches returns real findings.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:33:08.461Z",
+    "completedAt": "2026-03-25T19:33:08.462Z"
+  },
+  {
+    "id": "d29663e6-960e-4d58-8f8d-0c0642d05eb7",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774466977509",
+    "summary": "research · FW-015 Phase 2 definitive proof: researcher worker with all 3 patches applied (--local + stderr fallback + JSON extraction). Return current timestamp as finding.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:29:37.518Z",
+    "completedAt": "2026-03-25T19:29:37.518Z"
+  },
+  {
+    "id": "fb449899-4365-4dca-b774-305b66be21f9",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774466741987",
+    "summary": "research · FW-015 Phase 2 proof run: researcher worker local execution. Return current date and openclaw version as findings.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:25:42.004Z",
+    "completedAt": "2026-03-25T19:25:42.004Z"
+  },
+  {
+    "id": "afa7ca49-63f0-421e-aebc-2d1dafb7cfa4",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774466667696",
+    "summary": "research · FW-015 Phase 2 final proof: researcher worker with --local + stderr-fallback patches applied. Return current date as finding.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:24:27.710Z",
+    "completedAt": "2026-03-25T19:24:27.710Z"
+  },
+  {
+    "id": "ac5da4f0-01bd-4adb-a7b6-ee25cdb07908",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774466553071",
+    "summary": "research · FW-015 Phase 2 --local flag verification: confirm researcher worker executes without gateway timeout.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:22:33.080Z",
+    "completedAt": "2026-03-25T19:22:33.080Z"
+  },
+  {
+    "id": "0e102479-b560-416d-9082-58c982c686b5",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774466422205",
+    "summary": "research · test",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T19:20:22.215Z",
+    "completedAt": "2026-03-25T19:20:22.215Z"
+  },
+  {
+    "id": "901968c3-6658-4275-8e44-4604c2ee115f",
+    "type": "feature",
+    "title": "Captured FW-016 Idris operator intent library",
+    "summary": "Created a Future Work guide for a durable natural-language operator intent library so Idris can route requests like implement, verify, continue, and future-work capture without requiring dashboard initiation.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T14:36:10.092Z",
+    "completedAt": "2026-03-25T14:36:10.092Z"
+  },
+  {
+    "id": "fw015-phase2-researcher-worker",
+    "type": "feature",
+    "title": "FW-015 Phase 2 researcher workerization",
+    "summary": "Replaced coordinator-simulated researcher stage with a real spawned worker path, persisted honest worker/announce metadata, added worker-announce ingestion endpoint, and surfaced worker truth in dashboard state.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T12:31:00Z",
+    "completedAt": "2026-03-25T12:31:00Z"
+  },
+  {
+    "id": "4b7c33a1-7927-4d2b-aaad-57f84e91f98a",
+    "type": "feature",
+    "title": "FW-015 follow-up workers spawned",
+    "summary": "Completed Phase 1 smoke-test persistence and spawned researcher + reviewer workers to break up the next implementation step for Phase 2 planning.",
+    "models": [
+      "openai-codex/gpt-5.4",
+      "haiku"
+    ],
+    "status": "in-progress",
+    "requestedAt": "2026-03-25T05:09:38.567Z",
+    "completedAt": "2026-03-25T05:09:38.567Z"
+  },
+  {
+    "id": "b24b60d0-54d1-407d-b4c8-7bd84eafcc28",
+    "type": "feature",
+    "title": "FW-015 Phase 1 started",
+    "summary": "Started the real sub-agent smoke test by spawning a reviewer worker via sessions_spawn and recording child run/session linkage.",
+    "models": [
+      "openai-codex/gpt-5.4",
+      "haiku"
+    ],
+    "status": "in-progress",
+    "requestedAt": "2026-03-25T05:06:33.931Z",
+    "completedAt": "2026-03-25T05:06:33.931Z"
+  },
+  {
+    "id": "c6b18321-e7c0-4b70-b4b9-790fa2524908",
+    "type": "feature",
+    "title": "Captured FW-015 real specialist sub-agent execution",
+    "summary": "Created a detailed Future Work guide for replacing simulated specialist stages with real sessions_spawn worker runs, starting with a Phase 1 smoke test.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:45:16.059Z",
+    "completedAt": "2026-03-25T04:45:16.059Z"
+  },
+  {
+    "id": "9a4025c3-4bc0-467f-896c-9afa19db9601",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:22:12.718Z",
+    "completedAt": "2026-03-25T04:22:12.718Z"
+  },
+  {
+    "id": "5e962dcc-6fb8-48d2-9fb3-7b227abeef82",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:21:41.671Z",
+    "completedAt": "2026-03-25T04:21:41.671Z"
+  },
+  {
+    "id": "054d41c9-6271-494a-b235-0476fafffd51",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:20:58.198Z",
+    "completedAt": "2026-03-25T04:20:58.198Z"
+  },
+  {
+    "id": "456c7c65-9b70-4fd9-84f6-6ad1fdf97908",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:20:43.029Z",
+    "completedAt": "2026-03-25T04:20:43.029Z"
+  },
+  {
+    "id": "0f02d79e-ed3f-433a-98a8-8059b7c8062d",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:19:52.862Z",
+    "completedAt": "2026-03-25T04:19:52.862Z"
+  },
+  {
+    "id": "ed726b1a-d771-4b0d-bc94-d75cba3f7ec8",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:19:33.085Z",
+    "completedAt": "2026-03-25T04:19:33.085Z"
+  },
+  {
+    "id": "b42c3937-7c66-41a8-bb0a-6916c6c97f27",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:18:38.667Z",
+    "completedAt": "2026-03-25T04:18:38.667Z"
+  },
+  {
+    "id": "8c106b07-56e4-4f01-8ae7-87cc45b07f2d",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:18:05.543Z",
+    "completedAt": "2026-03-25T04:18:05.543Z"
+  },
+  {
+    "id": "74d0d3d2-74b3-4115-baf4-eaf4f02679be",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:17:48.154Z",
+    "completedAt": "2026-03-25T04:17:48.154Z"
+  },
+  {
+    "id": "5d085080-5ca0-4488-ac6f-0c8ef4b45e49",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:17:13.222Z",
+    "completedAt": "2026-03-25T04:17:13.222Z"
+  },
+  {
+    "id": "4211d19e-049d-4e4f-af73-a57d7ab381a6",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:16:46.318Z",
+    "completedAt": "2026-03-25T04:16:46.318Z"
+  },
+  {
+    "id": "56c5bb4b-8a4c-4914-9b6e-f133b5ef6531",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:16:26.201Z",
+    "completedAt": "2026-03-25T04:16:26.201Z"
+  },
+  {
+    "id": "0f398105-2c14-46b0-8e5f-9408ca2d8d90",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:15:28.527Z",
+    "completedAt": "2026-03-25T04:15:28.527Z"
+  },
+  {
+    "id": "c8893db0-838e-43a0-aeba-22ff2208045c",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:14:28.361Z",
+    "completedAt": "2026-03-25T04:14:28.361Z"
+  },
+  {
+    "id": "b9406324-10e7-4552-bb94-7ac9959aba45",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:13:52.595Z",
+    "completedAt": "2026-03-25T04:13:52.595Z"
+  },
+  {
+    "id": "6d6a8176-7ecd-452b-9dd8-084ca8a30380",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:13:18.937Z",
+    "completedAt": "2026-03-25T04:13:18.937Z"
+  },
+  {
+    "id": "340911f6-4b78-46fa-bb5e-6693c5e92625",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:12:53.596Z",
+    "completedAt": "2026-03-25T04:12:53.596Z"
+  },
+  {
+    "id": "bda2b677-2d14-4774-aef0-ea6fb12d9367",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:11:58.648Z",
+    "completedAt": "2026-03-25T04:11:58.648Z"
+  },
+  {
+    "id": "e2a8194c-75be-4ad5-9c46-b0c5ee4bb02b",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:11:32.609Z",
+    "completedAt": "2026-03-25T04:11:32.609Z"
+  },
+  {
+    "id": "8a97f9f2-1f13-47be-b2ae-82a89f79b235",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:10:52.773Z",
+    "completedAt": "2026-03-25T04:10:52.773Z"
+  },
+  {
+    "id": "8149d494-b58d-481a-b535-2b74e2fde035",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:10:05.597Z",
+    "completedAt": "2026-03-25T04:10:05.597Z"
+  },
+  {
+    "id": "c5615e62-9015-41ff-a43b-158a48406345",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:09:41.823Z",
+    "completedAt": "2026-03-25T04:09:41.823Z"
+  },
+  {
+    "id": "c1a7686c-3228-4968-96a6-c832dd63e9b3",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:09:25.667Z",
+    "completedAt": "2026-03-25T04:09:25.667Z"
+  },
+  {
+    "id": "e826c78b-17d9-4e72-b439-ba7ce9e5a1fc",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:09:03.907Z",
+    "completedAt": "2026-03-25T04:09:03.907Z"
+  },
+  {
+    "id": "d6a28003-10b5-4fb8-814d-2298f08d47a0",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:08:48.997Z",
+    "completedAt": "2026-03-25T04:08:48.997Z"
+  },
+  {
+    "id": "49417cd0-683e-4dab-a1cb-32b2da02c07e",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:08:33.421Z",
+    "completedAt": "2026-03-25T04:08:33.421Z"
+  },
+  {
+    "id": "83ad15fa-92ab-4f08-bae4-40c825e0e5d7",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:08:20.244Z",
+    "completedAt": "2026-03-25T04:08:20.244Z"
+  },
+  {
+    "id": "57f7b0fc-f061-4b0d-b363-1af4d298a42b",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:07:49.897Z",
+    "completedAt": "2026-03-25T04:07:49.897Z"
+  },
+  {
+    "id": "0854569a-93ea-4021-878e-009171fa84e2",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:07:28.839Z",
+    "completedAt": "2026-03-25T04:07:28.839Z"
+  },
+  {
+    "id": "7c5043c3-bc26-487c-b113-f3c03cf952e4",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:07:11.374Z",
+    "completedAt": "2026-03-25T04:07:11.374Z"
+  },
+  {
+    "id": "f2a8156b-9c62-4efa-bbaf-def22e880fb9",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:06:49.696Z",
+    "completedAt": "2026-03-25T04:06:49.696Z"
+  },
+  {
+    "id": "050ef102-da50-41b5-80a6-0085e6697ce9",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:05:49.970Z",
+    "completedAt": "2026-03-25T04:05:49.970Z"
+  },
+  {
+    "id": "8cc5a7a6-53a9-4401-85c1-6f394dc4361c",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:05:34.296Z",
+    "completedAt": "2026-03-25T04:05:34.296Z"
+  },
+  {
+    "id": "16e4643c-7d80-4c78-9a7d-ce2ab072fe5c",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T04:05:11.190Z",
+    "completedAt": "2026-03-25T04:05:11.190Z"
+  },
+  {
+    "id": "824ea80c-ce28-4167-8c2e-c7923053afbd",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:59:42.852Z",
+    "completedAt": "2026-03-25T03:59:42.852Z"
+  },
+  {
+    "id": "66cae7e7-3046-4765-a3c1-abeacf35459d",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:59:23.033Z",
+    "completedAt": "2026-03-25T03:59:23.033Z"
+  },
+  {
+    "id": "186641fd-996e-4dbb-9f27-4beb9fc06730",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:58:51.331Z",
+    "completedAt": "2026-03-25T03:58:51.331Z"
+  },
+  {
+    "id": "2bc49c3d-2849-4ece-be2f-3ebafc482345",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:58:28.476Z",
+    "completedAt": "2026-03-25T03:58:28.476Z"
+  },
+  {
+    "id": "b7e8e4ba-0743-438b-be05-595d454c4d4e",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:58:06.326Z",
+    "completedAt": "2026-03-25T03:58:06.326Z"
+  },
+  {
+    "id": "f1e5e251-9498-4954-a3f0-4c11a8eeacb0",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:57:48.418Z",
+    "completedAt": "2026-03-25T03:57:48.418Z"
+  },
+  {
+    "id": "0f686275-8d68-496d-9a96-5e829cca13c8",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:57:22.964Z",
+    "completedAt": "2026-03-25T03:57:22.964Z"
+  },
+  {
+    "id": "57be12e1-d706-48a7-9382-776b99d78f91",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:57:11.423Z",
+    "completedAt": "2026-03-25T03:57:11.423Z"
+  },
+  {
+    "id": "ec83fec8-58d1-4738-ad10-4c8a1a22fb81",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:56:56.119Z",
+    "completedAt": "2026-03-25T03:56:56.119Z"
+  },
+  {
+    "id": "2fd8ff23-c4a1-4d10-83df-6819494d7091",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:56:33.152Z",
+    "completedAt": "2026-03-25T03:56:33.152Z"
+  },
+  {
+    "id": "72fb0726-659a-43a0-8af2-2b033cb9a64a",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:55:40.227Z",
+    "completedAt": "2026-03-25T03:55:40.227Z"
+  },
+  {
+    "id": "84d3c504-17ef-4593-acf5-82fecafe2970",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:55:04.747Z",
+    "completedAt": "2026-03-25T03:55:04.747Z"
+  },
+  {
+    "id": "bc381c80-73a4-4336-9d65-4230c858a882",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:53:55.233Z",
+    "completedAt": "2026-03-25T03:53:55.233Z"
+  },
+  {
+    "id": "83edfa05-9553-4be2-a824-d12a4aa79d85",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:53:38.442Z",
+    "completedAt": "2026-03-25T03:53:38.442Z"
+  },
+  {
+    "id": "ce228430-7451-4fa8-bb95-85ea42fbdd21",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:52:10.733Z",
+    "completedAt": "2026-03-25T03:52:10.733Z"
+  },
+  {
+    "id": "fd478f60-4ad0-4121-b601-6f86ec28df26",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:51:58.075Z",
+    "completedAt": "2026-03-25T03:51:58.075Z"
+  },
+  {
+    "id": "4e92446d-fc82-4592-93c0-657fde7ff499",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:51:34.446Z",
+    "completedAt": "2026-03-25T03:51:34.446Z"
+  },
+  {
+    "id": "91eca3eb-4216-4c77-89cd-d331c9aafb8d",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:42:26.931Z",
+    "completedAt": "2026-03-25T03:42:26.931Z"
+  },
+  {
+    "id": "77a8dd3b-13fa-4964-a274-ded8e9891bca",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:42:17.644Z",
+    "completedAt": "2026-03-25T03:42:17.644Z"
+  },
+  {
+    "id": "4ba18417-f2a7-435b-bfdc-bbd76448fea5",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:41:20.225Z",
+    "completedAt": "2026-03-25T03:41:20.225Z"
+  },
+  {
+    "id": "c191f963-bac0-4299-bd84-295bcdaba2ba",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:41:07.891Z",
+    "completedAt": "2026-03-25T03:41:07.891Z"
+  },
+  {
+    "id": "9fa31211-a712-4f1f-8f58-f2c04ac769df",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:40:55.777Z",
+    "completedAt": "2026-03-25T03:40:55.777Z"
+  },
+  {
+    "id": "83469bc7-b9e7-49e8-bc54-f6cbf1143e99",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:40:42.652Z",
+    "completedAt": "2026-03-25T03:40:42.652Z"
+  },
+  {
+    "id": "4af0503f-3a43-4581-b17e-96c5bb6f4820",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:40:31.683Z",
+    "completedAt": "2026-03-25T03:40:31.683Z"
+  },
+  {
+    "id": "3b4f4bd5-fa64-4000-888a-88c87cb0e732",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:40:19.404Z",
+    "completedAt": "2026-03-25T03:40:19.404Z"
+  },
+  {
+    "id": "86ef96c1-2d54-496c-ad45-f3de8abde548",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:39:59.292Z",
+    "completedAt": "2026-03-25T03:39:59.292Z"
+  },
+  {
+    "id": "be502be5-899e-4bdb-816c-e54f7248bc33",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:39:24.969Z",
+    "completedAt": "2026-03-25T03:39:24.969Z"
+  },
+  {
+    "id": "cb0356bb-4e30-4b98-9bd4-5193fa60b200",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:26:33.677Z",
+    "completedAt": "2026-03-25T03:26:33.677Z"
+  },
+  {
+    "id": "97fdd0bb-810a-4157-acb6-b5084a48e343",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:26:23.126Z",
+    "completedAt": "2026-03-25T03:26:23.126Z"
+  },
+  {
+    "id": "2c142f0c-9af9-4df5-b818-3a849d5e9b1b",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:25:11.672Z",
+    "completedAt": "2026-03-25T03:25:11.672Z"
+  },
+  {
+    "id": "fa70b7af-3188-4337-aeb2-342c18afb1b0",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:24:50.741Z",
+    "completedAt": "2026-03-25T03:24:50.741Z"
+  },
+  {
+    "id": "ff6567b8-44ee-4429-8caf-3a69134c91ce",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:24:10.181Z",
+    "completedAt": "2026-03-25T03:24:10.181Z"
+  },
+  {
+    "id": "e50976ab-714b-4e82-94df-b9f151e80158",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:23:54.716Z",
+    "completedAt": "2026-03-25T03:23:54.716Z"
+  },
+  {
+    "id": "4be1e3b2-170d-4f32-80c1-b73a2fad9e20",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:23:13.321Z",
+    "completedAt": "2026-03-25T03:23:13.321Z"
+  },
+  {
+    "id": "7b8e421c-25d5-4946-b143-b03137aef5da",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:22:39.814Z",
+    "completedAt": "2026-03-25T03:22:39.814Z"
+  },
+  {
+    "id": "f08508f5-285a-4da6-a282-9842c64a60f9",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:22:21.644Z",
+    "completedAt": "2026-03-25T03:22:21.644Z"
+  },
+  {
+    "id": "1e9483d6-a83b-4152-ba81-949a74eee4a6",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:21:58.747Z",
+    "completedAt": "2026-03-25T03:21:58.747Z"
+  },
+  {
+    "id": "b0b97158-aa11-4bd0-87d1-5277685ad1bc",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:19:17.222Z",
+    "completedAt": "2026-03-25T03:19:17.223Z"
+  },
+  {
+    "id": "53058801-aa7e-4b62-9f0c-cf3e1302f709",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:18:43.229Z",
+    "completedAt": "2026-03-25T03:18:43.229Z"
+  },
+  {
+    "id": "54babd32-271f-403f-8324-248d70fcb5c1",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:18:28.504Z",
+    "completedAt": "2026-03-25T03:18:28.504Z"
+  },
+  {
+    "id": "47c62ad8-0b6f-4a2d-9d2f-5f6f50110b01",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:18:06.239Z",
+    "completedAt": "2026-03-25T03:18:06.239Z"
+  },
+  {
+    "id": "62b69a77-51da-4553-b38a-b970d39c8221",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:17:48.664Z",
+    "completedAt": "2026-03-25T03:17:48.664Z"
+  },
+  {
+    "id": "6b85cd36-ac91-4ba7-a0fe-8e50e7d8c497",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:17:28.947Z",
+    "completedAt": "2026-03-25T03:17:28.947Z"
+  },
+  {
+    "id": "bfbf399a-e6b1-4968-bdd8-4199672796bc",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:17:18.226Z",
+    "completedAt": "2026-03-25T03:17:18.226Z"
+  },
+  {
+    "id": "9da3827e-107a-4950-b989-ef0cd51205bf",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:17:06.268Z",
+    "completedAt": "2026-03-25T03:17:06.268Z"
+  },
+  {
+    "id": "297f2fd2-fd51-4994-a56e-4ba824af33fe",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:16:56.664Z",
+    "completedAt": "2026-03-25T03:16:56.664Z"
+  },
+  {
+    "id": "3714a1d1-cb54-41bd-91f6-aa3233c6b7ff",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:16:41.805Z",
+    "completedAt": "2026-03-25T03:16:41.805Z"
+  },
+  {
+    "id": "7c053b6b-eb1f-4d22-aa1e-c8cd64fbf0a6",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:16:14.451Z",
+    "completedAt": "2026-03-25T03:16:14.452Z"
+  },
+  {
+    "id": "2bf32e17-eed2-442c-ae2d-ea82b460689f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:16:00.123Z",
+    "completedAt": "2026-03-25T03:16:00.123Z"
+  },
+  {
+    "id": "d8d27eca-5308-464a-ac04-44f95ed038e2",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:15:40.609Z",
+    "completedAt": "2026-03-25T03:15:40.609Z"
+  },
+  {
+    "id": "6c6527af-f295-4c46-9e2a-e07b4726bca6",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:15:29.523Z",
+    "completedAt": "2026-03-25T03:15:29.523Z"
+  },
+  {
+    "id": "9fd14901-db4d-4288-ab12-5cdee498e66a",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:15:16.414Z",
+    "completedAt": "2026-03-25T03:15:16.414Z"
+  },
+  {
+    "id": "2106f4d1-c9aa-456f-86bc-e4866b710170",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:15:07.430Z",
+    "completedAt": "2026-03-25T03:15:07.430Z"
+  },
+  {
+    "id": "ad767cc9-4d16-46da-970d-81fc3f7539cd",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:14:54.948Z",
+    "completedAt": "2026-03-25T03:14:54.948Z"
+  },
+  {
+    "id": "2f2584fb-3fb5-486d-b078-ed1b7277c828",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:11:41.707Z",
+    "completedAt": "2026-03-25T03:11:41.707Z"
+  },
+  {
+    "id": "348b00c7-6ad0-492c-adf1-606e9a5cdf91",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:11:36.740Z",
+    "completedAt": "2026-03-25T03:11:36.740Z"
+  },
+  {
+    "id": "0b90e75d-0682-4387-bd8a-a79eda6c3710",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:11:26.279Z",
+    "completedAt": "2026-03-25T03:11:26.279Z"
+  },
+  {
+    "id": "6b40b178-5c45-4c32-af96-1d51447fbc8c",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:11:13.136Z",
+    "completedAt": "2026-03-25T03:11:13.136Z"
+  },
+  {
+    "id": "3564e5a1-d1a1-4dc6-9464-afc0f7e69a45",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:11:01.320Z",
+    "completedAt": "2026-03-25T03:11:01.320Z"
+  },
+  {
+    "id": "9199958d-7e4c-4256-bdd6-507abf208325",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:10:44.463Z",
+    "completedAt": "2026-03-25T03:10:44.463Z"
+  },
+  {
+    "id": "2d9d3d1f-0fe4-4510-ac03-5f556bc5126f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:10:35.091Z",
+    "completedAt": "2026-03-25T03:10:35.091Z"
+  },
+  {
+    "id": "3624cbcc-6a40-480d-8105-2963d72c180f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:10:19.435Z",
+    "completedAt": "2026-03-25T03:10:19.435Z"
+  },
+  {
+    "id": "61dd7ff4-6eb3-45aa-ba49-b4ef7e2c3b57",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:10:09.847Z",
+    "completedAt": "2026-03-25T03:10:09.847Z"
+  },
+  {
+    "id": "25210940-f5b6-438c-a0f3-5c3ce9e681f4",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:09:51.345Z",
+    "completedAt": "2026-03-25T03:09:51.345Z"
+  },
+  {
+    "id": "65395d76-d4b5-422f-85a2-8ef7c85d3de7",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:09:37.787Z",
+    "completedAt": "2026-03-25T03:09:37.787Z"
+  },
+  {
+    "id": "b96b1d5d-98c5-45f5-9032-472d4edbd984",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:09:24.632Z",
+    "completedAt": "2026-03-25T03:09:24.632Z"
+  },
+  {
+    "id": "3172800f-a185-4d90-91b0-f3f6ca92d8b7",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:09:06.876Z",
+    "completedAt": "2026-03-25T03:09:06.876Z"
+  },
+  {
+    "id": "e574cdf9-c92f-416c-885e-092de1c95e5f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:08:51.634Z",
+    "completedAt": "2026-03-25T03:08:51.634Z"
+  },
+  {
+    "id": "c4143c74-9a52-4a3d-a2a2-1a1c3be46496",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:06:36.456Z",
+    "completedAt": "2026-03-25T03:06:36.456Z"
+  },
+  {
+    "id": "3198ef91-446c-4924-a2f2-44e48126c2f9",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:04:33.234Z",
+    "completedAt": "2026-03-25T03:04:33.234Z"
+  },
+  {
+    "id": "5f8f6a49-5def-4053-bbf4-46ae9b4490aa",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:04:18.508Z",
+    "completedAt": "2026-03-25T03:04:18.508Z"
+  },
+  {
+    "id": "5d7a7e2b-6e50-4992-bf79-c548b40a05d7",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:03:51.065Z",
+    "completedAt": "2026-03-25T03:03:51.065Z"
+  },
+  {
+    "id": "1affef3b-71fc-4586-81cc-b9d8504ee29f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T03:01:46.553Z",
+    "completedAt": "2026-03-25T03:01:46.553Z"
+  },
+  {
+    "id": "a8955060-28e1-4c66-9a9e-1500bfd2ec4b",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T02:59:43.637Z",
+    "completedAt": "2026-03-25T02:59:43.637Z"
+  },
+  {
+    "id": "6a081eb9-dbd0-4631-bd9e-6da56b2f52e2",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T02:59:21.169Z",
+    "completedAt": "2026-03-25T02:59:21.169Z"
+  },
+  {
+    "id": "cc8a9a14-0142-4e89-af76-adb46128eb75",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T02:40:19.631Z",
+    "completedAt": "2026-03-25T02:40:19.631Z"
+  },
+  {
+    "id": "4c0a9060-03e0-49c5-bb49-a907eb9b9642",
+    "type": "feature",
+    "title": "FW-009 Phase 1 crew chat rooms",
+    "summary": "Added room data store, room-aware message schema, room creation API, and room switching UI for Crew Chat.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T02:23:47.941Z",
+    "completedAt": "2026-03-25T02:23:47.941Z"
+  },
+  {
+    "id": "611742e4-9a9c-4237-8de4-53f2f7cd4e4d",
+    "type": "feature",
+    "title": "Captured FW-014 real specialist execution roadmap",
+    "summary": "Created a robust Future Work guide for replacing coordinator-simulated specialist stages with real sub-agent/provider-boundary execution and lower-level proof.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T02:11:02.959Z",
+    "completedAt": "2026-03-25T02:11:02.959Z"
+  },
+  {
+    "id": "925824e2-264e-4f2a-bbc5-698a995e6df4",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=true intensity=27",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T01:27:06.409Z",
+    "completedAt": "2026-03-25T01:27:06.409Z"
+  },
+  {
+    "id": "d5da0644-4d08-4da2-b596-87ccae824234",
+    "type": "feature",
+    "title": "FW-013 complete",
+    "summary": "Completed API-level invocation traceability and runtime audit chain, wrote verification artifact, and marked FW-013 complete after linkage backfill and verification passed.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T01:24:15.118Z",
+    "completedAt": "2026-03-25T01:24:15.118Z"
+  },
+  {
+    "id": "13cb92d6-c5d6-4c6f-b76c-9098f6bef781",
+    "type": "feature",
+    "title": "FW-013 Phase 4 UI traceability surface",
+    "summary": "Added task-level traceability sections showing latest invocation proof, provider/model, timing, status, finish reason, and worker session linkage.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T01:22:05.473Z",
+    "completedAt": "2026-03-25T01:22:05.473Z"
+  },
+  {
+    "id": "c00b7497-77a5-46a0-aeb2-a2814d52d727",
+    "type": "feature",
+    "title": "FW-013 Phase 3 provider/model trace records",
+    "summary": "Expanded invocation records with timing and finish metadata, surfaced latest invocation proof in live state, and tied dispatch telemetry to invocation IDs.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T01:17:32.107Z",
+    "completedAt": "2026-03-25T01:17:32.107Z"
+  },
+  {
+    "id": "1a217f3a-03d5-4124-8bfa-e13bec4eaff3",
+    "type": "feature",
+    "title": "FW-013 Phase 2 worker/session linking",
+    "summary": "Added worker/session identifiers to stage execution records and surfaced session-backed truth distinctions in live monitoring UI.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T01:16:10.529Z",
+    "completedAt": "2026-03-25T01:16:10.529Z"
+  },
+  {
+    "id": "290132e5-44db-4110-a5be-96d9a04c035c",
+    "type": "feature",
+    "title": "FW-013 Phase 1 invocation ledger",
+    "summary": "Added persistent model_invocations.json store and linked coordinator stage runs/dispatch records to invocation IDs for lower-level execution traceability.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T01:14:27.171Z",
+    "completedAt": "2026-03-25T01:14:27.171Z"
+  },
+  {
+    "id": "7e1e18c4-4921-4ef0-b558-3fca962b24d9",
+    "type": "feature",
+    "title": "Captured FW-013 invocation traceability roadmap",
+    "summary": "Created a robust Future Work guide for API-level model invocation logging, worker/session traceability, and audit-chain linkage back to orchestration logs.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T01:12:02.587Z",
+    "completedAt": "2026-03-25T01:12:02.587Z"
+  },
+  {
+    "id": "f05c93c0-d3fb-4794-8548-b932ec551603",
+    "type": "feature",
+    "title": "FW-012 complete",
+    "summary": "Completed FW-012 cleanup/verification, wrote verification artifact, and marked runtime truth + canonical live state roadmap complete.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T00:41:09.365Z",
+    "completedAt": "2026-03-25T00:41:09.365Z"
+  },
+  {
+    "id": "188537c3-7485-4d33-8dea-1a1ec8dba012",
+    "type": "feature",
+    "title": "FW-012 Phase 5 specialist execution truth",
+    "summary": "Added explicit worker-session and runtime truth-source metadata to live state and task monitoring so specialist execution truth is less falsely implied.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T00:38:38.953Z",
+    "completedAt": "2026-03-25T00:38:38.953Z"
+  },
+  {
+    "id": "0474f439-ba14-4fed-88c3-de9f332ddca0",
+    "type": "feature",
+    "title": "FW-012 Phase 4 autonomous progression hardening",
+    "summary": "Added retry/escalation handling for stalled tasks, explicit no-progress recovery, and surfaced retry/escalation state in coordinator monitoring UI.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T00:36:38.401Z",
+    "completedAt": "2026-03-25T00:36:38.401Z"
+  },
+  {
+    "id": "e961e9e5-932f-4d97-a917-eafcbe832cf7",
+    "type": "feature",
+    "title": "FW-012 Phase 3 task-local timeline",
+    "summary": "Expanded coordinator task cards into self-contained execution narratives with monitoring details and current-story summaries, keeping the global event feed secondary.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T00:34:31.759Z",
+    "completedAt": "2026-03-25T00:34:31.759Z"
+  },
+  {
+    "id": "b73c8aa3-a163-4e7d-aadf-dba5c80423c3",
+    "type": "feature",
+    "title": "FW-012 Phase 2 canonical live state",
+    "summary": "Normalized canonical live-state fields and aligned footer, Overview, and Coordinator around the same coordinator/specialist/monitoring story.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T00:18:55.113Z",
+    "completedAt": "2026-03-25T00:18:55.113Z"
+  },
+  {
+    "id": "60a73683-ea34-4081-bea0-e454938b905b",
+    "type": "feature",
+    "title": "FW-012 Phase 1 runtime truth",
+    "summary": "Implemented runtime-confirmed liveness state, explicit waiting/stalled/failed reasons, no-active-run stall confirmation, and surfaced runtimeConfirmed in the UI.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T00:14:03.742Z",
+    "completedAt": "2026-03-25T00:14:03.742Z"
+  },
+  {
+    "id": "a4fd069c-cfde-4786-ae68-ccc7281e5803",
+    "type": "feature",
+    "title": "Captured FW-012 runtime truth roadmap",
+    "summary": "Created a robust Future Work guide and ledger item for runtime truth, canonical live state, task-local timelines, autonomous progression hardening, specialist execution truth, and cleanup.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-25T00:10:40.481Z",
+    "completedAt": "2026-03-25T00:10:40.481Z"
+  },
+  {
+    "id": "0223ac20-f098-489b-b6b1-154a9ee00d78",
+    "type": "feature",
+    "title": "Captured FW-011 monitoring + liveness signals",
+    "summary": "Created future work item and guide for Idris monitoring, task liveness states, stalled detection, last progress timestamps, and last status refresh visibility.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T22:37:57.175Z",
+    "completedAt": "2026-03-24T22:37:57.175Z"
+  },
+  {
+    "id": "fc99f474-cfd9-4171-a9d1-87f19c88bdf7",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T22:17:08.952Z",
+    "completedAt": "2026-03-24T22:17:08.952Z"
+  },
+  {
+    "id": "d1d573d0-ea56-4c6a-a3fd-79b6c8957825",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T22:16:42.217Z",
+    "completedAt": "2026-03-24T22:16:42.217Z"
+  },
+  {
+    "id": "e6f40b98-935b-4ec5-a4e8-aa47b5b5dbdd",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774383008786",
+    "summary": "hybrid · Update the Usage button ont he toolbar to show openAI usage. this worked recently.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T20:10:08.797Z",
+    "completedAt": "2026-03-24T20:10:08.797Z"
+  },
+  {
+    "id": "f50ac7ce-c40e-4a0f-bedf-0a6ad93f2c40",
+    "type": "feature",
+    "title": "FW-010 verification suite passed",
+    "summary": "Completed the FW-010 final verification suite, fixed crew-role-at-rest mappings and stale run metadata, and marked the item complete.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T20:05:15.967Z",
+    "completedAt": "2026-03-24T20:05:15.967Z"
+  },
+  {
+    "id": "e04ed167-3521-4fb5-a05b-1effe3c6774e",
+    "type": "feature",
+    "title": "FW-010 Phase 6 documentation and auditability",
+    "summary": "Updated OPENCLAW_INFRASTRUCTURE.md with full FW-010 architecture covering all 6 phases, added explicit coordinator truthfulness verification approach.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T20:02:37.502Z",
+    "completedAt": "2026-03-24T20:02:37.502Z"
+  },
+  {
+    "id": "1d3ea071-4b31-4bdd-afff-879e55bcd7b5",
+    "type": "feature",
+    "title": "FW-010 Phase 5 model/tool discipline",
+    "summary": "Role model resolution now reads from shared agent contracts; dispatch telemetry records model source, fallbacks, and tool allowances per stage.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T20:01:02.725Z",
+    "completedAt": "2026-03-24T20:01:02.725Z"
+  },
+  {
+    "id": "6d834aa2-b671-45db-ad05-f484a3491582",
+    "type": "feature",
+    "title": "FW-010 Phase 4 workflow specialization",
+    "summary": "Added distinct workflow families, explicit workflowFamily routing, automatic systems-auditor insertion for infrastructure work, and enforced reviewer/writer positions in specialized workflows.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T20:00:11.474Z",
+    "completedAt": "2026-03-24T20:00:11.474Z"
+  },
+  {
+    "id": "dd39945d-b7cd-4f6f-8989-70b83c30511a",
+    "type": "feature",
+    "title": "FW-010 Phase 3 live trust visibility",
+    "summary": "Added live orchestration summary payload and overview panel, and derived crew working status from active runs so active task/stage/model/latest summary are visible from one source of truth.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:56:35.389Z",
+    "completedAt": "2026-03-24T19:56:35.389Z"
+  },
+  {
+    "id": "af56de9e-8661-4a66-acda-937d30bf94ed",
+    "type": "feature",
+    "title": "FW-010 Phase 2 reviewer loopback routing",
+    "summary": "Reviewer failures now route back to the correct prior specialist with explicit loopback metadata, next-step text, and event detail.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:53:16.564Z",
+    "completedAt": "2026-03-24T19:53:16.564Z"
+  },
+  {
+    "id": "0bca3f8f-9e31-4ee3-a503-389b4d0f89b7",
+    "type": "feature",
+    "title": "FW-010 Phase 2 Idris workflow ownership",
+    "summary": "Coordinator workflow ownership and reconciliation are now explicitly pinned to Idris across tasks, workflow state, streams, and event detail.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:50:54.514Z",
+    "completedAt": "2026-03-24T19:50:54.514Z"
+  },
+  {
+    "id": "61b1ca9a-1ed3-44ae-839b-7997fce311e1",
+    "type": "feature",
+    "title": "FW-010 Phase 2 stage persistence enrichment",
+    "summary": "Coordinator stage records now persist assumptions, issues, confidence, result snapshots, and next-step recommendation across artifacts, workflow state, runs, and timeline events.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:49:43.913Z",
+    "completedAt": "2026-03-24T19:49:43.913Z"
+  },
+  {
+    "id": "bf9918a9-b00a-4c18-9c0c-b559ab338bca",
+    "type": "feature",
+    "title": "FW-010 Phase 2 validated output packets",
+    "summary": "Coordinator stage outputs are now validated against role-required fields before workflow advancement; invalid packets block the task instead of progressing silently.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:45:09.953Z",
+    "completedAt": "2026-03-24T19:45:09.953Z"
+  },
+  {
+    "id": "f55dc834-010b-4cb4-a5a6-64adb6507ee3",
+    "type": "feature",
+    "title": "FW-010 Phase 2 role-specific input packets",
+    "summary": "Coordinator stages now generate role-specific input packets and persist input/output packet data on stage runs.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:41:29.023Z",
+    "completedAt": "2026-03-24T19:41:29.023Z"
+  },
+  {
+    "id": "10e6070c-408b-4adf-b8bb-04fb833f77f6",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=27",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:01.096Z",
+    "completedAt": "2026-03-24T19:12:01.096Z"
+  },
+  {
+    "id": "abdf0b4c-7736-4a3f-9d0a-b0bb73f7a803",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=28",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.994Z",
+    "completedAt": "2026-03-24T19:12:00.994Z"
+  },
+  {
+    "id": "918f011e-9e7a-49ec-92b6-45091fca164c",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=28",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.958Z",
+    "completedAt": "2026-03-24T19:12:00.958Z"
+  },
+  {
+    "id": "cac96f1d-bd46-460b-bfb2-7e80ec76eea6",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=29",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.919Z",
+    "completedAt": "2026-03-24T19:12:00.919Z"
+  },
+  {
+    "id": "e62a2c95-161f-486b-9e5e-767c9b65196c",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=30",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.903Z",
+    "completedAt": "2026-03-24T19:12:00.903Z"
+  },
+  {
+    "id": "cceeb6c3-6a5a-4ccd-bae6-0e72bd08d904",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=31",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.879Z",
+    "completedAt": "2026-03-24T19:12:00.879Z"
+  },
+  {
+    "id": "870633bf-2318-4756-a1bf-af5885497020",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=32",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.862Z",
+    "completedAt": "2026-03-24T19:12:00.862Z"
+  },
+  {
+    "id": "9071c125-44df-454f-9e6d-877818b37ec0",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=33",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.840Z",
+    "completedAt": "2026-03-24T19:12:00.840Z"
+  },
+  {
+    "id": "57208158-7bac-4370-8862-98fd0472be74",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=34",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.822Z",
+    "completedAt": "2026-03-24T19:12:00.822Z"
+  },
+  {
+    "id": "547a3b97-0c47-4ab0-8da9-4f587a33e049",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=37",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.806Z",
+    "completedAt": "2026-03-24T19:12:00.806Z"
+  },
+  {
+    "id": "2111d7a0-cae1-4b1c-9374-d011e4659790",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=39",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.786Z",
+    "completedAt": "2026-03-24T19:12:00.786Z"
+  },
+  {
+    "id": "0f98f6cb-599d-47bd-932e-7f60ce9c0660",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=41",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.767Z",
+    "completedAt": "2026-03-24T19:12:00.767Z"
+  },
+  {
+    "id": "d8a2b418-5478-4240-a00a-672fa74c5c80",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=43",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.747Z",
+    "completedAt": "2026-03-24T19:12:00.747Z"
+  },
+  {
+    "id": "eee43732-9b47-4d1d-bf66-c7a4d96c660d",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=45",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.727Z",
+    "completedAt": "2026-03-24T19:12:00.727Z"
+  },
+  {
+    "id": "d93b1448-fff7-44cf-81b2-4ee4f87735f7",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=47",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.722Z",
+    "completedAt": "2026-03-24T19:12:00.723Z"
+  },
+  {
+    "id": "0c9f1bb9-0a01-491f-9bb0-0ffd68683f7f",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=48",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:12:00.696Z",
+    "completedAt": "2026-03-24T19:12:00.696Z"
+  },
+  {
+    "id": "58c619f6-0101-4853-96ce-34b36c6ddecd",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=33",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T19:11:59.723Z",
+    "completedAt": "2026-03-24T19:11:59.723Z"
+  },
+  {
+    "id": "e87c9951-f8fe-4211-bf62-638e61bf1c28",
+    "type": "feature",
+    "title": "Start FW-010 Phase 2",
+    "summary": "Started Phase 2 of Unified crew agent contracts and orchestration completion; moving coordinator execution from pseudo lifecycle markers to contract-bound packet flow.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "in-progress",
+    "requestedAt": "2026-03-24T19:01:36.211Z",
+    "completedAt": "2026-03-24T19:01:36.211Z"
+  },
+  {
+    "id": "621f2c2f-bf62-45e3-ad6a-799e37d553f4",
+    "type": "feature",
+    "title": "Orchestration visibility shell",
+    "summary": "Added live overview panels for streams, agent runs, event timeline, and model guardrails using real persisted data and empty states only.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:37:58.713Z",
+    "completedAt": "2026-03-24T18:37:58.713Z"
+  },
+  {
+    "id": "021d9ce9-94ee-4cba-9c5a-81cead6e871e",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:36.545Z",
+    "completedAt": "2026-03-24T18:25:36.545Z"
+  },
+  {
+    "id": "5a7ebdc3-4b35-4018-a3b4-341e0e74cb6a",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=54",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:15.020Z",
+    "completedAt": "2026-03-24T18:25:15.020Z"
+  },
+  {
+    "id": "32955ae4-0208-461d-81a0-a2d134a58608",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=54",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:15.004Z",
+    "completedAt": "2026-03-24T18:25:15.004Z"
+  },
+  {
+    "id": "16db83da-ce4a-4c82-9fdc-797660fc2017",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=51",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.966Z",
+    "completedAt": "2026-03-24T18:25:14.966Z"
+  },
+  {
+    "id": "4042eafe-2190-4631-8bc7-dc3dfd99a095",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=52",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.833Z",
+    "completedAt": "2026-03-24T18:25:14.833Z"
+  },
+  {
+    "id": "b704afc7-ec46-4c7d-8a0a-5119575cd8f4",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=53",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.818Z",
+    "completedAt": "2026-03-24T18:25:14.818Z"
+  },
+  {
+    "id": "06d427b6-f061-43c8-b8af-db9de024d977",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=54",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.800Z",
+    "completedAt": "2026-03-24T18:25:14.800Z"
+  },
+  {
+    "id": "17678629-cc8c-447c-9040-aebc6c60e335",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.774Z",
+    "completedAt": "2026-03-24T18:25:14.774Z"
+  },
+  {
+    "id": "fc39d9df-a9b7-41ba-b410-9a9efbcf90b9",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=57",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.758Z",
+    "completedAt": "2026-03-24T18:25:14.758Z"
+  },
+  {
+    "id": "5ddf18cb-42c1-4266-a34d-9c55b130b9bf",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=59",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.736Z",
+    "completedAt": "2026-03-24T18:25:14.736Z"
+  },
+  {
+    "id": "38820730-dd92-46a1-a187-ec437aef1957",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=63",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.718Z",
+    "completedAt": "2026-03-24T18:25:14.718Z"
+  },
+  {
+    "id": "d2e4f20f-bd88-400b-8d23-69ebdc3e92ba",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=66",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.698Z",
+    "completedAt": "2026-03-24T18:25:14.698Z"
+  },
+  {
+    "id": "1ae59267-5ef3-43db-a0ea-f66d6a0edec0",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=73",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.681Z",
+    "completedAt": "2026-03-24T18:25:14.681Z"
+  },
+  {
+    "id": "69653233-d152-462d-b732-89dcb44e47b3",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=79",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.660Z",
+    "completedAt": "2026-03-24T18:25:14.660Z"
+  },
+  {
+    "id": "9ad9bd82-6cfa-48dd-b672-76adf1b1e10d",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=86",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.641Z",
+    "completedAt": "2026-03-24T18:25:14.641Z"
+  },
+  {
+    "id": "7476b82b-d74b-4f07-a88e-8cc366e5fb5f",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=92",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.623Z",
+    "completedAt": "2026-03-24T18:25:14.623Z"
+  },
+  {
+    "id": "53b5210e-3d63-47db-aba2-c9f4f6239236",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=95",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.605Z",
+    "completedAt": "2026-03-24T18:25:14.605Z"
+  },
+  {
+    "id": "849e698b-d9ed-4e90-920d-6d3f91ab9275",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=98",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:14.584Z",
+    "completedAt": "2026-03-24T18:25:14.584Z"
+  },
+  {
+    "id": "b4e191bf-1bba-494a-af10-c683fc8ef18a",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=37",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:13.394Z",
+    "completedAt": "2026-03-24T18:25:13.394Z"
+  },
+  {
+    "id": "294af429-2431-460b-9b4c-60cce126287c",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=37",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:13.364Z",
+    "completedAt": "2026-03-24T18:25:13.364Z"
+  },
+  {
+    "id": "f355927b-ff02-4e58-9f8a-e500dc8bf155",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=34",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T18:25:11.159Z",
+    "completedAt": "2026-03-24T18:25:11.159Z"
+  },
+  {
+    "id": "5760f3c1-b1e0-4a55-89d5-b7264141dfc2",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T17:57:49.699Z",
+    "completedAt": "2026-03-24T17:57:49.699Z"
+  },
+  {
+    "id": "b771a245-cf62-4cb5-9e21-735936bba32d",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T17:57:15.558Z",
+    "completedAt": "2026-03-24T17:57:15.558Z"
+  },
+  {
+    "id": "e6fcdc0a-1c62-4011-9abe-e05ab5b84b6d",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T17:56:57.679Z",
+    "completedAt": "2026-03-24T17:56:57.679Z"
+  },
+  {
+    "id": "3e500dfe-e76c-4754-a94b-b1f14ba9ece4",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T17:56:30.233Z",
+    "completedAt": "2026-03-24T17:56:30.233Z"
+  },
+  {
+    "id": "201e430d-01a6-4258-aed9-4ea19cf2e565",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T16:45:17.923Z",
+    "completedAt": "2026-03-24T16:45:17.923Z"
+  },
+  {
+    "id": "ba4d6054-b294-4760-aadc-69cdda2053d6",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T16:45:03.642Z",
+    "completedAt": "2026-03-24T16:45:03.642Z"
+  },
+  {
+    "id": "23d34e6e-dd98-49e6-b546-4a0bbd7de759",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T16:44:47.720Z",
+    "completedAt": "2026-03-24T16:44:47.720Z"
+  },
+  {
+    "id": "16d39b6c-9d06-43b9-9c8d-f4d0e99aed48",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T16:44:44.772Z",
+    "completedAt": "2026-03-24T16:44:44.772Z"
+  },
+  {
+    "id": "666c0817-64f0-4cbb-84c7-07722528a6a3",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T16:44:20.253Z",
+    "completedAt": "2026-03-24T16:44:20.253Z"
+  },
+  {
+    "id": "ab8d226f-055c-4a6d-a1b7-9f0cee3e71a3",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T16:43:40.536Z",
+    "completedAt": "2026-03-24T16:43:40.536Z"
+  },
+  {
+    "id": "fe75bf7f-4a19-4642-a85b-01714a326df8",
+    "type": "feature",
+    "title": "Future idea captured: FW-010 Unified crew agent contracts and orchestration completion",
+    "summary": "Logged detailed future work item for merging crew identities with real backend agent contracts, Idris-centered orchestration, Viktor audit role, trustworthy live telemetry, and mandatory verification/iteration loops.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T16:05:00.000Z",
+    "completedAt": "2026-03-24T16:05:00.000Z"
+  },
+  {
+    "id": "d5755bde-9196-4291-a8f7-b834a25c20c5",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T15:12:54.482Z",
+    "completedAt": "2026-03-24T15:12:54.482Z"
+  },
+  {
+    "id": "bf70be0d-9ee1-40c0-9fde-4711206388f3",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T15:08:19.770Z",
+    "completedAt": "2026-03-24T15:08:19.770Z"
+  },
+  {
+    "id": "2fc55840-c61c-4deb-8ea3-e99ef308ce02",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:59:32.714Z",
+    "completedAt": "2026-03-24T14:59:32.714Z"
+  },
+  {
+    "id": "09578bd7-e3e9-4d53-8e71-f0e10acf5050",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:59:01.888Z",
+    "completedAt": "2026-03-24T14:59:01.888Z"
+  },
+  {
+    "id": "02b84696-0dbf-4f48-a592-7a5e36ce684c",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:58:38.530Z",
+    "completedAt": "2026-03-24T14:58:38.530Z"
+  },
+  {
+    "id": "2c968544-3ff7-4aaf-9da0-2193991c861c",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:57:55.863Z",
+    "completedAt": "2026-03-24T14:57:55.863Z"
+  },
+  {
+    "id": "806b5db4-f965-490a-b0a3-61512e742f13",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:57:35.228Z",
+    "completedAt": "2026-03-24T14:57:35.228Z"
+  },
+  {
+    "id": "9af5b2f5-dac7-4613-ace4-719df77c62e3",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:57:22.019Z",
+    "completedAt": "2026-03-24T14:57:22.019Z"
+  },
+  {
+    "id": "1c050da5-ba9d-434e-8d3d-c5a77c78b465",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:57:03.947Z",
+    "completedAt": "2026-03-24T14:57:03.947Z"
+  },
+  {
+    "id": "4331c45c-6af9-446c-8c50-5e39174940d2",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:56:45.639Z",
+    "completedAt": "2026-03-24T14:56:45.639Z"
+  },
+  {
+    "id": "9f976a77-b7ba-4f48-bd07-599c3c9cd39c",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:43:36.619Z",
+    "completedAt": "2026-03-24T14:43:36.619Z"
+  },
+  {
+    "id": "03baed7f-28e6-4d10-b9a5-d98d4165e296",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:43:20.533Z",
+    "completedAt": "2026-03-24T14:43:20.533Z"
+  },
+  {
+    "id": "898a220b-c2c8-493f-912b-8a8f2111c52a",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:42:56.068Z",
+    "completedAt": "2026-03-24T14:42:56.068Z"
+  },
+  {
+    "id": "40c23690-1cb7-4145-9d2d-e7d08bfecc68",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:42:30.054Z",
+    "completedAt": "2026-03-24T14:42:30.054Z"
+  },
+  {
+    "id": "531ed9cd-0cc6-4290-a958-578986bf4137",
+    "type": "feature",
+    "title": "Future idea captured: FW-009 Crew chat rooms and directed memory",
+    "summary": "Logged future work item for separate crew chat rooms with invited members and persistent per-crewmember commitments from Zak directives.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:42:00.000Z",
+    "completedAt": "2026-03-24T14:42:00.000Z"
+  },
+  {
+    "id": "e03b600d-2518-4928-ad55-b616df6dab33",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:42:02.933Z",
+    "completedAt": "2026-03-24T14:42:02.933Z"
+  },
+  {
+    "id": "0ad22633-7af7-4188-8334-c1291276f01e",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:41:42.181Z",
+    "completedAt": "2026-03-24T14:41:42.181Z"
+  },
+  {
+    "id": "41615764-19d3-4a69-9c95-6405997e1487",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:40:01.577Z",
+    "completedAt": "2026-03-24T14:40:01.577Z"
+  },
+  {
+    "id": "04e30288-8375-4919-9442-740a113bcc85",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:39:32.775Z",
+    "completedAt": "2026-03-24T14:39:32.775Z"
+  },
+  {
+    "id": "efc2c99f-0441-4206-8e3b-7a398cea1ff3",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:39:07.381Z",
+    "completedAt": "2026-03-24T14:39:07.381Z"
+  },
+  {
+    "id": "80b2945a-ce49-43cc-8f78-abf1d5b458c4",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:38:14.176Z",
+    "completedAt": "2026-03-24T14:38:14.176Z"
+  },
+  {
+    "id": "06d42998-71db-478d-869a-f1c4bab83881",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:36:17.787Z",
+    "completedAt": "2026-03-24T14:36:17.787Z"
+  },
+  {
+    "id": "a2de3cdb-7225-46d4-a8cf-7cdd71e2426e",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:35:50.995Z",
+    "completedAt": "2026-03-24T14:35:50.995Z"
+  },
+  {
+    "id": "c474524c-b8b7-4963-80e5-b5bd0e272319",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:35:23.927Z",
+    "completedAt": "2026-03-24T14:35:23.927Z"
+  },
+  {
+    "id": "5e9af935-031d-4699-9913-1d0c887b67d6",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:34:51.197Z",
+    "completedAt": "2026-03-24T14:34:51.197Z"
+  },
+  {
+    "id": "449bb342-651b-4f88-9350-0f11b0f688eb",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "social message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:34:21.476Z",
+    "completedAt": "2026-03-24T14:34:21.476Z"
+  },
+  {
+    "id": "afd011c7-78c4-4eef-8e19-b37929394624",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:33:32.854Z",
+    "completedAt": "2026-03-24T14:33:32.854Z"
+  },
+  {
+    "id": "13104d09-85c3-49c4-94fc-fb2446d0acb0",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:33:02.248Z",
+    "completedAt": "2026-03-24T14:33:02.248Z"
+  },
+  {
+    "id": "3fc65d03-1fab-444a-88d1-6b647156a500",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:32:25.074Z",
+    "completedAt": "2026-03-24T14:32:25.074Z"
+  },
+  {
+    "id": "d939e002-143d-473f-8bda-ca5433c64df9",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:32:00.187Z",
+    "completedAt": "2026-03-24T14:32:00.187Z"
+  },
+  {
+    "id": "29770eca-ab4b-4834-aad9-ce8528485c20",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.832Z",
+    "completedAt": "2026-03-24T14:31:45.832Z"
+  },
+  {
+    "id": "6a8148ff-07e2-4e98-8dd0-ed15258067db",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.808Z",
+    "completedAt": "2026-03-24T14:31:45.808Z"
+  },
+  {
+    "id": "939cc5a8-9657-43b7-a13e-7ae36e7a7011",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.789Z",
+    "completedAt": "2026-03-24T14:31:45.789Z"
+  },
+  {
+    "id": "90b48fcc-2133-4d03-a2fc-2b186f6cbd66",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.770Z",
+    "completedAt": "2026-03-24T14:31:45.770Z"
+  },
+  {
+    "id": "7cf6f040-13ac-4f4a-a85c-557030d87c35",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.758Z",
+    "completedAt": "2026-03-24T14:31:45.758Z"
+  },
+  {
+    "id": "bfe08644-16b6-427c-ae4f-a3336fbc85dd",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.734Z",
+    "completedAt": "2026-03-24T14:31:45.734Z"
+  },
+  {
+    "id": "28a0f447-abd0-48da-8e21-12a345f650d8",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=100",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.713Z",
+    "completedAt": "2026-03-24T14:31:45.713Z"
+  },
+  {
+    "id": "e1b333ab-b824-4fc8-9520-2d0d602343db",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=98",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.694Z",
+    "completedAt": "2026-03-24T14:31:45.694Z"
+  },
+  {
+    "id": "908968a8-357e-49a5-b832-f3d0a798cef8",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=95",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.674Z",
+    "completedAt": "2026-03-24T14:31:45.674Z"
+  },
+  {
+    "id": "78ebe0a2-d414-4856-947e-6e199e7d07e2",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=93",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.655Z",
+    "completedAt": "2026-03-24T14:31:45.655Z"
+  },
+  {
+    "id": "e099051c-d961-4f83-a77d-2b4b9663663f",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=90",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.636Z",
+    "completedAt": "2026-03-24T14:31:45.636Z"
+  },
+  {
+    "id": "00ed2289-5da8-470b-830e-9098f5bf2175",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=87",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.618Z",
+    "completedAt": "2026-03-24T14:31:45.618Z"
+  },
+  {
+    "id": "aab4802c-daae-4aa0-89da-ceaa7ff910f9",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=85",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.606Z",
+    "completedAt": "2026-03-24T14:31:45.606Z"
+  },
+  {
+    "id": "a8c52314-db74-4f83-85d5-2026b1b74fd6",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=85",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.601Z",
+    "completedAt": "2026-03-24T14:31:45.601Z"
+  },
+  {
+    "id": "e2924eee-d57e-44b1-bfee-e9137035061f",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=68",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.530Z",
+    "completedAt": "2026-03-24T14:31:45.530Z"
+  },
+  {
+    "id": "9ddb9dff-150c-4c30-a515-02b784e81f34",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=64",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T14:31:45.498Z",
+    "completedAt": "2026-03-24T14:31:45.498Z"
+  },
+  {
+    "id": "ba77c7df-0274-401c-a49a-a1721122023f",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T13:25:17.616Z",
+    "completedAt": "2026-03-24T13:25:17.616Z"
+  },
+  {
+    "id": "f804b641-ef39-4504-aa5c-93538cbcad63",
+    "type": "feature",
+    "title": "Crew chat message: zak",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T13:24:33.065Z",
+    "completedAt": "2026-03-24T13:24:33.065Z"
+  },
+  {
+    "id": "34df0d31-5a56-44d8-846a-d01305801c2d",
+    "type": "feature",
+    "title": "Switched dashboard usage widget to live OpenClaw provider usage",
+    "summary": "Replaced estimated local session-token usage math with parsing of `openclaw status --usage`, so the top dashboard usage panel reflects the same OpenAI/Codex provider percentages and reset windows shown by the CLI.",
+    "models": [
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T12:38:00.000Z",
+    "completedAt": "2026-03-24T12:38:00.000Z"
+  },
+  {
+    "id": "d1b580a6-7266-4199-a93c-2219bdf58724",
+    "type": "feature",
+    "title": "Future idea captured: FW-008 Crew nightly journal logs",
+    "summary": "Logged future work item for per-crew-member nightly reflective journal entries with personality-consistent voice and context-aware content.",
+    "models": [
+      "anthropic/claude-opus-4-6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T05:00:00.000Z",
+    "completedAt": "2026-03-24T05:00:00.000Z"
+  },
+  {
+    "id": "00403c51-888f-4191-afdf-9049b8f427b2",
+    "type": "feature",
+    "title": "Reactive crew-chat replies + Dolphin3 default + prompt hardening",
+    "summary": "Manual crew-chat messages now trigger 1-3 auto-generated reactive replies from other crew agents via local Ollama (Dolphin3:8b default). Character prompts hardened, timeout increased, output capped.",
+    "models": [
+      "ollama/Dolphin3:8b",
+      "ollama/mistral:latest",
+      "ollama/deepseek-coder:33b"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:29:03.328038-05:00",
+    "completedAt": "2026-03-23T23:29:03.328038-05:00"
+  },
+  {
+    "id": "62d62962-2c34-4a16-bc72-c6bb53fb8fb5",
+    "type": "feature",
+    "title": "Crew chat message: idris",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:25:37.429Z",
+    "completedAt": "2026-03-24T04:25:37.429Z"
+  },
+  {
+    "id": "5860340d-c227-4487-bd39-0b0c9bb99163",
+    "type": "feature",
+    "title": "Crew chat message: idris",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:25:02.640Z",
+    "completedAt": "2026-03-24T04:25:02.640Z"
+  },
+  {
+    "id": "26f1cb13-1987-4098-ac6d-703b6a9e3da4",
+    "type": "feature",
+    "title": "Crew chat message: idris",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:24:34.087Z",
+    "completedAt": "2026-03-24T04:24:34.087Z"
+  },
+  {
+    "id": "1a5b5be3-270b-4401-a414-6b0895df701b",
+    "type": "feature",
+    "title": "Crew chat message: idris",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:23:46.065Z",
+    "completedAt": "2026-03-24T04:23:46.066Z"
+  },
+  {
+    "id": "3e00390d-2e0b-4bdb-9df1-fd442aefb588",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=63",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:22:37.225Z",
+    "completedAt": "2026-03-24T04:22:37.225Z"
+  },
+  {
+    "id": "ff89cbcd-b442-4962-be74-d3b53c784839",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=63",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:22:37.215Z",
+    "completedAt": "2026-03-24T04:22:37.215Z"
+  },
+  {
+    "id": "7d147837-5e82-4424-a31c-907b4c209cb2",
+    "type": "feature",
+    "title": "Crew chat message: idris",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:19:30.833Z",
+    "completedAt": "2026-03-24T04:19:30.833Z"
+  },
+  {
+    "id": "527d334f-0846-41e7-ad85-fd85819b9ecf",
+    "type": "feature",
+    "title": "Local-only chat model router with subtype classification",
+    "summary": "Crew chat turns are now classified into social/operational/technical/deep and routed to appropriate local Ollama models by subtype and speaker role, with per-character system prompts and auto-fallback.",
+    "models": [
+      "ollama/phi3:latest",
+      "ollama/mistral:latest",
+      "ollama/deepseek-coder:33b",
+      "ollama/mixtral:latest",
+      "ollama/llama3:70b"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:19:29.112518-05:00",
+    "completedAt": "2026-03-23T23:19:29.112518-05:00"
+  },
+  {
+    "id": "791687cb-8552-4f96-924a-b605baec3815",
+    "type": "feature",
+    "title": "Crew chat message: idris",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:19:09.529Z",
+    "completedAt": "2026-03-24T04:19:09.529Z"
+  },
+  {
+    "id": "bf03e519-fcd4-48fb-b64a-64bd761ff1f2",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=45",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:18:44.931Z",
+    "completedAt": "2026-03-24T04:18:44.931Z"
+  },
+  {
+    "id": "b13cd288-114f-4fd5-8388-3b637f5daf12",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=45",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:18:38.075Z",
+    "completedAt": "2026-03-24T04:18:38.075Z"
+  },
+  {
+    "id": "5f72442b-3d9d-4e3b-a0d6-aa61351dcc24",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=true intensity=45",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:18:33.159Z",
+    "completedAt": "2026-03-24T04:18:33.159Z"
+  },
+  {
+    "id": "6841bf07-6ebc-4114-b0a2-cd8fb81114cf",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=45",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:18:32.343Z",
+    "completedAt": "2026-03-24T04:18:32.343Z"
+  },
+  {
+    "id": "85eb0be6-716d-4ffe-98fe-ee9eea51b2e9",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=45",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:18:32.331Z",
+    "completedAt": "2026-03-24T04:18:32.331Z"
+  },
+  {
+    "id": "0f882bc8-b7df-444a-b80e-51c5c718bc13",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:18:31.778Z",
+    "completedAt": "2026-03-24T04:18:31.778Z"
+  },
+  {
+    "id": "65ecfecb-78cf-4b42-8385-b91f17f13dfb",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=true intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:18:28.633Z",
+    "completedAt": "2026-03-24T04:18:28.633Z"
+  },
+  {
+    "id": "1493db5b-5d7f-45bf-8fdd-40657937fdec",
+    "type": "feature",
+    "title": "Crew chat switched to direct local Ollama execution",
+    "summary": "Crew autopilot now generates turns through Ollama native /api/chat with local-only enforcement and alias-to-model mapping.",
+    "models": [
+      "ollama/phi3:latest",
+      "ollama/mistral:latest",
+      "openai-codex/gpt-5.4"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:17:34.315312-05:00",
+    "completedAt": "2026-03-23T23:17:34.315312-05:00"
+  },
+  {
+    "id": "1d5b539f-6079-4c77-b45c-ab90fbf03c28",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=true intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:16:45.797Z",
+    "completedAt": "2026-03-24T04:16:45.797Z"
+  },
+  {
+    "id": "43800e3c-7cec-4bce-9760-2d4bf2e86c2b",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=false intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T04:16:44.738Z",
+    "completedAt": "2026-03-24T04:16:44.738Z"
+  },
+  {
+    "id": "622c8df0-789e-4be6-85ec-16ec5a749fb4",
+    "type": "feature",
+    "title": "Role-based model routing + local crew chat policy",
+    "summary": "Added dashboard routing policy, Ollama-backed local aliases, role-specific model selection, and local-fast crew chat dispatch logging.",
+    "models": [
+      "openai-codex/gpt-5.4",
+      "ollama/phi3:latest",
+      "anthropic/claude-sonnet-4-6",
+      "anthropic/claude-opus-4-6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:11:58.776364-05:00",
+    "completedAt": "2026-03-23T23:11:58.776364-05:00"
+  },
+  {
+    "id": "4de8c9ba-73b3-4414-89d4-148d848c5955",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774302641166",
+    "summary": "writer ran stage 4 (complete)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T02:49:13.440Z",
+    "completedAt": "2026-03-24T02:49:13.440Z"
+  },
+  {
+    "id": "cf8b66a3-2502-4313-9431-f2adf961a1a9",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774302641166",
+    "summary": "reviewer ran stage 3 (in-progress)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T02:38:10.486Z",
+    "completedAt": "2026-03-24T02:38:10.486Z"
+  },
+  {
+    "id": "8c7b012f-9f57-4193-bb49-f596c7b155bf",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=false intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T00:48:04.170Z",
+    "completedAt": "2026-03-24T00:48:04.170Z"
+  },
+  {
+    "id": "78d44cff-a089-4ed3-8558-b660af6f57bf",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=false paused=true intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-24T00:47:56.499Z",
+    "completedAt": "2026-03-24T00:47:56.499Z"
+  },
+  {
+    "id": "6a0f4149-5919-49f2-aa44-71700bc4a4fd",
+    "type": "feature",
+    "title": "Crew chat control updated",
+    "summary": "autopilot=true paused=false intensity=55",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:52:22.328Z",
+    "completedAt": "2026-03-23T23:52:22.328Z"
+  },
+  {
+    "id": "9e13624a-8b56-438f-adb7-1cd5c1600229",
+    "type": "feature",
+    "title": "Crew chat message: idris",
+    "summary": "operational message posted",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:52:22.296Z",
+    "completedAt": "2026-03-23T23:52:22.296Z"
+  },
+  {
+    "id": "692f7561-84b5-4c73-a1bd-44353f9b3c10",
+    "type": "feature",
+    "title": "FW-007 completed: crew team chat + personality engine",
+    "summary": "Added Crew Chat UI, chat/personality/settings APIs, autonomous moderated banter controls, coordinator-first ingress flow, and specialist idle enforcement.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:51:00.000Z",
+    "completedAt": "2026-03-23T23:51:00.000Z"
+  },
+  {
+    "id": "20e11db4-4876-4df8-b1a7-ced14aa3d693",
+    "type": "feature",
+    "title": "Future idea captured: FW-007 Crew team chat + personality engine",
+    "summary": "Logged large feature request for real-time crew banter/personalities; created template-backed guide and linked future work entry.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T23:43:00.000Z",
+    "completedAt": "2026-03-23T23:43:00.000Z"
+  },
+  {
+    "id": "297360a3-c97c-4fef-8ff5-63a426f0f056",
+    "type": "feature",
+    "title": "Crew profile expansion with image-ready physical descriptions",
+    "summary": "Added complete named profiles and physical descriptions for Phil/Researcher/Builder/Reviewer/Writer in crew_agents registry to support upcoming portrait generation.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T22:14:00.000Z",
+    "completedAt": "2026-03-23T22:14:00.000Z"
+  },
+  {
+    "id": "f47c74c2-6bcc-4176-bb10-c319e504486f",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774302641166",
+    "summary": "builder ran stage 2 (in-progress)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:56:06.107Z",
+    "completedAt": "2026-03-23T21:56:06.107Z"
+  },
+  {
+    "id": "b51b9416-0f54-4916-be72-1232ec62ab3e",
+    "type": "feature",
+    "title": "Coordinator step executed: coord-1774302641166",
+    "summary": "researcher ran stage 1 (in-progress)",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:56:00.324Z",
+    "completedAt": "2026-03-23T21:56:00.324Z"
+  },
+  {
+    "id": "d228acdc-be20-463f-9673-954d0d1aa31b",
+    "type": "feature",
+    "title": "Coordinator task created: coord-1774302641166",
+    "summary": "build · Implement a notifications feature, an icon on the upper toolbar which provides updates on happenings--e.g., no work item entered, new future work item created, agent task completed, etc",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:50:41.168Z",
+    "completedAt": "2026-03-23T21:50:41.168Z"
+  },
+  {
+    "id": "205609f8-9d8a-4597-8156-73a3e7835ac6",
+    "type": "feature",
+    "title": "FW-004 completed: real multi-agent orchestration + QC + visibility",
+    "summary": "Coordinator now executes researcher/builder/reviewer/writer workflow with structured handoffs, role contracts, tool restrictions, bounded loops, confidence+strictness guardrails, expanded memory model, and live stream/run/event telemetry surfaced in UI.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T22:00:00.000Z",
+    "completedAt": "2026-03-23T22:00:00.000Z"
+  },
+  {
+    "id": "cedf70d7-f302-45e8-af54-fe8347a3641a",
+    "type": "feature",
+    "title": "Coordinator run endpoint Phase 0.2",
+    "summary": "Added /api/coordinator/tasks/:id/run and dashboard Run button to simulate researcher/builder/reviewer output and advance the task ledger step.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:36:00.000Z",
+    "completedAt": "2026-03-23T21:36:00.000Z"
+  },
+  {
+    "id": "9c31b237-7f77-41f4-8695-07c72aff7ef0",
+    "type": "feature",
+    "title": "Dashboard hot reload pipeline",
+    "summary": "Implemented server file-watch auto-build and browser build-stamp polling to auto-refresh dashboard after source edits.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:33:00.000Z",
+    "completedAt": "2026-03-23T21:33:00.000Z"
+  },
+  {
+    "id": "47a3ef6d-ce2f-4020-b8c0-21d14e497fbd",
+    "type": "feature",
+    "title": "Collapsed sidebar hover drawer labels",
+    "summary": "When sidebar is collapsed, hovering/focusing nav icons now reveals a right-side label drawer with the full section name.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:29:00.000Z",
+    "completedAt": "2026-03-23T21:29:00.000Z"
+  },
+  {
+    "id": "806843a8-a17f-4956-b48e-5468a5dece00",
+    "type": "feature",
+    "title": "Work Log pill color coding",
+    "summary": "Applied type-specific badge colors on Work Log page: feature green, fix red, config yellow.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:27:00.000Z",
+    "completedAt": "2026-03-23T21:27:00.000Z"
+  },
+  {
+    "id": "de03c1d7-ca24-485e-bdae-e47ed02d95f0",
+    "type": "config",
+    "title": "Chicago AM/PM timestamp standardization",
+    "summary": "Standardized dashboard date rendering to America/Chicago with a.m./p.m. output and added formatting policy to AGENTS/docs metadata.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:25:00.000Z",
+    "completedAt": "2026-03-23T21:25:00.000Z"
+  },
+  {
+    "id": "c9220df4-0cbb-4a83-8b25-3e6c994a16b7",
+    "type": "fix",
+    "title": "FW status update enforcement + checklist parser hardening",
+    "summary": "Found and fixed update gap: status parser now supports both dash and star markdown checkboxes, and implementation-start protocol is now mandatory in AGENTS/docs/template so FW status/last-updated/checklist changes happen when work begins.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T21:21:00.000Z",
+    "completedAt": "2026-03-23T21:21:00.000Z"
+  },
+  {
+    "id": "e6d848bf-f1e6-4dc8-b3da-13507bb3c5e5",
+    "type": "feature",
+    "title": "Coordinator task ledger Phase 0.1",
+    "summary": "Added coordinator task API, helper plan/criteria logic, and coordinator page/form/cards in dashboard UI.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T20:52:00.000Z",
+    "completedAt": "2026-03-23T20:52:00.000Z"
+  },
+  {
+    "id": "22c74f7a-68bf-4136-8731-d8614a0756be",
+    "type": "feature",
+    "title": "Documentation page + infrastructure handbook",
+    "summary": "Created dashboard Documentation section with right-side TOC and added docs/OPENCLAW_INFRASTRUCTURE.md covering dashboard + full OpenClaw infrastructure and mandatory update protocol.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T20:44:00.000Z",
+    "completedAt": "2026-03-23T20:44:00.000Z"
+  },
+  {
+    "id": "6b982024-a6fd-49d2-8945-0c3e5fc58d07",
+    "type": "feature",
+    "title": "FW-004 roadmap content replaced from provided spec",
+    "summary": "Updated the linked FW-004 markdown guide to the provided multi-agent phased implementation roadmap (rendered verbatim in UI).",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T20:40:00.000Z",
+    "completedAt": "2026-03-23T20:40:00.000Z"
+  },
+  {
+    "id": "e1f4dc56-45d5-49a2-a1c8-d2fdaa69a264",
+    "type": "feature",
+    "title": "Future Work markdown timestamp source-of-truth",
+    "summary": "Added/normalized Created and Last Updated headers at top of linked guide markdown files; Future Work table now reads these values directly from markdown; patching an item auto-updates guide Last Updated.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:45:00.000Z",
+    "completedAt": "2026-03-23T19:45:00.000Z"
+  },
+  {
+    "id": "223c00a1-1451-41bf-bb13-427b27012d15",
+    "type": "fix",
+    "title": "Render raw linked markdown for FW detail",
+    "summary": "Future Work detail now displays linked guide content verbatim from markdown files instead of parsed/synthesized sections.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:40:00.000Z",
+    "completedAt": "2026-03-23T19:40:00.000Z"
+  },
+  {
+    "id": "fb2273ff-94a2-46b1-8d9a-be5a28656d7d",
+    "type": "feature",
+    "title": "Backfilled real Overview sections in future guides",
+    "summary": "One-time content cleanup updated all active Future Work markdown guides with explicit non-empty Overview sections derived from Goal/Problem/Scope content.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:38:00.000Z",
+    "completedAt": "2026-03-23T19:38:00.000Z"
+  },
+  {
+    "id": "347c7640-43d6-4aed-8f4b-928e9123b97d",
+    "type": "feature",
+    "title": "Synthesized Overview for future guides",
+    "summary": "When a guide has no real Overview content, parser now derives an Overview from Product Goal, Problem Statement, and top Scope bullets instead of rendering blank overview blocks.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:34:00.000Z",
+    "completedAt": "2026-03-23T19:34:00.000Z"
+  },
+  {
+    "id": "226ebfd8-f0a2-4563-8f2c-a20462107b9d",
+    "type": "fix",
+    "title": "Hide Systems label in collapsed sidebar",
+    "summary": "Collapsed sidebar now suppresses the \"Systems:\" text and shows only the online/offline status pill.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:22:00.000Z",
+    "completedAt": "2026-03-23T19:22:00.000Z"
+  },
+  {
+    "id": "08efdd71-92e7-4778-bb59-5650119ef4d7",
+    "type": "fix",
+    "title": "Sidebar width fit-to-content",
+    "summary": "Reduced sidebar footprint by switching to fit-content sizing, capping max width, removing horizontal resize, and tightening padding.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:19:00.000Z",
+    "completedAt": "2026-03-23T19:19:00.000Z"
+  },
+  {
+    "id": "940d3f45-0ac2-4348-861c-7705beb4fdf7",
+    "type": "feature",
+    "title": "A-wing-inspired 3D wireframe sidebar craft",
+    "summary": "Replaced sidebar craft SVG with a sharper A-wing-inspired pseudo-3D wireframe interceptor and animated line-draw/pulse effects.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:18:00.000Z",
+    "completedAt": "2026-03-23T19:18:00.000Z"
+  },
+  {
+    "id": "e7089956-efb8-4aa8-9ae5-4288d8e8d6a2",
+    "type": "feature",
+    "title": "Sidebar wireframe spacecraft visual",
+    "summary": "Removed ship label text and replaced sidebar placeholder icon with an animated wireframe spacecraft SVG asset.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:17:00.000Z",
+    "completedAt": "2026-03-23T19:17:00.000Z"
+  },
+  {
+    "id": "048d859a-1af3-45b4-8e9c-60545c8fb5e2",
+    "type": "feature",
+    "title": "Sidebar ship image removed + archived",
+    "summary": "Removed ship image from sidebar UI, replaced with compact placeholder glyph, and archived original image under public/images/archive.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:14:00.000Z",
+    "completedAt": "2026-03-23T19:14:00.000Z"
+  },
+  {
+    "id": "87929a1d-a940-42d7-89d0-0637c12d2815",
+    "type": "feature",
+    "title": "Persist active dashboard page across refresh",
+    "summary": "Saved active section key in localStorage and restored it on load so users remain on current page after refresh.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T19:13:00.000Z",
+    "completedAt": "2026-03-23T19:13:00.000Z"
+  },
+  {
+    "id": "a93927b9-d166-48d5-a1ef-43f5ff052818",
+    "type": "chore",
+    "title": "One-time Future Work re-ID by created timestamp",
+    "summary": "Renumbered all future work itemIds sequentially based on Created note timestamps (oldest to newest) so ongoing IDs increment in creation order.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:40:00.000Z",
+    "completedAt": "2026-03-23T18:40:00.000Z"
+  },
+  {
+    "id": "95167f60-786d-4862-9ca0-eede310083d7",
+    "type": "feature",
+    "title": "Created and Updated timestamps in Future Work table",
+    "summary": "Table now displays Created/Updated columns pulled from future work notes and auto-refreshes the Updated timestamp whenever an item is touched.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:37:00.000Z",
+    "completedAt": "2026-03-23T18:37:00.000Z"
+  },
+  {
+    "id": "52816d64-c058-422f-8499-6b3befdc51b5",
+    "type": "feature",
+    "title": "Sortable Future Work table headers",
+    "summary": "Future Work table now supports click-to-sort on ID, status, title, and Chicago timestamp with ascending/descending toggles and arrow indicators.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:32:00.000Z",
+    "completedAt": "2026-03-23T18:32:00.000Z"
+  },
+  {
+    "id": "444ca5e8-a196-4365-aef4-fc13eb79d2ec",
+    "type": "feature",
+    "title": "Future guide migration audit + ID normalization",
+    "summary": "Audited all -Future Work guides, confirmed every guide is linked to a structured FW item, and normalized missing item IDs by assigning FW-005.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:27:00.000Z",
+    "completedAt": "2026-03-23T18:27:00.000Z"
+  },
+  {
+    "id": "d2b4f60a-b4af-41e6-8d30-cda2b0ad89d8",
+    "type": "feature",
+    "title": "Migrated legacy guide-only future items",
+    "summary": "Created structured FW entries for orphan guides (FW-003/FW-004) and linked existing Opus future item to its guide to preserve planning data.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:22:00.000Z",
+    "completedAt": "2026-03-23T18:22:00.000Z"
+  },
+  {
+    "id": "5df75e5e-bb87-4003-be22-fa3f63a074b8",
+    "type": "feature",
+    "title": "Derived future status from guide checklist progress",
+    "summary": "For idea rows with linked guides, status now auto-derives from markdown checklist state: none checked -> not-started, partial -> in-progress, all -> complete.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:17:00.000Z",
+    "completedAt": "2026-03-23T18:17:00.000Z"
+  },
+  {
+    "id": "d8443bb5-47af-4cf0-a676-8730e801b012",
+    "type": "feature",
+    "title": "12-hour Chicago timestamp format",
+    "summary": "Updated Future Work table timestamps to 12-hour clock with AM/PM markers.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:13:00.000Z",
+    "completedAt": "2026-03-23T18:13:00.000Z"
+  },
+  {
+    "id": "041a0c12-fd16-42a4-8e9f-d749abcc7647",
+    "type": "feature",
+    "title": "Future Work table Chicago timestamps",
+    "summary": "Future Work list now shows full date+time in America/Chicago for all rows (ideas and guides), with updated column label.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:12:00.000Z",
+    "completedAt": "2026-03-23T18:12:00.000Z"
+  },
+  {
+    "id": "45d62613-37fa-4701-8e86-34076bd95511",
+    "type": "feature",
+    "title": "Render linked markdown guides for FW items",
+    "summary": "Future Work detail now parses \"Guide: <file>.md\" notes (e.g., FW-002) and renders the linked markdown guide sections inline in the bottom detail pane.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:10:00.000Z",
+    "completedAt": "2026-03-23T18:10:00.000Z"
+  },
+  {
+    "id": "9fe13971-bb95-4789-880c-e488a181db87",
+    "type": "feature",
+    "title": "Future Work vertical split layout",
+    "summary": "Changed Future Work page to top table + bottom detail view with sticky table header and independent scroll area for long summaries.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:08:00.000Z",
+    "completedAt": "2026-03-23T18:08:00.000Z"
+  },
+  {
+    "id": "97ac07b3-3204-432e-b249-f0ce97695b55",
+    "type": "fix",
+    "title": "Toolbar top clipping fix",
+    "summary": "Removed negative top margins from usage toolbar across breakpoints so the full top bar stays visible on-screen.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:02:00.000Z",
+    "completedAt": "2026-03-23T18:02:00.000Z"
+  },
+  {
+    "id": "2f806c25-3bca-4b56-b968-56b11196e1af",
+    "type": "feature",
+    "title": "Prominent top toolbar styling",
+    "summary": "Upgraded usage toolbar prominence with stronger background treatment, larger control typography, and clearer status pills.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T18:00:00.000Z",
+    "completedAt": "2026-03-23T18:00:00.000Z"
+  },
+  {
+    "id": "10a9e515-c0ee-4986-89bc-1c14933b6b78",
+    "type": "fix",
+    "title": "Toolbar readability pass",
+    "summary": "Reworked top usage toolbar to a single-line layout with larger controls, horizontal overflow safety, and hidden note text on narrow screens.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T17:58:00.000Z",
+    "completedAt": "2026-03-23T17:58:00.000Z"
+  },
+  {
+    "id": "67cab58f-288d-47f0-acd9-cce52979dd9e",
+    "type": "fix",
+    "title": "Top toolbar overflow fix",
+    "summary": "Updated usage toolbar CSS to wrap controls and clamp long note text so the top bar no longer runs off-screen.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T17:56:00.000Z",
+    "completedAt": "2026-03-23T17:56:00.000Z"
+  },
+  {
+    "id": "b37799e1-4eb9-4555-893c-4ab449ba77d6",
+    "type": "feature",
+    "title": "Flattened card styles",
+    "summary": "Removed card shadows and reduced padding/radii across panels and task cards for a flatter layout.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T17:12:05.231Z",
+    "completedAt": "2026-03-23T17:12:05.231Z"
+  },
+  {
+    "id": "806aaf3b-a9ac-4dfe-a4a7-7ea9c833c67e",
+    "type": "feature",
+    "title": "Future Work readability pass",
+    "summary": "Widened split view and increased table/detail spacing and typography so Future Work is easier to scan and read.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T17:09:17.007Z",
+    "completedAt": "2026-03-23T17:09:17.007Z"
+  },
+  {
+    "id": "7ba348c8-b9d7-4c65-ad7f-d2263393bfac",
+    "type": "feature",
+    "title": "Agent orchestration endpoint + counter panels",
+    "summary": "Persisted work streams/runs/events data plus new dashboard counters for streams and agent runs to support orchestration visibility.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T17:00:40.745Z",
+    "completedAt": "2026-03-23T17:00:40.745Z"
+  },
+  {
+    "id": "a3b02e9c-d6a8-43cb-9b18-b5cbd3faff08",
+    "type": "fix",
+    "title": "Removed sidebar image border",
+    "summary": "Stripped border/background/padding around top-left sidebar image so it renders clean edge-to-edge.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T16:42:35.250Z",
+    "completedAt": "2026-03-23T16:42:35.250Z"
+  },
+  {
+    "id": "7abffe00-5300-4288-aa34-c672af77d72c",
+    "type": "feature",
+    "title": "Sidebar image swapped to ship asset",
+    "summary": "Set the new user-supplied ship image as the sidebar avatar while preserving Idris portrait placement on Crew page.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T16:40:52.140Z",
+    "completedAt": "2026-03-23T16:40:52.140Z"
+  },
+  {
+    "id": "adff4ef4-79b9-485c-8e29-cea21a51d7ff",
+    "type": "feature",
+    "title": "Moved Idris portrait to Crew profile",
+    "summary": "Sidebar avatar replaced with compact placeholder while Idris image now appears next to his Crew profile card. Name updated to Idris Telemmier.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T16:38:47.072Z",
+    "completedAt": "2026-03-23T16:38:47.072Z"
+  },
+  {
+    "id": "09427739-5926-424d-b9e9-6f969ce11ce7",
+    "type": "feature",
+    "title": "Dashboard service state badge",
+    "summary": "Added DASH badge in top toolbar showing idris-dashboard systemd service state (active/recovering/down).",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T16:19:29.462Z",
+    "completedAt": "2026-03-23T16:19:29.463Z"
+  },
+  {
+    "id": "b730ac4b-0102-40c4-8cbf-898071cb76dd",
+    "type": "feature",
+    "title": "Persistent dashboard service",
+    "summary": "Configured and enabled systemd user service idris-dashboard.service with restart=always so the dashboard auto-recovers and survives reboot.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T16:17:11.299Z",
+    "completedAt": "2026-03-23T16:17:11.300Z"
+  },
+  {
+    "id": "fd01d004-cd96-479a-8be1-a027f4c074ff",
+    "type": "feature",
+    "title": "Sidebar header cleanup + global footer timestamp",
+    "summary": "Removed duplicate Shipmind Core heading/timestamp at sidebar top and moved updated timestamp into a full-width page footer.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T16:02:43.473Z",
+    "completedAt": "2026-03-23T16:02:43.473Z"
+  },
+  {
+    "id": "47d03cb1-8b20-4296-951a-68afebe5e606",
+    "type": "feature",
+    "title": "Gateway status icon in top toolbar",
+    "summary": "Removed the Gateway pulse card and added a compact router icon in the top toolbar that turns green/red based on gateway runtime state.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T15:37:13.611Z",
+    "completedAt": "2026-03-23T15:37:13.611Z"
+  },
+  {
+    "id": "bcec9e98-2e4e-4ad9-9538-60df9095cf72",
+    "type": "feature",
+    "title": "Sidebar/toggle compact controls",
+    "summary": "Collapsed sidebar narrowed, collapse button changed to symbols only, and theme toggle converted to one alternating sun/moon icon.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T15:35:06.380Z",
+    "completedAt": "2026-03-23T15:35:06.380Z"
+  },
+  {
+    "id": "5a06eeb0-ded1-45e3-afbd-4d555e0411ad",
+    "type": "fix",
+    "title": "Mobile sidebar docking",
+    "summary": "Updated responsive CSS so mobile keeps a compact left icon rail and body content on the right instead of stacking below.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T15:32:36.623Z",
+    "completedAt": "2026-03-23T15:32:36.623Z"
+  },
+  {
+    "id": "548a2cb8-bdf9-4312-9a72-7a708a88bf36",
+    "type": "feature",
+    "title": "Sidebar react-icons migration",
+    "summary": "Replaced emoji icons with react-icons (Feather set) for all sidebar pages while preserving collapse-to-icons mode.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T15:31:15.258Z",
+    "completedAt": "2026-03-23T15:31:15.258Z"
+  },
+  {
+    "id": "d4ba9e2f-bcb5-4a4a-9d5a-0ae288e4d78b",
+    "type": "feature",
+    "title": "Sidebar icons + collapse mode",
+    "summary": "Added icons for each sidebar page and a collapse toggle so the sidebar can switch to icon-only navigation.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T15:28:38.136Z",
+    "completedAt": "2026-03-23T15:28:38.137Z"
+  },
+  {
+    "id": "bef4af0e-6764-4e41-91b2-c9e3f88b3f09",
+    "type": "fix",
+    "title": "Light theme dark block cleanup",
+    "summary": "Bound remaining dark in-page blocks (Future Work detail/pre blocks and theme buttons) to theme variables so light mode stays consistently light.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T15:22:07.637Z",
+    "completedAt": "2026-03-23T15:22:07.637Z"
+  },
+  {
+    "id": "095c1f07-986f-4403-9768-16a8458bf736",
+    "type": "feature",
+    "title": "Future item added: provider billing API usage (FW-001)",
+    "summary": "Added template-compliant future work guide and ledger entry to integrate OpenAI/Anthropic billing APIs for source-of-truth usage tracking.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T15:08:54.949Z",
+    "completedAt": "2026-03-23T15:08:54.949Z"
+  },
+  {
+    "id": "03c4b199-5961-47a7-8d31-fdee826571dd",
+    "type": "feature",
+    "title": "Future work template compliance enforced",
+    "summary": "Added strict template-enforcement rules to AGENTS.md and created 032326 Investigate Opus Token Consumption (Incomplete).md to align future entry handling.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T14:07:24.736Z",
+    "completedAt": "2026-03-23T14:07:24.736Z"
+  },
+  {
+    "id": "4f0c49aa-9b34-4de5-b0b3-45bd3d32ea0c",
+    "type": "feature",
+    "title": "Future idea logged: Opus token usage investigation",
+    "summary": "Captured request to investigate rapid token consumption when using Opus and identify mitigations.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T14:05:08.018Z",
+    "completedAt": "2026-03-23T14:05:08.018Z"
+  },
+  {
+    "id": "10432b72-9e76-4e64-9855-2f3114ae5731",
+    "type": "feature",
+    "title": "Future Work list dates",
+    "summary": "Added requested date display to Future Work navigation items so each future entry shows its entry date in the list.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T05:27:53.670Z",
+    "completedAt": "2026-03-23T05:27:53.670Z"
+  },
+  {
+    "id": "1a35f370-83b3-4e0b-b681-ebfce07ef53b",
+    "type": "fix",
+    "title": "Future Work markdown detail render bug",
+    "summary": "Parsed raw future guide markdown content into sections client-side so selecting guides shows full details instead of only names.",
+    "models": [
+      "openai-codex/gpt-5.3-codex"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T04:40:36.785Z",
+    "completedAt": "2026-03-23T04:40:36.785Z"
+  },
+  {
+    "id": "d313d661-0e5e-4bb5-aac4-e7c1ff56d1fc",
+    "type": "feature",
+    "title": "Sidebar hero layout",
+    "summary": "Enlarged the sidebar column, added the layers: Idris Telemmier label, generated avatar image, and Shipmind Core caption above the Update timestamp.",
+    "models": [
+      "openai-codex/gpt-5.1"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T03:10:19.422Z",
+    "completedAt": "2026-03-23T03:10:19.423Z"
+  },
+  {
+    "id": "39f46154-8410-4a65-9c82-5f7e50308b6c",
+    "type": "feature",
+    "title": "Updated sidebar avatar to user art",
+    "summary": "Swapped the sidebar avatar to the user-provided idris_grimresolve.png under public/images.",
+    "models": [
+      "openai-codex/gpt-5.1"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T03:08:55.351Z",
+    "completedAt": "2026-03-23T03:08:55.351Z"
+  },
+  {
+    "id": "7dbb55fa-df6e-4410-8e65-b1356388655c",
+    "type": "feature",
+    "title": "Generated avatar image",
+    "summary": "Used OpenAI image API (DALL·E 3) to generate a stylized Idris portrait and display it in the sidebar header.",
+    "models": [
+      "dall-e-3"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T02:46:25.624Z",
+    "completedAt": "2026-03-23T02:46:25.625Z"
+  },
+  {
+    "id": "21a97eb0-4781-4ff3-bdc4-8ebd858ea142",
+    "type": "feature",
+    "title": "Sidebar avatar",
+    "summary": "Added a stylized Idris avatar SVG to the upper-left of the sidebar with new flex layout and styling for the header.",
+    "models": [
+      "openai-codex/gpt-5.1"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T02:32:13.525Z",
+    "completedAt": "2026-03-23T02:32:13.525Z"
+  },
+  {
+    "id": "69c393df-35c1-41a6-8845-d0185a672b61",
+    "type": "fix",
+    "title": "Sidebar button shifting",
+    "summary": "Changed sidebar justify-content from space-between to flex-start with gap so nav buttons stay anchored regardless of content height.",
+    "models": [
+      "haiku-4.5"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:56:26.076Z",
+    "completedAt": "2026-03-23T01:56:26.076Z"
+  },
+  {
+    "id": "a7e9ea2e-b833-428f-9698-cfa245aa71ef",
+    "type": "feature",
+    "title": "Phase 2: Dispatch dashboard panel",
+    "summary": "Added Dispatch page to dashboard showing model usage summary cards (count + total tokens per model) and a feed of individual dispatch entries with tier, model, task summary, tokens, and latency. Backend endpoints: GET/POST /api/dispatch-log.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:53:30.233Z",
+    "completedAt": "2026-03-23T01:53:30.233Z"
+  },
+  {
+    "id": "77ea3aa2-4547-4c4e-aa5d-039b7ee5f4f7",
+    "type": "feature",
+    "title": "Phase 1: Model routing",
+    "summary": "Implemented automatic message classification and dispatch. Simple questions route to Haiku sub-agents, analysis to Sonnet, coding/architecture stays on Opus. Responses relayed transparently in Idris voice.",
+    "models": [
+      "opus-4.6",
+      "haiku-4.5"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:51:54.932Z",
+    "completedAt": "2026-03-23T01:51:54.932Z"
+  },
+  {
+    "id": "fb385046-52f0-4b43-a2a8-b0e8bebeb82d",
+    "type": "chore",
+    "title": "System dependencies installed",
+    "summary": "Installed ffmpeg, build-essential, python3 via apt for Discord voice plugin prerequisites.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.535Z",
+    "completedAt": "2026-03-23T01:49:34.535Z"
+  },
+  {
+    "id": "00cb9ffe-16dd-4603-9484-bde92666ac81",
+    "type": "feature",
+    "title": "Work Log panel",
+    "summary": "Added Work Log page to dashboard with fix/feature/chore/refactor types, model tracking, timestamps, and summary. Backfilled todays entries.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.522Z",
+    "completedAt": "2026-03-23T01:49:34.522Z"
+  },
+  {
+    "id": "65647528-2eb6-40a3-818a-10a958a84bc8",
+    "type": "feature",
+    "title": "Model routing architecture",
+    "summary": "Wrote docs/model-routing-architecture.md describing tiered dispatch (Haiku/Sonnet/Opus) with dashboard integration plan.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.508Z",
+    "completedAt": "2026-03-23T01:49:34.508Z"
+  },
+  {
+    "id": "d2f78b7b-13f3-4097-96b7-f2d03a814e80",
+    "type": "feature",
+    "title": "WSL port proxy automation",
+    "summary": "Created scripts/setup-dashboard-proxy.ps1 to auto-reapply Windows portproxy and firewall rules when WSL IP changes.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.489Z",
+    "completedAt": "2026-03-23T01:49:34.489Z"
+  },
+  {
+    "id": "5f683560-45d1-4375-9c33-5f470d98443b",
+    "type": "fix",
+    "title": "Dashboard blank page fix",
+    "summary": "Rewrote frontend from ESM remote imports to esbuild IIFE bundle so React renders without CDN dependency.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.471Z",
+    "completedAt": "2026-03-23T01:49:34.471Z"
+  },
+  {
+    "id": "9484d58d-6fc9-410b-a66c-456e5f556905",
+    "type": "feature",
+    "title": "Dev Cycle pipeline",
+    "summary": "PM to Lead Builder to Reviewer to UX to QA workflow with random model assignment (Opus-4.6, Codex-5.3, Gemini-3.1-pro) and 2x return limits.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.462Z",
+    "completedAt": "2026-03-23T01:49:34.462Z"
+  },
+  {
+    "id": "ad6cda4b-3c0e-4bbd-885e-a96ecc796763",
+    "type": "feature",
+    "title": "Discord channel creation script",
+    "summary": "Added scripts/create_discord_channel.py to create channels via Discord REST API using bot token from openclaw.json.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.451Z",
+    "completedAt": "2026-03-23T01:49:34.451Z"
+  },
+  {
+    "id": "dccc4c82-8fcc-407a-b82f-11570931dbd2",
+    "type": "feature",
+    "title": "Web dashboard v1",
+    "summary": "Built Express + React SPA dashboard with sidebar, hero cards, memory browser, gateway status, and git overview.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.437Z",
+    "completedAt": "2026-03-23T01:49:34.437Z"
+  },
+  {
+    "id": "7268eb16-3899-492d-8ac0-7f44fa89095c",
+    "type": "feature",
+    "title": "GitHub backup pipeline",
+    "summary": "Created private repo telemmier/openclaw-backups with nightly cron archiving the workspace. 60-day retention.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.424Z",
+    "completedAt": "2026-03-23T01:49:34.424Z"
+  },
+  {
+    "id": "f990c051-6c4e-4d6f-8578-8db7999237e8",
+    "type": "feature",
+    "title": "Identity & persona setup",
+    "summary": "Configured Idris shipmind identity, user profile, and backstory. Removed BOOTSTRAP.md.",
+    "models": [
+      "opus-4.6"
+    ],
+    "status": "complete",
+    "requestedAt": "2026-03-23T01:49:34.409Z",
+    "completedAt": "2026-03-23T01:49:34.409Z"
+  }
+]

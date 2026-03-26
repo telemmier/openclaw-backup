@@ -1,0 +1,13 @@
+{
+  "role": "reviewer",
+  "taskId": "coord-1774478728926",
+  "workerRunId": "bda88382-a366-4451-830b-e4604b1130f5",
+  "workerSessionId": "agent:main:subagent:reviewer:bda88382",
+  "sessionKey": "reviewer/coord-1774478728926/bda88382-a366-4451-830b-e4604b1130f5",
+  "startedAt": "2026-03-26T00:09:39.218Z",
+  "completedAt": "2026-03-26T00:11:57.882Z",
+  "command": "rw-bda88382",
+  "error": "reviewer worker spawn timed out after 130s",
+  "isTimeout": true,
+  "outcome": "timeout"
+}

@@ -1,0 +1,102 @@
+{
+  "taskId": "fw015-p2-live-1774466422858",
+  "workerRunId": "53869358-87f0-4d36-b2da-f28aefa4d780",
+  "startedAt": "2026-03-25T19:21:15.898Z",
+  "completedAt": "2026-03-25T19:22:33.842Z",
+  "command": "fw015-researcher-fw015-p2-live-1774466422858",
+  "payload": {
+    "taskId": "fw015-p2-live-1774466422858",
+    "objective": "FW-015 Phase 2 FINAL: confirm researcher worker runs via spawn(), produces real output, honest metadata.",
+    "stepText": "What is today's date and the OpenClaw version? Return structured JSON with findings about these two facts.",
+    "handoff": {
+      "task_id": "fw015-p2-live-1774466422858",
+      "role": "researcher",
+      "objective": "FW-015 Phase 2 FINAL: confirm researcher worker runs via spawn(), produces real output, honest metadata.",
+      "mode": "research",
+      "step_text": "What is today's date and the OpenClaw version? Return structured JSON with findings about these two facts.",
+      "context": {
+        "latest_decisions": [],
+        "open_questions": [],
+        "artifact_links": [],
+        "prior_artifacts": []
+      },
+      "constraints": [
+        "maxIterations=10",
+        "minConfidence=0.68",
+        "reviewStrictness=standard"
+      ],
+      "acceptance_criteria": [
+        null
+      ],
+      "tool_contract": {
+        "prompt": "Investigate unknowns, gather evidence, and produce concise findings.",
+        "outputSchema": [
+          "findings[]",
+          "sources[]",
+          "uncertainties[]",
+          "next_actions[]"
+        ],
+        "allowedTools": [
+          "read",
+          "web_search",
+          "web_fetch"
+        ],
+        "restrictedTools": [
+          "write",
+          "edit",
+          "exec"
+        ]
+      },
+      "role_specific": {
+        "required_outputs": [
+          "findings",
+          "sources",
+          "uncertainties",
+          "next_actions"
+        ],
+        "research_brief": {
+          "questions_to_answer": [
+            "What is today's date and the OpenClaw version? Return structured JSON with findings about these two facts.",
+            "What constraints matter most for: FW-015 Phase 2 FINAL: confirm researcher worker runs via spawn(), produces real output, honest metadata.?"
+          ],
+          "evidence_expectation": "Return grounded findings plus explicit uncertainties."
+        }
+      }
+    },
+    "role": "researcher",
+    "allowedTools": [
+      "read",
+      "web_search",
+      "web_fetch"
+    ],
+    "model": "sonnet"
+  },
+  "rawStdout": "Context overflow: prompt too large for the model. Try /reset (or /new) to start a fresh session, or use a larger-context model.",
+  "parsedOutput": {
+    "result": {
+      "findings": [
+        "Context overflow: prompt too large for the model. Try /reset (or /new) to start a fresh session, or use a larger-context model."
+      ],
+      "sources": [
+        "worker:stdout"
+      ],
+      "uncertainties": [
+        "Worker output was not valid JSON; preserved as plain text evidence."
+      ],
+      "next_actions": [
+        "Review worker output manually before advancing."
+      ]
+    },
+    "confidence": 0.2,
+    "assumptions": [],
+    "issues": [
+      "non-json-worker-output"
+    ],
+    "recommended_next_step": "Review malformed worker output."
+  },
+  "outputReconstruction": true,
+  "validation": {
+    "isValidJson": false,
+    "hasRequiredFields": true
+  }
+}
